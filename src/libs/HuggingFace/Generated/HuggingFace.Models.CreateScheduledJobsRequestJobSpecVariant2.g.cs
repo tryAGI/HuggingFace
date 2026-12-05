@@ -67,6 +67,12 @@ namespace HuggingFace
         public int? TimeoutSeconds { get; set; }
 
         /// <summary>
+        /// Seconds the job may wait for hardware to be scheduled before it fails. Defaults to 86400 (24 hours).
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("schedulingTimeoutSeconds")]
+        public int? SchedulingTimeoutSeconds { get; set; }
+
+        /// <summary>
         /// Max number of attempts to make. For example, if you set this to 3, the job will be retried up to 2 times if it fails.<br/>
         /// Default Value: 1
         /// </summary>
@@ -131,6 +137,9 @@ namespace HuggingFace
         /// <param name="timeoutSeconds">
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </param>
+        /// <param name="schedulingTimeoutSeconds">
+        /// Seconds the job may wait for hardware to be scheduled before it fails. Defaults to 86400 (24 hours).
+        /// </param>
         /// <param name="attempts">
         /// Max number of attempts to make. For example, if you set this to 3, the job will be retried up to 2 times if it fails.<br/>
         /// Default Value: 1
@@ -164,6 +173,7 @@ namespace HuggingFace
             global::System.Collections.Generic.Dictionary<string, string>? secrets,
             global::HuggingFace.CreateScheduledJobsRequestJobSpecVariant2Arch? arch,
             int? timeoutSeconds,
+            int? schedulingTimeoutSeconds,
             int? attempts,
             global::System.Collections.Generic.Dictionary<string, string>? labels,
             global::System.Collections.Generic.IList<global::HuggingFace.CreateScheduledJobsRequestJobSpecVariant2Volume>? volumes,
@@ -181,6 +191,7 @@ namespace HuggingFace
             this.Flavor = flavor;
             this.Arch = arch;
             this.TimeoutSeconds = timeoutSeconds;
+            this.SchedulingTimeoutSeconds = schedulingTimeoutSeconds;
             this.Attempts = attempts;
             this.Labels = labels;
             this.Volumes = volumes;

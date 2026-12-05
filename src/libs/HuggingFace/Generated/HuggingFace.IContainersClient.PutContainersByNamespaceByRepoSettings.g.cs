@@ -42,6 +42,9 @@ namespace HuggingFace
         /// <param name="namespace"></param>
         /// <param name="repo"></param>
         /// <param name="private"></param>
+        /// <param name="description">
+        /// Free-text description. An empty string removes it.
+        /// </param>
         /// <param name="cdnRegions"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
@@ -50,6 +53,7 @@ namespace HuggingFace
             string @namespace,
             string repo,
             string? @private = default,
+            string? description = default,
             global::System.Collections.Generic.IList<global::HuggingFace.PutContainersSettingsRequestCdnRegion>? cdnRegions = default,
             global::HuggingFace.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
