@@ -26,10 +26,12 @@ namespace HuggingFace
             {                s_GetJobsHardwareSecurityRequirement0,
             };
         partial void PrepareGetJobsHardwareArguments(
-            global::System.Net.Http.HttpClient httpClient);
+            global::System.Net.Http.HttpClient httpClient,
+            ref global::HuggingFace.GetJobsHardwareArch? arch);
         partial void PrepareGetJobsHardwareRequest(
             global::System.Net.Http.HttpClient httpClient,
-            global::System.Net.Http.HttpRequestMessage httpRequestMessage);
+            global::System.Net.Http.HttpRequestMessage httpRequestMessage,
+            global::HuggingFace.GetJobsHardwareArch? arch);
         partial void ProcessGetJobsHardwareResponse(
             global::System.Net.Http.HttpClient httpClient,
             global::System.Net.Http.HttpResponseMessage httpResponseMessage);
@@ -43,14 +45,20 @@ namespace HuggingFace
         /// Get job hardware<br/>
         /// Get available job hardware
         /// </summary>
+        /// <param name="arch">
+        /// CPU architecture of the job, for `availability`<br/>
+        /// Default Value: amd64
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::HuggingFace.ApiException"></exception>
         public async global::System.Threading.Tasks.Task<global::System.Collections.Generic.IList<global::HuggingFace.GetJobsHardwareResponseItem>> GetJobsHardwareAsync(
+            global::HuggingFace.GetJobsHardwareArch? arch = default,
             global::HuggingFace.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
             var __response = await GetJobsHardwareAsResponseAsync(
+                arch: arch,
                 requestOptions: requestOptions,
                 cancellationToken: cancellationToken
             ).ConfigureAwait(false);
@@ -61,17 +69,23 @@ namespace HuggingFace
         /// Get job hardware<br/>
         /// Get available job hardware
         /// </summary>
+        /// <param name="arch">
+        /// CPU architecture of the job, for `availability`<br/>
+        /// Default Value: amd64
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::HuggingFace.ApiException"></exception>
         public async global::System.Threading.Tasks.Task<global::HuggingFace.AutoSDKHttpResponse<global::System.Collections.Generic.IList<global::HuggingFace.GetJobsHardwareResponseItem>>> GetJobsHardwareAsResponseAsync(
+            global::HuggingFace.GetJobsHardwareArch? arch = default,
             global::HuggingFace.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
             PrepareArguments(
                 client: HttpClient);
             PrepareGetJobsHardwareArguments(
-                httpClient: HttpClient);
+                httpClient: HttpClient,
+                arch: ref arch);
 
 
             var __authorizations = global::HuggingFace.EndPointSecurityResolver.ResolveAuthorizations(
@@ -99,6 +113,9 @@ namespace HuggingFace
                             var __pathBuilder = new global::HuggingFace.PathBuilder(
                                 path: "/api/jobs/hardware",
                                 baseUri: HttpClient.BaseAddress);
+                            __pathBuilder
+                                .AddOptionalParameter("arch", arch?.ToValueString())
+                                ;
                             var __path = __pathBuilder.ToString();
                 __path = global::HuggingFace.AutoSDKRequestOptionsSupport.AppendQueryParameters(
                     path: __path,
@@ -138,7 +155,8 @@ namespace HuggingFace
                     request: __httpRequest);
                 PrepareGetJobsHardwareRequest(
                     httpClient: HttpClient,
-                    httpRequestMessage: __httpRequest);
+                    httpRequestMessage: __httpRequest,
+                    arch: arch);
 
                 return __httpRequest;
             }
@@ -351,7 +369,7 @@ namespace HuggingFace
                                 {
                                     throw global::HuggingFace.ApiException.Create(
                                         statusCode: __response.StatusCode,
-                                        message: __content ?? __response.ReasonPhrase ?? string.Empty,
+                                        message: __content is { Length: > 0 } ? __content : __response.ReasonPhrase ?? string.Empty,
                                         innerException: __ex,
                                         responseBody: __content,
                                         responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -396,7 +414,7 @@ namespace HuggingFace
 
                                     throw global::HuggingFace.ApiException.Create(
                                         statusCode: __response.StatusCode,
-                                        message: __content ?? __response.ReasonPhrase ?? string.Empty,
+                                        message: __content is { Length: > 0 } ? __content : __response.ReasonPhrase ?? string.Empty,
                                         innerException: __ex,
                                         responseBody: __content,
                                         responseHeaders: global::System.Linq.Enumerable.ToDictionary(

@@ -55,6 +55,12 @@ namespace HuggingFace
         public int? TimeoutSeconds { get; set; }
 
         /// <summary>
+        /// Seconds the job may wait for hardware to be scheduled before it fails. Defaults to 86400 (24 hours).
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("schedulingTimeoutSeconds")]
+        public int? SchedulingTimeoutSeconds { get; set; }
+
+        /// <summary>
         /// Labels for the job as key-value pairs. Both keys and values must be max 100 characters and contain only alphanumeric characters, dashes, and underscores.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("labels")]
@@ -86,6 +92,9 @@ namespace HuggingFace
         /// <param name="timeoutSeconds">
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </param>
+        /// <param name="schedulingTimeoutSeconds">
+        /// Seconds the job may wait for hardware to be scheduled before it fails. Defaults to 86400 (24 hours).
+        /// </param>
         /// <param name="labels">
         /// Labels for the job as key-value pairs. Both keys and values must be max 100 characters and contain only alphanumeric characters, dashes, and underscores.
         /// </param>
@@ -101,6 +110,7 @@ namespace HuggingFace
             global::System.Collections.Generic.IList<string>? arguments,
             global::System.Collections.Generic.IList<string>? command,
             int? timeoutSeconds,
+            int? schedulingTimeoutSeconds,
             global::System.Collections.Generic.Dictionary<string, string>? labels,
             global::System.Collections.Generic.IList<string>? secrets)
         {
@@ -111,6 +121,7 @@ namespace HuggingFace
             this.Command = command;
             this.Flavor = flavor;
             this.TimeoutSeconds = timeoutSeconds;
+            this.SchedulingTimeoutSeconds = schedulingTimeoutSeconds;
             this.Labels = labels;
             this.Secrets = secrets;
         }

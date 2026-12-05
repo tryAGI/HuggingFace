@@ -1,0 +1,63 @@
+
+#nullable enable
+
+namespace HuggingFace
+{
+    /// <summary>
+    ///
+    /// </summary>
+    public sealed partial class CreateOrganizationsSettingsTokensRequest
+    {
+        /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("enforceFineGrained")]
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required bool EnforceFineGrained { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("requiresApproval")]
+        public bool? RequiresApproval { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("requiresRepoScope")]
+        public bool? RequiresRepoScope { get; set; }
+
+        /// <summary>
+        /// Additional properties that are not explicitly defined in the schema
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonExtensionData]
+        public global::System.Collections.Generic.IDictionary<string, object> AdditionalProperties { get; set; } = new global::System.Collections.Generic.Dictionary<string, object>();
+
+        /// <summary>
+        /// Initializes a new instance of the <see cref="CreateOrganizationsSettingsTokensRequest" /> class.
+        /// </summary>
+        /// <param name="enforceFineGrained"></param>
+        /// <param name="requiresApproval"></param>
+        /// <param name="requiresRepoScope"></param>
+#if NET7_0_OR_GREATER
+        [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
+#endif
+        public CreateOrganizationsSettingsTokensRequest(
+            bool enforceFineGrained,
+            bool? requiresApproval,
+            bool? requiresRepoScope)
+        {
+            this.EnforceFineGrained = enforceFineGrained;
+            this.RequiresApproval = requiresApproval;
+            this.RequiresRepoScope = requiresRepoScope;
+        }
+
+        /// <summary>
+        /// Initializes a new instance of the <see cref="CreateOrganizationsSettingsTokensRequest" /> class.
+        /// </summary>
+        public CreateOrganizationsSettingsTokensRequest()
+        {
+        }
+
+    }
+}

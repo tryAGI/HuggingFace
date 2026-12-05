@@ -71,6 +71,13 @@ namespace HuggingFace
         public required string UnitLabel { get; set; }
 
         /// <summary>
+        /// Whether a job submitted now would get this hardware soon. Absent when unknown.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("availability")]
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::HuggingFace.JsonConverters.GetJobsHardwareResponseItemAvailabilityJsonConverter))]
+        public global::HuggingFace.GetJobsHardwareResponseItemAvailability? Availability { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -88,6 +95,9 @@ namespace HuggingFace
         /// <param name="unitCostUSD"></param>
         /// <param name="unitLabel"></param>
         /// <param name="accelerator"></param>
+        /// <param name="availability">
+        /// Whether a job submitted now would get this hardware soon. Absent when unknown.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -100,7 +110,8 @@ namespace HuggingFace
             double unitCostMicroUSD,
             double unitCostUSD,
             string unitLabel,
-            global::HuggingFace.GetJobsHardwareResponseItemAccelerator? accelerator)
+            global::HuggingFace.GetJobsHardwareResponseItemAccelerator? accelerator,
+            global::HuggingFace.GetJobsHardwareResponseItemAvailability? availability)
         {
             this.Name = name ?? throw new global::System.ArgumentNullException(nameof(name));
             this.PrettyName = prettyName ?? throw new global::System.ArgumentNullException(nameof(prettyName));
@@ -111,6 +122,7 @@ namespace HuggingFace
             this.UnitCostMicroUSD = unitCostMicroUSD;
             this.UnitCostUSD = unitCostUSD;
             this.UnitLabel = unitLabel ?? throw new global::System.ArgumentNullException(nameof(unitLabel));
+            this.Availability = availability;
         }
 
         /// <summary>

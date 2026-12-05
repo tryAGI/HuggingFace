@@ -239,6 +239,10 @@ namespace HuggingFace
         /// <summary>
         ///
         /// </summary>
+        TrainingAgentsCourse,
+        /// <summary>
+        ///
+        /// </summary>
         Transformers,
         /// <summary>
         ///
@@ -323,6 +327,7 @@ namespace HuggingFace
                 GetDocsSearchProduct.Timm => "timm",
                 GetDocsSearchProduct.Tokenizers => "tokenizers",
                 GetDocsSearchProduct.Trackio => "trackio",
+                GetDocsSearchProduct.TrainingAgentsCourse => "training-agents-course",
                 GetDocsSearchProduct.Transformers => "transformers",
                 GetDocsSearchProduct.TransformersJs => "transformers.js",
                 GetDocsSearchProduct.Trl => "trl",
@@ -394,6 +399,7 @@ namespace HuggingFace
                 "timm" => GetDocsSearchProduct.Timm,
                 "tokenizers" => GetDocsSearchProduct.Tokenizers,
                 "trackio" => GetDocsSearchProduct.Trackio,
+                "training-agents-course" => GetDocsSearchProduct.TrainingAgentsCourse,
                 "transformers" => GetDocsSearchProduct.Transformers,
                 "transformers.js" => GetDocsSearchProduct.TransformersJs,
                 "trl" => GetDocsSearchProduct.Trl,
