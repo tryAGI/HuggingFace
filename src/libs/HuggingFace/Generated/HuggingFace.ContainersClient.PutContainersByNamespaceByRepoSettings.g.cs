@@ -387,7 +387,7 @@ namespace HuggingFace
                                 {
                                     throw global::HuggingFace.ApiException.Create(
                                         statusCode: __response.StatusCode,
-                                        message: __content ?? __response.ReasonPhrase ?? string.Empty,
+                                        message: __content is { Length: > 0 } ? __content : __response.ReasonPhrase ?? string.Empty,
                                         innerException: __ex,
                                         responseBody: __content,
                                         responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -432,7 +432,7 @@ namespace HuggingFace
 
                                     throw global::HuggingFace.ApiException.Create(
                                         statusCode: __response.StatusCode,
-                                        message: __content ?? __response.ReasonPhrase ?? string.Empty,
+                                        message: __content is { Length: > 0 } ? __content : __response.ReasonPhrase ?? string.Empty,
                                         innerException: __ex,
                                         responseBody: __content,
                                         responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -455,6 +455,9 @@ namespace HuggingFace
         /// <param name="namespace"></param>
         /// <param name="repo"></param>
         /// <param name="private"></param>
+        /// <param name="description">
+        /// Free-text description. An empty string removes it.
+        /// </param>
         /// <param name="cdnRegions"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
@@ -463,6 +466,7 @@ namespace HuggingFace
             string @namespace,
             string repo,
             string? @private = default,
+            string? description = default,
             global::System.Collections.Generic.IList<global::HuggingFace.PutContainersSettingsRequestCdnRegion>? cdnRegions = default,
             global::HuggingFace.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
@@ -470,6 +474,7 @@ namespace HuggingFace
             var __request = new global::HuggingFace.PutContainersSettingsRequest
             {
                 Private = @private,
+                Description = description,
                 CdnRegions = cdnRegions,
             };
 

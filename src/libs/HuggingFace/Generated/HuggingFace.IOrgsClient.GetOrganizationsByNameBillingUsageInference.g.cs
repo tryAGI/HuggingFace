@@ -10,10 +10,10 @@ namespace HuggingFace
         /// </summary>
         /// <param name="name"></param>
         /// <param name="startDate">
-        /// Default Value: 2026-11-01T00:00:00.000Z
+        /// Default Value: 2026-12-01T00:00:00.000Z
         /// </param>
         /// <param name="endDate">
-        /// Default Value: 2026-11-06T16:55:21.417Z
+        /// Default Value: 2026-12-11T14:11:29.140Z
         /// </param>
         /// <param name="limit">
         /// Number of daily periods per page<br/>
@@ -35,10 +35,10 @@ namespace HuggingFace
         /// </summary>
         /// <param name="name"></param>
         /// <param name="startDate">
-        /// Default Value: 2026-11-01T00:00:00.000Z
+        /// Default Value: 2026-12-01T00:00:00.000Z
         /// </param>
         /// <param name="endDate">
-        /// Default Value: 2026-11-06T16:55:21.417Z
+        /// Default Value: 2026-12-11T14:11:29.140Z
         /// </param>
         /// <param name="limit">
         /// Number of daily periods per page<br/>

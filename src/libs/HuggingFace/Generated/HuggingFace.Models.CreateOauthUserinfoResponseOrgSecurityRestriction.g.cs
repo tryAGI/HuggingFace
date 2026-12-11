@@ -19,6 +19,10 @@ namespace HuggingFace
         /// <summary>
         ///
         /// </summary>
+        OauthAppPolicy,
+        /// <summary>
+        ///
+        /// </summary>
         Sso,
         /// <summary>
         ///
@@ -44,6 +48,7 @@ namespace HuggingFace
             {
                 CreateOauthUserinfoResponseOrgSecurityRestriction.Ip => "ip",
                 CreateOauthUserinfoResponseOrgSecurityRestriction.Mfa => "mfa",
+                CreateOauthUserinfoResponseOrgSecurityRestriction.OauthAppPolicy => "oauth-app-policy",
                 CreateOauthUserinfoResponseOrgSecurityRestriction.Sso => "sso",
                 CreateOauthUserinfoResponseOrgSecurityRestriction.TokenPolicy => "token-policy",
                 CreateOauthUserinfoResponseOrgSecurityRestriction.TokenRevoked => "token-revoked",
@@ -59,6 +64,7 @@ namespace HuggingFace
             {
                 "ip" => CreateOauthUserinfoResponseOrgSecurityRestriction.Ip,
                 "mfa" => CreateOauthUserinfoResponseOrgSecurityRestriction.Mfa,
+                "oauth-app-policy" => CreateOauthUserinfoResponseOrgSecurityRestriction.OauthAppPolicy,
                 "sso" => CreateOauthUserinfoResponseOrgSecurityRestriction.Sso,
                 "token-policy" => CreateOauthUserinfoResponseOrgSecurityRestriction.TokenPolicy,
                 "token-revoked" => CreateOauthUserinfoResponseOrgSecurityRestriction.TokenRevoked,

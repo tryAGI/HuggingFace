@@ -22,8 +22,8 @@ namespace HuggingFace
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateScheduledJobsRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateScheduledJobsScheduleRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.PutScheduledJobsLabelsRequest))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateJobsAuthCheckPerms), TypeInfoPropertyName = "CreateJobsAuthCheckPerms2_3")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateJobsAuthCheckPerms2), TypeInfoPropertyName = "CreateJobsAuthCheckPerms22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateJobsAuthCheckPerms), TypeInfoPropertyName = "CreateJobsAuthCheckPerms2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetJobsHardwareArch), TypeInfoPropertyName = "GetJobsHardwareArch2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.AnyOf<global::HuggingFace.GetJobsStage2?, global::System.Collections.Generic.IList<global::HuggingFace.GetJobsStageItem>>), TypeInfoPropertyName = "AnyOfGetJobsStage2IListGetJobsStageItem2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetJobsStage2), TypeInfoPropertyName = "GetJobsStage22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.GetJobsStageItem>))]
@@ -35,18 +35,18 @@ namespace HuggingFace
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateJobsAuthCheckResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateJobsAuthCheckResponseNamespace))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateJobsAuthCheckResponseUser))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateJobsAuthCheckResponse2))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateJobsAuthCheckResponseNamespace2))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateJobsAuthCheckResponseUser2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.GetJobsHardwareResponseItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetJobsHardwareResponseItem))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetJobsHardwareResponseItemAccelerator))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetJobsHardwareResponseItemAcceleratorType), TypeInfoPropertyName = "GetJobsHardwareResponseItemAcceleratorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetJobsHardwareResponseItemAcceleratorManufacturer), TypeInfoPropertyName = "GetJobsHardwareResponseItemAcceleratorManufacturer2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetJobsHardwareResponseItemAvailability), TypeInfoPropertyName = "GetJobsHardwareResponseItemAvailability2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.GetJobsResponseItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetJobsResponseItem))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateJobsResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetJobsCountResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.GetJobsLabelCountsResponseItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetJobsLabelCountsResponseItem))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetJobsResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateJobsCancelResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateJobsDuplicateResponse))]
@@ -62,8 +62,8 @@ namespace HuggingFace
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.PutScheduledJobsLabelsResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, object?>), TypeInfoPropertyName = "DictionaryStringObject_System_Collections_Generic_Dictionary_string_object_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.OneOf<global::HuggingFace.CreateJobsRequestVariant1, global::HuggingFace.CreateJobsRequestVariant2>?), TypeInfoPropertyName = "NullableOneOfCreateJobsRequestVariant1CreateJobsRequestVariant22")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateJobsAuthCheckPerms?), TypeInfoPropertyName = "NullableCreateJobsAuthCheckPerms2_3")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateJobsAuthCheckPerms2?), TypeInfoPropertyName = "NullableCreateJobsAuthCheckPerms22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateJobsAuthCheckPerms?), TypeInfoPropertyName = "NullableCreateJobsAuthCheckPerms2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetJobsHardwareArch?), TypeInfoPropertyName = "NullableGetJobsHardwareArch2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.AnyOf<global::HuggingFace.GetJobsStage2?, global::System.Collections.Generic.IList<global::HuggingFace.GetJobsStageItem>>?), TypeInfoPropertyName = "NullableAnyOfGetJobsStage2IListGetJobsStageItem2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetJobsStage2?), TypeInfoPropertyName = "NullableGetJobsStage22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetJobsStageItem?), TypeInfoPropertyName = "NullableGetJobsStageItem2")]
@@ -72,12 +72,14 @@ namespace HuggingFace
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetJobsCountStageItem?), TypeInfoPropertyName = "NullableGetJobsCountStageItem2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetJobsHardwareResponseItemAcceleratorType?), TypeInfoPropertyName = "NullableGetJobsHardwareResponseItemAcceleratorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetJobsHardwareResponseItemAcceleratorManufacturer?), TypeInfoPropertyName = "NullableGetJobsHardwareResponseItemAcceleratorManufacturer2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetJobsHardwareResponseItemAvailability?), TypeInfoPropertyName = "NullableGetJobsHardwareResponseItemAvailability2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.AnyOf<global::HuggingFace.GetJobsStage2?, global::System.Collections.Generic.List<global::HuggingFace.GetJobsStageItem>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.GetJobsStageItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.AnyOf<global::HuggingFace.GetJobsCountStage2?, global::System.Collections.Generic.List<global::HuggingFace.GetJobsCountStageItem>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.GetJobsCountStageItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.GetJobsHardwareResponseItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.GetJobsResponseItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.GetJobsLabelCountsResponseItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.GetScheduledJobsResponseItem>))]
     internal sealed partial class JobsSourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
     {
@@ -155,9 +157,9 @@ namespace HuggingFace
 
                     || typeToConvert == typeof(global::HuggingFace.CreateJobsAuthCheckPerms?)
 
-                    || typeToConvert == typeof(global::HuggingFace.CreateJobsAuthCheckPerms2)
+                    || typeToConvert == typeof(global::HuggingFace.GetJobsHardwareArch)
 
-                    || typeToConvert == typeof(global::HuggingFace.CreateJobsAuthCheckPerms2?)
+                    || typeToConvert == typeof(global::HuggingFace.GetJobsHardwareArch?)
 
                     || typeToConvert == typeof(global::HuggingFace.GetJobsStage2)
 
@@ -181,7 +183,11 @@ namespace HuggingFace
 
                     || typeToConvert == typeof(global::HuggingFace.GetJobsHardwareResponseItemAcceleratorManufacturer)
 
-                    || typeToConvert == typeof(global::HuggingFace.GetJobsHardwareResponseItemAcceleratorManufacturer?);
+                    || typeToConvert == typeof(global::HuggingFace.GetJobsHardwareResponseItemAcceleratorManufacturer?)
+
+                    || typeToConvert == typeof(global::HuggingFace.GetJobsHardwareResponseItemAvailability)
+
+                    || typeToConvert == typeof(global::HuggingFace.GetJobsHardwareResponseItemAvailability?);
             }
 
             public override global::System.Text.Json.Serialization.JsonConverter CreateConverter(
@@ -198,14 +204,14 @@ namespace HuggingFace
                     return new global::HuggingFace.JsonConverters.CreateJobsAuthCheckPermsNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::HuggingFace.CreateJobsAuthCheckPerms2))
+                if (typeToConvert == typeof(global::HuggingFace.GetJobsHardwareArch))
                 {
-                    return new global::HuggingFace.JsonConverters.CreateJobsAuthCheckPerms2JsonConverter();
+                    return new global::HuggingFace.JsonConverters.GetJobsHardwareArchJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::HuggingFace.CreateJobsAuthCheckPerms2?))
+                if (typeToConvert == typeof(global::HuggingFace.GetJobsHardwareArch?))
                 {
-                    return new global::HuggingFace.JsonConverters.CreateJobsAuthCheckPerms2NullableJsonConverter();
+                    return new global::HuggingFace.JsonConverters.GetJobsHardwareArchNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::HuggingFace.GetJobsStage2))
@@ -266,6 +272,16 @@ namespace HuggingFace
                 if (typeToConvert == typeof(global::HuggingFace.GetJobsHardwareResponseItemAcceleratorManufacturer?))
                 {
                     return new global::HuggingFace.JsonConverters.GetJobsHardwareResponseItemAcceleratorManufacturerNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::HuggingFace.GetJobsHardwareResponseItemAvailability))
+                {
+                    return new global::HuggingFace.JsonConverters.GetJobsHardwareResponseItemAvailabilityJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::HuggingFace.GetJobsHardwareResponseItemAvailability?))
+                {
+                    return new global::HuggingFace.JsonConverters.GetJobsHardwareResponseItemAvailabilityNullableJsonConverter();
                 }
                 throw new global::System.NotSupportedException($"No generated enum converter is registered for '{typeToConvert}'.");
             }

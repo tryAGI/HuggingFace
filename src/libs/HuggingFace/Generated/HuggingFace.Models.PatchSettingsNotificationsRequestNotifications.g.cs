@@ -89,6 +89,12 @@ namespace HuggingFace
         /// <summary>
         ///
         /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("org_features_unlocked")]
+        public bool? OrgFeaturesUnlocked { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("org_request")]
         public bool? OrgRequest { get; set; }
 
@@ -192,6 +198,7 @@ namespace HuggingFace
         /// <param name="launchSpaces"></param>
         /// <param name="launchPrepaidCredits"></param>
         /// <param name="launchTrainingCluster"></param>
+        /// <param name="orgFeaturesUnlocked"></param>
         /// <param name="orgRequest"></param>
         /// <param name="orgSuggestions"></param>
         /// <param name="orgVerifiedSuggestions"></param>
@@ -223,6 +230,7 @@ namespace HuggingFace
             bool? launchSpaces,
             bool? launchPrepaidCredits,
             bool? launchTrainingCluster,
+            bool? orgFeaturesUnlocked,
             bool? orgRequest,
             bool? orgSuggestions,
             bool? orgVerifiedSuggestions,
@@ -251,6 +259,7 @@ namespace HuggingFace
             this.LaunchSpaces = launchSpaces;
             this.LaunchPrepaidCredits = launchPrepaidCredits;
             this.LaunchTrainingCluster = launchTrainingCluster;
+            this.OrgFeaturesUnlocked = orgFeaturesUnlocked;
             this.OrgRequest = orgRequest;
             this.OrgSuggestions = orgSuggestions;
             this.OrgVerifiedSuggestions = orgVerifiedSuggestions;
