@@ -40,8 +40,8 @@ namespace HuggingFace
             ref string content);
 
         /// <summary>
-        /// Get MCP tools<br/>
-        /// Get the MCP tools for the current user
+        /// Get MCP settings<br/>
+        /// Get the enabled experimental MCP features and Space tools for the current user
         /// </summary>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
@@ -58,8 +58,8 @@ namespace HuggingFace
             return __response.Body;
         }
         /// <summary>
-        /// Get MCP tools<br/>
-        /// Get the MCP tools for the current user
+        /// Get MCP settings<br/>
+        /// Get the enabled experimental MCP features and Space tools for the current user
         /// </summary>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
@@ -351,7 +351,7 @@ namespace HuggingFace
                                 {
                                     throw global::HuggingFace.ApiException.Create(
                                         statusCode: __response.StatusCode,
-                                        message: __content ?? __response.ReasonPhrase ?? string.Empty,
+                                        message: __content is { Length: > 0 } ? __content : __response.ReasonPhrase ?? string.Empty,
                                         innerException: __ex,
                                         responseBody: __content,
                                         responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -396,7 +396,7 @@ namespace HuggingFace
 
                                     throw global::HuggingFace.ApiException.Create(
                                         statusCode: __response.StatusCode,
-                                        message: __content ?? __response.ReasonPhrase ?? string.Empty,
+                                        message: __content is { Length: > 0 } ? __content : __response.ReasonPhrase ?? string.Empty,
                                         innerException: __ex,
                                         responseBody: __content,
                                         responseHeaders: global::System.Linq.Enumerable.ToDictionary(

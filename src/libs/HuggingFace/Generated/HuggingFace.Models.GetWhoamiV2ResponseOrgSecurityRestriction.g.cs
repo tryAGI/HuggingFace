@@ -19,6 +19,10 @@ namespace HuggingFace
         /// <summary>
         ///
         /// </summary>
+        OauthAppPolicy,
+        /// <summary>
+        ///
+        /// </summary>
         Sso,
         /// <summary>
         ///
@@ -44,6 +48,7 @@ namespace HuggingFace
             {
                 GetWhoamiV2ResponseOrgSecurityRestriction.Ip => "ip",
                 GetWhoamiV2ResponseOrgSecurityRestriction.Mfa => "mfa",
+                GetWhoamiV2ResponseOrgSecurityRestriction.OauthAppPolicy => "oauth-app-policy",
                 GetWhoamiV2ResponseOrgSecurityRestriction.Sso => "sso",
                 GetWhoamiV2ResponseOrgSecurityRestriction.TokenPolicy => "token-policy",
                 GetWhoamiV2ResponseOrgSecurityRestriction.TokenRevoked => "token-revoked",
@@ -59,6 +64,7 @@ namespace HuggingFace
             {
                 "ip" => GetWhoamiV2ResponseOrgSecurityRestriction.Ip,
                 "mfa" => GetWhoamiV2ResponseOrgSecurityRestriction.Mfa,
+                "oauth-app-policy" => GetWhoamiV2ResponseOrgSecurityRestriction.OauthAppPolicy,
                 "sso" => GetWhoamiV2ResponseOrgSecurityRestriction.Sso,
                 "token-policy" => GetWhoamiV2ResponseOrgSecurityRestriction.TokenPolicy,
                 "token-revoked" => GetWhoamiV2ResponseOrgSecurityRestriction.TokenRevoked,

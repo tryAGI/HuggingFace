@@ -14,6 +14,7 @@ namespace HuggingFace
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<object>), TypeInfoPropertyName = "SystemCollectionsGeneric_ObjectList")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(string[]))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Text.Json.JsonElement?))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateOrganizationsSettingsTokensRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.AnyOf<global::HuggingFace.PutOrganizationsSettingsSsoCredentialsRequestVariant1, global::HuggingFace.PutOrganizationsSettingsSsoCredentialsRequestVariant2>), TypeInfoPropertyName = "AnyOfPutOrganizationsSettingsSsoCredentialsRequestVariant1PutOrganizationsSettingsSsoCredentialsRequestVariant22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.PutOrganizationsSettingsSsoCredentialsRequestVariant1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.PutOrganizationsSettingsSsoCredentialsRequestVariant2))]
@@ -33,6 +34,7 @@ namespace HuggingFace
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.PutOrganizationsMembersRoleRequestResourceGroupRole), TypeInfoPropertyName = "PutOrganizationsMembersRoleRequestResourceGroupRole2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.PutOrganizationsMembersAccountTypeRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.PutOrganizationsMembersAccountTypeRequestAccountType), TypeInfoPropertyName = "PutOrganizationsMembersAccountTypeRequestAccountType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateOrganizationsBillingPrepaidCreditsPurchaseLinkRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetOrganizationsSettingsRepositoriesType), TypeInfoPropertyName = "GetOrganizationsSettingsRepositoriesType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetOrganizationsSettingsRepositoriesSort), TypeInfoPropertyName = "GetOrganizationsSettingsRepositoriesSort2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetOrganizationsSettingsRepositoriesDirection), TypeInfoPropertyName = "GetOrganizationsSettingsRepositoriesDirection2")]
@@ -50,6 +52,17 @@ namespace HuggingFace
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetOrganizationsSettingsTokensResponseItemFineGrainedScopedItemEntityType), TypeInfoPropertyName = "GetOrganizationsSettingsTokensResponseItemFineGrainedScopedItemEntityType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.GetOrganizationsSettingsTokensResponseItemFineGrainedScopedItemPermission>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetOrganizationsSettingsTokensResponseItemFineGrainedScopedItemPermission), TypeInfoPropertyName = "GetOrganizationsSettingsTokensResponseItemFineGrainedScopedItemPermission2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateOrganizationsSettingsTokensResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.GetOrganizationsSettingsOauthAppsResponseItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetOrganizationsSettingsOauthAppsResponseItem))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetOrganizationsSettingsOauthAppsResponseItemApp))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.GetOrganizationsSettingsOauthAppsResponseItemAppScopeItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetOrganizationsSettingsOauthAppsResponseItemAppScopeItem), TypeInfoPropertyName = "GetOrganizationsSettingsOauthAppsResponseItemAppScopeItem2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetOrganizationsSettingsOauthAppsResponseItemStatus), TypeInfoPropertyName = "GetOrganizationsSettingsOauthAppsResponseItemStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetOrganizationsSettingsOauthAppsResponseItemRequested))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetOrganizationsSettingsOauthAppsResponseItemRequestedBy))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetOrganizationsSettingsOauthAppsResponseItemDecided))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetOrganizationsSettingsOauthAppsResponseItemDecidedBy))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.GetOrganizationsSettingsRepositoriesResponseItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetOrganizationsSettingsRepositoriesResponseItem))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetOrganizationsSettingsRepositoriesResponseItemType), TypeInfoPropertyName = "GetOrganizationsSettingsRepositoriesResponseItemType2")]
@@ -102,6 +115,12 @@ namespace HuggingFace
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetOrganizationsBillingUsageInferenceResponseItem))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.GetOrganizationsBillingUsageInferenceResponseItemUsageItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetOrganizationsBillingUsageInferenceResponseItemUsageItem))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetOrganizationsBillingCreditsResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetOrganizationsBillingCreditsResponseBillingMode), TypeInfoPropertyName = "GetOrganizationsBillingCreditsResponseBillingMode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.GetOrganizationsBillingCreditsResponseBalance>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetOrganizationsBillingCreditsResponseBalance))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetOrganizationsBillingCreditsResponseBalanceType), TypeInfoPropertyName = "GetOrganizationsBillingCreditsResponseBalanceType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateOrganizationsBillingPrepaidCreditsPurchaseLinkResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetOrganizationsSocialsResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetOrganizationsSocialsResponseSocialHandles))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, object?>), TypeInfoPropertyName = "DictionaryStringObject_System_Collections_Generic_Dictionary_string_object_3")]
@@ -120,6 +139,8 @@ namespace HuggingFace
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetOrganizationsSettingsTokensResponseItemAuthorizationStatus?), TypeInfoPropertyName = "NullableGetOrganizationsSettingsTokensResponseItemAuthorizationStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetOrganizationsSettingsTokensResponseItemFineGrainedScopedItemEntityType?), TypeInfoPropertyName = "NullableGetOrganizationsSettingsTokensResponseItemFineGrainedScopedItemEntityType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetOrganizationsSettingsTokensResponseItemFineGrainedScopedItemPermission?), TypeInfoPropertyName = "NullableGetOrganizationsSettingsTokensResponseItemFineGrainedScopedItemPermission2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetOrganizationsSettingsOauthAppsResponseItemAppScopeItem?), TypeInfoPropertyName = "NullableGetOrganizationsSettingsOauthAppsResponseItemAppScopeItem2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetOrganizationsSettingsOauthAppsResponseItemStatus?), TypeInfoPropertyName = "NullableGetOrganizationsSettingsOauthAppsResponseItemStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetOrganizationsSettingsRepositoriesResponseItemType?), TypeInfoPropertyName = "NullableGetOrganizationsSettingsRepositoriesResponseItemType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetOrganizationsSettingsRepositoriesResponseItemVisibility?), TypeInfoPropertyName = "NullableGetOrganizationsSettingsRepositoriesResponseItemVisibility2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.AnyOf<global::HuggingFace.GetOrganizationsSettingsNetworkSecurityResponseBlockedContentResource?, string>?), TypeInfoPropertyName = "NullableAnyOfGetOrganizationsSettingsNetworkSecurityResponseBlockedContentResourceString2")]
@@ -133,12 +154,16 @@ namespace HuggingFace
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetOrganizationsMembersResponseItemRole?), TypeInfoPropertyName = "NullableGetOrganizationsMembersResponseItemRole2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetOrganizationsMembersResponseItemResourceGroupRole?), TypeInfoPropertyName = "NullableGetOrganizationsMembersResponseItemResourceGroupRole2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetOrganizationsMembersResponseItemResourceGroupAssignedRole?), TypeInfoPropertyName = "NullableGetOrganizationsMembersResponseItemResourceGroupAssignedRole2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetOrganizationsBillingCreditsResponseBillingMode?), TypeInfoPropertyName = "NullableGetOrganizationsBillingCreditsResponseBillingMode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetOrganizationsBillingCreditsResponseBalanceType?), TypeInfoPropertyName = "NullableGetOrganizationsBillingCreditsResponseBalanceType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.PatchOrganizationsSettingsNetworkSecurityRequestBlockedContent>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.PatchOrganizationsSettingsNetworkSecurityRequestAllowedContent>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.PutOrganizationsMembersRoleRequestResourceGroup>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.GetOrganizationsSettingsTokensResponseItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.GetOrganizationsSettingsTokensResponseItemFineGrainedScopedItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.GetOrganizationsSettingsTokensResponseItemFineGrainedScopedItemPermission>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.GetOrganizationsSettingsOauthAppsResponseItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.GetOrganizationsSettingsOauthAppsResponseItemAppScopeItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.GetOrganizationsSettingsRepositoriesResponseItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.GetOrganizationsAuditLogExportResponseItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.GetOrganizationsSettingsNetworkSecurityResponseBlockedContent>))]
@@ -153,6 +178,7 @@ namespace HuggingFace
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.GetOrganizationsBillingUsageByInferenceSessionResponsePeriodSession>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.GetOrganizationsBillingUsageInferenceResponseItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.GetOrganizationsBillingUsageInferenceResponseItemUsageItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.GetOrganizationsBillingCreditsResponseBalance>))]
     internal sealed partial class OrgsSourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
     {
     }
@@ -277,6 +303,14 @@ namespace HuggingFace
 
                     || typeToConvert == typeof(global::HuggingFace.GetOrganizationsSettingsTokensResponseItemFineGrainedScopedItemPermission?)
 
+                    || typeToConvert == typeof(global::HuggingFace.GetOrganizationsSettingsOauthAppsResponseItemAppScopeItem)
+
+                    || typeToConvert == typeof(global::HuggingFace.GetOrganizationsSettingsOauthAppsResponseItemAppScopeItem?)
+
+                    || typeToConvert == typeof(global::HuggingFace.GetOrganizationsSettingsOauthAppsResponseItemStatus)
+
+                    || typeToConvert == typeof(global::HuggingFace.GetOrganizationsSettingsOauthAppsResponseItemStatus?)
+
                     || typeToConvert == typeof(global::HuggingFace.GetOrganizationsSettingsRepositoriesResponseItemType)
 
                     || typeToConvert == typeof(global::HuggingFace.GetOrganizationsSettingsRepositoriesResponseItemType?)
@@ -311,7 +345,15 @@ namespace HuggingFace
 
                     || typeToConvert == typeof(global::HuggingFace.GetOrganizationsMembersResponseItemResourceGroupAssignedRole)
 
-                    || typeToConvert == typeof(global::HuggingFace.GetOrganizationsMembersResponseItemResourceGroupAssignedRole?);
+                    || typeToConvert == typeof(global::HuggingFace.GetOrganizationsMembersResponseItemResourceGroupAssignedRole?)
+
+                    || typeToConvert == typeof(global::HuggingFace.GetOrganizationsBillingCreditsResponseBillingMode)
+
+                    || typeToConvert == typeof(global::HuggingFace.GetOrganizationsBillingCreditsResponseBillingMode?)
+
+                    || typeToConvert == typeof(global::HuggingFace.GetOrganizationsBillingCreditsResponseBalanceType)
+
+                    || typeToConvert == typeof(global::HuggingFace.GetOrganizationsBillingCreditsResponseBalanceType?);
             }
 
             public override global::System.Text.Json.Serialization.JsonConverter CreateConverter(
@@ -438,6 +480,26 @@ namespace HuggingFace
                     return new global::HuggingFace.JsonConverters.GetOrganizationsSettingsTokensResponseItemFineGrainedScopedItemPermissionNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::HuggingFace.GetOrganizationsSettingsOauthAppsResponseItemAppScopeItem))
+                {
+                    return new global::HuggingFace.JsonConverters.GetOrganizationsSettingsOauthAppsResponseItemAppScopeItemJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::HuggingFace.GetOrganizationsSettingsOauthAppsResponseItemAppScopeItem?))
+                {
+                    return new global::HuggingFace.JsonConverters.GetOrganizationsSettingsOauthAppsResponseItemAppScopeItemNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::HuggingFace.GetOrganizationsSettingsOauthAppsResponseItemStatus))
+                {
+                    return new global::HuggingFace.JsonConverters.GetOrganizationsSettingsOauthAppsResponseItemStatusJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::HuggingFace.GetOrganizationsSettingsOauthAppsResponseItemStatus?))
+                {
+                    return new global::HuggingFace.JsonConverters.GetOrganizationsSettingsOauthAppsResponseItemStatusNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::HuggingFace.GetOrganizationsSettingsRepositoriesResponseItemType))
                 {
                     return new global::HuggingFace.JsonConverters.GetOrganizationsSettingsRepositoriesResponseItemTypeJsonConverter();
@@ -526,6 +588,26 @@ namespace HuggingFace
                 if (typeToConvert == typeof(global::HuggingFace.GetOrganizationsMembersResponseItemResourceGroupAssignedRole?))
                 {
                     return new global::HuggingFace.JsonConverters.GetOrganizationsMembersResponseItemResourceGroupAssignedRoleNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::HuggingFace.GetOrganizationsBillingCreditsResponseBillingMode))
+                {
+                    return new global::HuggingFace.JsonConverters.GetOrganizationsBillingCreditsResponseBillingModeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::HuggingFace.GetOrganizationsBillingCreditsResponseBillingMode?))
+                {
+                    return new global::HuggingFace.JsonConverters.GetOrganizationsBillingCreditsResponseBillingModeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::HuggingFace.GetOrganizationsBillingCreditsResponseBalanceType))
+                {
+                    return new global::HuggingFace.JsonConverters.GetOrganizationsBillingCreditsResponseBalanceTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::HuggingFace.GetOrganizationsBillingCreditsResponseBalanceType?))
+                {
+                    return new global::HuggingFace.JsonConverters.GetOrganizationsBillingCreditsResponseBalanceTypeNullableJsonConverter();
                 }
                 throw new global::System.NotSupportedException($"No generated enum converter is registered for '{typeToConvert}'.");
             }
