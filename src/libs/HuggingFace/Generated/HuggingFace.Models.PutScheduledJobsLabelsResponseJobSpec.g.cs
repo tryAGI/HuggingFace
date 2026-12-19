@@ -111,6 +111,12 @@ namespace HuggingFace
         /// <summary>
         ///
         /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("schedulingTimeoutSeconds")]
+        public double? SchedulingTimeoutSeconds { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("resourceGroup")]
         public global::HuggingFace.PutScheduledJobsLabelsResponseJobSpecResourceGroup? ResourceGroup { get; set; }
 
@@ -161,6 +167,7 @@ namespace HuggingFace
         /// <param name="network">
         /// Network group the job belongs to.
         /// </param>
+        /// <param name="schedulingTimeoutSeconds"></param>
         /// <param name="resourceGroup"></param>
         /// <param name="secrets"></param>
         /// <param name="labels"></param>
@@ -185,6 +192,7 @@ namespace HuggingFace
             global::System.Collections.Generic.IList<global::HuggingFace.PutScheduledJobsLabelsResponseJobSpecVolume>? volumes,
             global::HuggingFace.PutScheduledJobsLabelsResponseJobSpecExpose? expose,
             global::HuggingFace.PutScheduledJobsLabelsResponseJobSpecNetwork? network,
+            double? schedulingTimeoutSeconds,
             global::HuggingFace.PutScheduledJobsLabelsResponseJobSpecResourceGroup? resourceGroup,
             global::System.Collections.Generic.IList<string>? secrets,
             global::System.Collections.Generic.Dictionary<string, string>? labels,
@@ -206,6 +214,7 @@ namespace HuggingFace
             this.Volumes = volumes;
             this.Expose = expose;
             this.Network = network;
+            this.SchedulingTimeoutSeconds = schedulingTimeoutSeconds;
             this.ResourceGroup = resourceGroup;
             this.Secrets = secrets;
             this.Labels = labels;

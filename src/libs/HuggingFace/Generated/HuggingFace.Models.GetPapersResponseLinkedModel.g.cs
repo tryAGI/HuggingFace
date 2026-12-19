@@ -92,6 +92,12 @@ namespace HuggingFace
         public global::HuggingFace.GetPapersResponseLinkedModelResourceGroup? ResourceGroup { get; set; }
 
         /// <summary>
+        /// The agent that created the repository, while the repository remains under the agent's owner
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("agent")]
+        public global::HuggingFace.GetPapersResponseLinkedModelAgent? Agent { get; set; }
+
+        /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("numParameters")]
@@ -136,6 +142,9 @@ namespace HuggingFace
         /// <param name="gated"></param>
         /// <param name="pipelineTag"></param>
         /// <param name="resourceGroup"></param>
+        /// <param name="agent">
+        /// The agent that created the repository, while the repository remains under the agent's owner
+        /// </param>
         /// <param name="numParameters"></param>
         /// <param name="authorData"></param>
         /// <param name="widgetOutputUrls"></param>
@@ -156,6 +165,7 @@ namespace HuggingFace
             global::HuggingFace.AnyOf<bool?, global::HuggingFace.GetPapersResponseLinkedModelGated?> gated,
             string? pipelineTag,
             global::HuggingFace.GetPapersResponseLinkedModelResourceGroup? resourceGroup,
+            global::HuggingFace.GetPapersResponseLinkedModelAgent? agent,
             double? numParameters,
             global::HuggingFace.OneOf<global::HuggingFace.GetPapersResponseLinkedModelAuthorDataVariant1, global::HuggingFace.GetPapersResponseLinkedModelAuthorDataVariant2>? authorData,
             global::System.Collections.Generic.IList<string>? widgetOutputUrls,
@@ -174,6 +184,7 @@ namespace HuggingFace
             this.RepoType = repoType;
             this.Gated = gated;
             this.ResourceGroup = resourceGroup;
+            this.Agent = agent;
             this.NumParameters = numParameters;
             this.AuthorData = authorData;
             this.WidgetOutputUrls = widgetOutputUrls;

@@ -29,7 +29,7 @@ namespace HuggingFace
             global::System.Net.Http.HttpClient httpClient,
             ref string @namespace,
             ref string repo,
-            byte[]? cursor,
+            ref global::HuggingFace.AnyOf<byte[], string>? cursor,
             ref global::HuggingFace.GetSpacesLfsFilesDirection? direction,
             ref int? limit,
             ref global::HuggingFace.GetSpacesLfsFilesSort? sort,
@@ -39,7 +39,7 @@ namespace HuggingFace
             global::System.Net.Http.HttpRequestMessage httpRequestMessage,
             string @namespace,
             string repo,
-            byte[]? cursor,
+            global::HuggingFace.AnyOf<byte[], string>? cursor,
             global::HuggingFace.GetSpacesLfsFilesDirection? direction,
             int? limit,
             global::HuggingFace.GetSpacesLfsFilesSort? sort,
@@ -76,7 +76,7 @@ namespace HuggingFace
         public async global::System.Threading.Tasks.Task<global::System.Collections.Generic.IList<global::HuggingFace.GetSpacesLfsFilesResponseItem>> GetSpacesByNamespaceByRepoLfsFilesAsync(
             string @namespace,
             string repo,
-            byte[]? cursor = default,
+            global::HuggingFace.AnyOf<byte[], string>? cursor = default,
             global::HuggingFace.GetSpacesLfsFilesDirection? direction = default,
             int? limit = default,
             global::HuggingFace.GetSpacesLfsFilesSort? sort = default,
@@ -121,7 +121,7 @@ namespace HuggingFace
         public async global::System.Threading.Tasks.Task<global::HuggingFace.AutoSDKHttpResponse<global::System.Collections.Generic.IList<global::HuggingFace.GetSpacesLfsFilesResponseItem>>> GetSpacesByNamespaceByRepoLfsFilesAsResponseAsync(
             string @namespace,
             string repo,
-            byte[]? cursor = default,
+            global::HuggingFace.AnyOf<byte[], string>? cursor = default,
             global::HuggingFace.GetSpacesLfsFilesDirection? direction = default,
             int? limit = default,
             global::HuggingFace.GetSpacesLfsFilesSort? sort = default,
@@ -135,7 +135,7 @@ namespace HuggingFace
                 httpClient: HttpClient,
                 @namespace: ref @namespace,
                 repo: ref repo,
-                cursor: cursor,
+                cursor: ref cursor,
                 direction: ref direction,
                 limit: ref limit,
                 sort: ref sort,
@@ -433,7 +433,7 @@ namespace HuggingFace
                                 {
                                     throw global::HuggingFace.ApiException.Create(
                                         statusCode: __response.StatusCode,
-                                        message: __content ?? __response.ReasonPhrase ?? string.Empty,
+                                        message: __content is { Length: > 0 } ? __content : __response.ReasonPhrase ?? string.Empty,
                                         innerException: __ex,
                                         responseBody: __content,
                                         responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -478,7 +478,7 @@ namespace HuggingFace
 
                                     throw global::HuggingFace.ApiException.Create(
                                         statusCode: __response.StatusCode,
-                                        message: __content ?? __response.ReasonPhrase ?? string.Empty,
+                                        message: __content is { Length: > 0 } ? __content : __response.ReasonPhrase ?? string.Empty,
                                         innerException: __ex,
                                         responseBody: __content,
                                         responseHeaders: global::System.Linq.Enumerable.ToDictionary(

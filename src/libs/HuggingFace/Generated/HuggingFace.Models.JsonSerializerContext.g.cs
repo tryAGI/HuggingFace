@@ -76,9 +76,6 @@ namespace HuggingFace
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsLfsFilesDuplicateResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.CreateModelsLfsFilesDuplicateResponseFailedItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsLfsFilesDuplicateResponseFailedItem))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsLfsFilesDuplicateResponse2))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.CreateModelsLfsFilesDuplicateResponseFailedItem2>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsLfsFilesDuplicateResponseFailedItem2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.GetModelsCommitsResponseItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsCommitsResponseItem))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.GetModelsCommitsResponseItemAuthor>))]
@@ -105,26 +102,41 @@ namespace HuggingFace
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusJFrogScanPickleImport>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusJFrogScanPickleImport))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusJFrogScanPickleImportSafety), TypeInfoPropertyName = "CreateModelsPathsInfoResponseItemSecurityFileStatusJFrogScanPickleImportSafety2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusJFrogScanChatTemplateFinding>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusJFrogScanChatTemplateFinding))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusJFrogScanChatTemplateFindingLevel), TypeInfoPropertyName = "CreateModelsPathsInfoResponseItemSecurityFileStatusJFrogScanChatTemplateFindingLevel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusProtectAiScan))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusProtectAiScanStatus), TypeInfoPropertyName = "CreateModelsPathsInfoResponseItemSecurityFileStatusProtectAiScanStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusProtectAiScanPickleImport>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusProtectAiScanPickleImport))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusProtectAiScanPickleImportSafety), TypeInfoPropertyName = "CreateModelsPathsInfoResponseItemSecurityFileStatusProtectAiScanPickleImportSafety2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusProtectAiScanChatTemplateFinding>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusProtectAiScanChatTemplateFinding))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusProtectAiScanChatTemplateFindingLevel), TypeInfoPropertyName = "CreateModelsPathsInfoResponseItemSecurityFileStatusProtectAiScanChatTemplateFindingLevel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusAvScan))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusAvScanStatus), TypeInfoPropertyName = "CreateModelsPathsInfoResponseItemSecurityFileStatusAvScanStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusAvScanPickleImport>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusAvScanPickleImport))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusAvScanPickleImportSafety), TypeInfoPropertyName = "CreateModelsPathsInfoResponseItemSecurityFileStatusAvScanPickleImportSafety2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusAvScanChatTemplateFinding>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusAvScanChatTemplateFinding))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusAvScanChatTemplateFindingLevel), TypeInfoPropertyName = "CreateModelsPathsInfoResponseItemSecurityFileStatusAvScanChatTemplateFindingLevel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusPickleImportScan))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusPickleImportScanStatus), TypeInfoPropertyName = "CreateModelsPathsInfoResponseItemSecurityFileStatusPickleImportScanStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusPickleImportScanPickleImport>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusPickleImportScanPickleImport))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusPickleImportScanPickleImportSafety), TypeInfoPropertyName = "CreateModelsPathsInfoResponseItemSecurityFileStatusPickleImportScanPickleImportSafety2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusPickleImportScanChatTemplateFinding>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusPickleImportScanChatTemplateFinding))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusPickleImportScanChatTemplateFindingLevel), TypeInfoPropertyName = "CreateModelsPathsInfoResponseItemSecurityFileStatusPickleImportScanChatTemplateFindingLevel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusVirusTotalScan))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusVirusTotalScanStatus), TypeInfoPropertyName = "CreateModelsPathsInfoResponseItemSecurityFileStatusVirusTotalScanStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusVirusTotalScanPickleImport>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusVirusTotalScanPickleImport))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusVirusTotalScanPickleImportSafety), TypeInfoPropertyName = "CreateModelsPathsInfoResponseItemSecurityFileStatusVirusTotalScanPickleImportSafety2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusVirusTotalScanChatTemplateFinding>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusVirusTotalScanChatTemplateFinding))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusVirusTotalScanChatTemplateFindingLevel), TypeInfoPropertyName = "CreateModelsPathsInfoResponseItemSecurityFileStatusVirusTotalScanChatTemplateFindingLevel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPreuploadResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.CreateModelsPreuploadResponseFile>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPreuploadResponseFile))]
@@ -157,26 +169,41 @@ namespace HuggingFace
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusJFrogScanPickleImport>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusJFrogScanPickleImport))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusJFrogScanPickleImportSafety), TypeInfoPropertyName = "GetModelsTreeResponseItemSecurityFileStatusJFrogScanPickleImportSafety2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusJFrogScanChatTemplateFinding>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusJFrogScanChatTemplateFinding))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusJFrogScanChatTemplateFindingLevel), TypeInfoPropertyName = "GetModelsTreeResponseItemSecurityFileStatusJFrogScanChatTemplateFindingLevel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusProtectAiScan))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusProtectAiScanStatus), TypeInfoPropertyName = "GetModelsTreeResponseItemSecurityFileStatusProtectAiScanStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusProtectAiScanPickleImport>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusProtectAiScanPickleImport))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusProtectAiScanPickleImportSafety), TypeInfoPropertyName = "GetModelsTreeResponseItemSecurityFileStatusProtectAiScanPickleImportSafety2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusProtectAiScanChatTemplateFinding>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusProtectAiScanChatTemplateFinding))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusProtectAiScanChatTemplateFindingLevel), TypeInfoPropertyName = "GetModelsTreeResponseItemSecurityFileStatusProtectAiScanChatTemplateFindingLevel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusAvScan))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusAvScanStatus), TypeInfoPropertyName = "GetModelsTreeResponseItemSecurityFileStatusAvScanStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusAvScanPickleImport>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusAvScanPickleImport))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusAvScanPickleImportSafety), TypeInfoPropertyName = "GetModelsTreeResponseItemSecurityFileStatusAvScanPickleImportSafety2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusAvScanChatTemplateFinding>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusAvScanChatTemplateFinding))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusAvScanChatTemplateFindingLevel), TypeInfoPropertyName = "GetModelsTreeResponseItemSecurityFileStatusAvScanChatTemplateFindingLevel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusPickleImportScan))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusPickleImportScanStatus), TypeInfoPropertyName = "GetModelsTreeResponseItemSecurityFileStatusPickleImportScanStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusPickleImportScanPickleImport>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusPickleImportScanPickleImport))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusPickleImportScanPickleImportSafety), TypeInfoPropertyName = "GetModelsTreeResponseItemSecurityFileStatusPickleImportScanPickleImportSafety2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusPickleImportScanChatTemplateFinding>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusPickleImportScanChatTemplateFinding))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusPickleImportScanChatTemplateFindingLevel), TypeInfoPropertyName = "GetModelsTreeResponseItemSecurityFileStatusPickleImportScanChatTemplateFindingLevel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusVirusTotalScan))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusVirusTotalScanStatus), TypeInfoPropertyName = "GetModelsTreeResponseItemSecurityFileStatusVirusTotalScanStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusVirusTotalScanPickleImport>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusVirusTotalScanPickleImport))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusVirusTotalScanPickleImportSafety), TypeInfoPropertyName = "GetModelsTreeResponseItemSecurityFileStatusVirusTotalScanPickleImportSafety2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusVirusTotalScanChatTemplateFinding>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusVirusTotalScanChatTemplateFinding))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusVirusTotalScanChatTemplateFindingLevel), TypeInfoPropertyName = "GetModelsTreeResponseItemSecurityFileStatusVirusTotalScanChatTemplateFindingLevel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.AnyOf<global::HuggingFace.GetModelsNotebookResponseVariant1, global::HuggingFace.GetModelsNotebookResponseVariant2, global::HuggingFace.GetModelsNotebookResponseVariant3>), TypeInfoPropertyName = "AnyOfGetModelsNotebookResponseVariant1GetModelsNotebookResponseVariant2GetModelsNotebookResponseVariant32")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsNotebookResponseVariant1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsNotebookResponseVariant2))]
@@ -223,14 +250,19 @@ namespace HuggingFace
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusStatus?), TypeInfoPropertyName = "NullableCreateModelsPathsInfoResponseItemSecurityFileStatusStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusJFrogScanStatus?), TypeInfoPropertyName = "NullableCreateModelsPathsInfoResponseItemSecurityFileStatusJFrogScanStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusJFrogScanPickleImportSafety?), TypeInfoPropertyName = "NullableCreateModelsPathsInfoResponseItemSecurityFileStatusJFrogScanPickleImportSafety2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusJFrogScanChatTemplateFindingLevel?), TypeInfoPropertyName = "NullableCreateModelsPathsInfoResponseItemSecurityFileStatusJFrogScanChatTemplateFindingLevel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusProtectAiScanStatus?), TypeInfoPropertyName = "NullableCreateModelsPathsInfoResponseItemSecurityFileStatusProtectAiScanStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusProtectAiScanPickleImportSafety?), TypeInfoPropertyName = "NullableCreateModelsPathsInfoResponseItemSecurityFileStatusProtectAiScanPickleImportSafety2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusProtectAiScanChatTemplateFindingLevel?), TypeInfoPropertyName = "NullableCreateModelsPathsInfoResponseItemSecurityFileStatusProtectAiScanChatTemplateFindingLevel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusAvScanStatus?), TypeInfoPropertyName = "NullableCreateModelsPathsInfoResponseItemSecurityFileStatusAvScanStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusAvScanPickleImportSafety?), TypeInfoPropertyName = "NullableCreateModelsPathsInfoResponseItemSecurityFileStatusAvScanPickleImportSafety2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusAvScanChatTemplateFindingLevel?), TypeInfoPropertyName = "NullableCreateModelsPathsInfoResponseItemSecurityFileStatusAvScanChatTemplateFindingLevel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusPickleImportScanStatus?), TypeInfoPropertyName = "NullableCreateModelsPathsInfoResponseItemSecurityFileStatusPickleImportScanStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusPickleImportScanPickleImportSafety?), TypeInfoPropertyName = "NullableCreateModelsPathsInfoResponseItemSecurityFileStatusPickleImportScanPickleImportSafety2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusPickleImportScanChatTemplateFindingLevel?), TypeInfoPropertyName = "NullableCreateModelsPathsInfoResponseItemSecurityFileStatusPickleImportScanChatTemplateFindingLevel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusVirusTotalScanStatus?), TypeInfoPropertyName = "NullableCreateModelsPathsInfoResponseItemSecurityFileStatusVirusTotalScanStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusVirusTotalScanPickleImportSafety?), TypeInfoPropertyName = "NullableCreateModelsPathsInfoResponseItemSecurityFileStatusVirusTotalScanPickleImportSafety2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusVirusTotalScanChatTemplateFindingLevel?), TypeInfoPropertyName = "NullableCreateModelsPathsInfoResponseItemSecurityFileStatusVirusTotalScanChatTemplateFindingLevel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsPreuploadResponseFileUploadMode?), TypeInfoPropertyName = "NullableCreateModelsPreuploadResponseFileUploadMode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateModelsResourceGroupResponseType?), TypeInfoPropertyName = "NullableCreateModelsResourceGroupResponseType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.PutModelsSettingsResponseVisibility?), TypeInfoPropertyName = "NullablePutModelsSettingsResponseVisibility2")]
@@ -243,14 +275,19 @@ namespace HuggingFace
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusStatus?), TypeInfoPropertyName = "NullableGetModelsTreeResponseItemSecurityFileStatusStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusJFrogScanStatus?), TypeInfoPropertyName = "NullableGetModelsTreeResponseItemSecurityFileStatusJFrogScanStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusJFrogScanPickleImportSafety?), TypeInfoPropertyName = "NullableGetModelsTreeResponseItemSecurityFileStatusJFrogScanPickleImportSafety2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusJFrogScanChatTemplateFindingLevel?), TypeInfoPropertyName = "NullableGetModelsTreeResponseItemSecurityFileStatusJFrogScanChatTemplateFindingLevel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusProtectAiScanStatus?), TypeInfoPropertyName = "NullableGetModelsTreeResponseItemSecurityFileStatusProtectAiScanStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusProtectAiScanPickleImportSafety?), TypeInfoPropertyName = "NullableGetModelsTreeResponseItemSecurityFileStatusProtectAiScanPickleImportSafety2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusProtectAiScanChatTemplateFindingLevel?), TypeInfoPropertyName = "NullableGetModelsTreeResponseItemSecurityFileStatusProtectAiScanChatTemplateFindingLevel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusAvScanStatus?), TypeInfoPropertyName = "NullableGetModelsTreeResponseItemSecurityFileStatusAvScanStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusAvScanPickleImportSafety?), TypeInfoPropertyName = "NullableGetModelsTreeResponseItemSecurityFileStatusAvScanPickleImportSafety2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusAvScanChatTemplateFindingLevel?), TypeInfoPropertyName = "NullableGetModelsTreeResponseItemSecurityFileStatusAvScanChatTemplateFindingLevel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusPickleImportScanStatus?), TypeInfoPropertyName = "NullableGetModelsTreeResponseItemSecurityFileStatusPickleImportScanStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusPickleImportScanPickleImportSafety?), TypeInfoPropertyName = "NullableGetModelsTreeResponseItemSecurityFileStatusPickleImportScanPickleImportSafety2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusPickleImportScanChatTemplateFindingLevel?), TypeInfoPropertyName = "NullableGetModelsTreeResponseItemSecurityFileStatusPickleImportScanChatTemplateFindingLevel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusVirusTotalScanStatus?), TypeInfoPropertyName = "NullableGetModelsTreeResponseItemSecurityFileStatusVirusTotalScanStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusVirusTotalScanPickleImportSafety?), TypeInfoPropertyName = "NullableGetModelsTreeResponseItemSecurityFileStatusVirusTotalScanPickleImportSafety2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusVirusTotalScanChatTemplateFindingLevel?), TypeInfoPropertyName = "NullableGetModelsTreeResponseItemSecurityFileStatusVirusTotalScanChatTemplateFindingLevel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.AnyOf<global::HuggingFace.GetModelsNotebookResponseVariant1, global::HuggingFace.GetModelsNotebookResponseVariant2, global::HuggingFace.GetModelsNotebookResponseVariant3>?), TypeInfoPropertyName = "NullableAnyOfGetModelsNotebookResponseVariant1GetModelsNotebookResponseVariant2GetModelsNotebookResponseVariant32")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsScanResponseFilesWithIssueLevel?), TypeInfoPropertyName = "NullableGetModelsScanResponseFilesWithIssueLevel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetModelsTagsByTypeResponseItemType?), TypeInfoPropertyName = "NullableGetModelsTagsByTypeResponseItemType2")]
@@ -261,7 +298,6 @@ namespace HuggingFace
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.GetModelsCommitsExpandItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.GetModelsLfsFilesResponseItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.CreateModelsLfsFilesDuplicateResponseFailedItem>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.CreateModelsLfsFilesDuplicateResponseFailedItem2>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.GetModelsCommitsResponseItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.GetModelsCommitsResponseItemAuthor>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.GetModelsRefsResponseTag>))]
@@ -270,17 +306,27 @@ namespace HuggingFace
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.GetModelsRefsResponsePullRequest>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.CreateModelsPathsInfoResponseItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusJFrogScanPickleImport>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusJFrogScanChatTemplateFinding>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusProtectAiScanPickleImport>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusProtectAiScanChatTemplateFinding>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusAvScanPickleImport>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusAvScanChatTemplateFinding>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusPickleImportScanPickleImport>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusPickleImportScanChatTemplateFinding>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusVirusTotalScanPickleImport>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusVirusTotalScanChatTemplateFinding>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.CreateModelsPreuploadResponseFile>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.GetModelsTreeResponseItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusJFrogScanPickleImport>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusJFrogScanChatTemplateFinding>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusProtectAiScanPickleImport>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusProtectAiScanChatTemplateFinding>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusAvScanPickleImport>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusAvScanChatTemplateFinding>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusPickleImportScanPickleImport>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusPickleImportScanChatTemplateFinding>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusVirusTotalScanPickleImport>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusVirusTotalScanChatTemplateFinding>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.GetModelsScanResponseFilesWithIssue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, global::System.Collections.Generic.List<global::HuggingFace.GetModelsTagsByTypeResponseItem>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.GetModelsTagsByTypeResponseItem>))]
@@ -450,6 +496,10 @@ namespace HuggingFace
 
                     || typeToConvert == typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusJFrogScanPickleImportSafety?)
 
+                    || typeToConvert == typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusJFrogScanChatTemplateFindingLevel)
+
+                    || typeToConvert == typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusJFrogScanChatTemplateFindingLevel?)
+
                     || typeToConvert == typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusProtectAiScanStatus)
 
                     || typeToConvert == typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusProtectAiScanStatus?)
@@ -457,6 +507,10 @@ namespace HuggingFace
                     || typeToConvert == typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusProtectAiScanPickleImportSafety)
 
                     || typeToConvert == typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusProtectAiScanPickleImportSafety?)
+
+                    || typeToConvert == typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusProtectAiScanChatTemplateFindingLevel)
+
+                    || typeToConvert == typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusProtectAiScanChatTemplateFindingLevel?)
 
                     || typeToConvert == typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusAvScanStatus)
 
@@ -466,6 +520,10 @@ namespace HuggingFace
 
                     || typeToConvert == typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusAvScanPickleImportSafety?)
 
+                    || typeToConvert == typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusAvScanChatTemplateFindingLevel)
+
+                    || typeToConvert == typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusAvScanChatTemplateFindingLevel?)
+
                     || typeToConvert == typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusPickleImportScanStatus)
 
                     || typeToConvert == typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusPickleImportScanStatus?)
@@ -474,6 +532,10 @@ namespace HuggingFace
 
                     || typeToConvert == typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusPickleImportScanPickleImportSafety?)
 
+                    || typeToConvert == typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusPickleImportScanChatTemplateFindingLevel)
+
+                    || typeToConvert == typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusPickleImportScanChatTemplateFindingLevel?)
+
                     || typeToConvert == typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusVirusTotalScanStatus)
 
                     || typeToConvert == typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusVirusTotalScanStatus?)
@@ -481,6 +543,10 @@ namespace HuggingFace
                     || typeToConvert == typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusVirusTotalScanPickleImportSafety)
 
                     || typeToConvert == typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusVirusTotalScanPickleImportSafety?)
+
+                    || typeToConvert == typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusVirusTotalScanChatTemplateFindingLevel)
+
+                    || typeToConvert == typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusVirusTotalScanChatTemplateFindingLevel?)
 
                     || typeToConvert == typeof(global::HuggingFace.CreateModelsPreuploadResponseFileUploadMode)
 
@@ -522,6 +588,10 @@ namespace HuggingFace
 
                     || typeToConvert == typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusJFrogScanPickleImportSafety?)
 
+                    || typeToConvert == typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusJFrogScanChatTemplateFindingLevel)
+
+                    || typeToConvert == typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusJFrogScanChatTemplateFindingLevel?)
+
                     || typeToConvert == typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusProtectAiScanStatus)
 
                     || typeToConvert == typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusProtectAiScanStatus?)
@@ -529,6 +599,10 @@ namespace HuggingFace
                     || typeToConvert == typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusProtectAiScanPickleImportSafety)
 
                     || typeToConvert == typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusProtectAiScanPickleImportSafety?)
+
+                    || typeToConvert == typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusProtectAiScanChatTemplateFindingLevel)
+
+                    || typeToConvert == typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusProtectAiScanChatTemplateFindingLevel?)
 
                     || typeToConvert == typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusAvScanStatus)
 
@@ -538,6 +612,10 @@ namespace HuggingFace
 
                     || typeToConvert == typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusAvScanPickleImportSafety?)
 
+                    || typeToConvert == typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusAvScanChatTemplateFindingLevel)
+
+                    || typeToConvert == typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusAvScanChatTemplateFindingLevel?)
+
                     || typeToConvert == typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusPickleImportScanStatus)
 
                     || typeToConvert == typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusPickleImportScanStatus?)
@@ -546,6 +624,10 @@ namespace HuggingFace
 
                     || typeToConvert == typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusPickleImportScanPickleImportSafety?)
 
+                    || typeToConvert == typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusPickleImportScanChatTemplateFindingLevel)
+
+                    || typeToConvert == typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusPickleImportScanChatTemplateFindingLevel?)
+
                     || typeToConvert == typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusVirusTotalScanStatus)
 
                     || typeToConvert == typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusVirusTotalScanStatus?)
@@ -553,6 +635,10 @@ namespace HuggingFace
                     || typeToConvert == typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusVirusTotalScanPickleImportSafety)
 
                     || typeToConvert == typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusVirusTotalScanPickleImportSafety?)
+
+                    || typeToConvert == typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusVirusTotalScanChatTemplateFindingLevel)
+
+                    || typeToConvert == typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusVirusTotalScanChatTemplateFindingLevel?)
 
                     || typeToConvert == typeof(global::HuggingFace.GetModelsScanResponseFilesWithIssueLevel)
 
@@ -791,6 +877,16 @@ namespace HuggingFace
                     return new global::HuggingFace.JsonConverters.CreateModelsPathsInfoResponseItemSecurityFileStatusJFrogScanPickleImportSafetyNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusJFrogScanChatTemplateFindingLevel))
+                {
+                    return new global::HuggingFace.JsonConverters.CreateModelsPathsInfoResponseItemSecurityFileStatusJFrogScanChatTemplateFindingLevelJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusJFrogScanChatTemplateFindingLevel?))
+                {
+                    return new global::HuggingFace.JsonConverters.CreateModelsPathsInfoResponseItemSecurityFileStatusJFrogScanChatTemplateFindingLevelNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusProtectAiScanStatus))
                 {
                     return new global::HuggingFace.JsonConverters.CreateModelsPathsInfoResponseItemSecurityFileStatusProtectAiScanStatusJsonConverter();
@@ -809,6 +905,16 @@ namespace HuggingFace
                 if (typeToConvert == typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusProtectAiScanPickleImportSafety?))
                 {
                     return new global::HuggingFace.JsonConverters.CreateModelsPathsInfoResponseItemSecurityFileStatusProtectAiScanPickleImportSafetyNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusProtectAiScanChatTemplateFindingLevel))
+                {
+                    return new global::HuggingFace.JsonConverters.CreateModelsPathsInfoResponseItemSecurityFileStatusProtectAiScanChatTemplateFindingLevelJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusProtectAiScanChatTemplateFindingLevel?))
+                {
+                    return new global::HuggingFace.JsonConverters.CreateModelsPathsInfoResponseItemSecurityFileStatusProtectAiScanChatTemplateFindingLevelNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusAvScanStatus))
@@ -831,6 +937,16 @@ namespace HuggingFace
                     return new global::HuggingFace.JsonConverters.CreateModelsPathsInfoResponseItemSecurityFileStatusAvScanPickleImportSafetyNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusAvScanChatTemplateFindingLevel))
+                {
+                    return new global::HuggingFace.JsonConverters.CreateModelsPathsInfoResponseItemSecurityFileStatusAvScanChatTemplateFindingLevelJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusAvScanChatTemplateFindingLevel?))
+                {
+                    return new global::HuggingFace.JsonConverters.CreateModelsPathsInfoResponseItemSecurityFileStatusAvScanChatTemplateFindingLevelNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusPickleImportScanStatus))
                 {
                     return new global::HuggingFace.JsonConverters.CreateModelsPathsInfoResponseItemSecurityFileStatusPickleImportScanStatusJsonConverter();
@@ -851,6 +967,16 @@ namespace HuggingFace
                     return new global::HuggingFace.JsonConverters.CreateModelsPathsInfoResponseItemSecurityFileStatusPickleImportScanPickleImportSafetyNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusPickleImportScanChatTemplateFindingLevel))
+                {
+                    return new global::HuggingFace.JsonConverters.CreateModelsPathsInfoResponseItemSecurityFileStatusPickleImportScanChatTemplateFindingLevelJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusPickleImportScanChatTemplateFindingLevel?))
+                {
+                    return new global::HuggingFace.JsonConverters.CreateModelsPathsInfoResponseItemSecurityFileStatusPickleImportScanChatTemplateFindingLevelNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusVirusTotalScanStatus))
                 {
                     return new global::HuggingFace.JsonConverters.CreateModelsPathsInfoResponseItemSecurityFileStatusVirusTotalScanStatusJsonConverter();
@@ -869,6 +995,16 @@ namespace HuggingFace
                 if (typeToConvert == typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusVirusTotalScanPickleImportSafety?))
                 {
                     return new global::HuggingFace.JsonConverters.CreateModelsPathsInfoResponseItemSecurityFileStatusVirusTotalScanPickleImportSafetyNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusVirusTotalScanChatTemplateFindingLevel))
+                {
+                    return new global::HuggingFace.JsonConverters.CreateModelsPathsInfoResponseItemSecurityFileStatusVirusTotalScanChatTemplateFindingLevelJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::HuggingFace.CreateModelsPathsInfoResponseItemSecurityFileStatusVirusTotalScanChatTemplateFindingLevel?))
+                {
+                    return new global::HuggingFace.JsonConverters.CreateModelsPathsInfoResponseItemSecurityFileStatusVirusTotalScanChatTemplateFindingLevelNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::HuggingFace.CreateModelsPreuploadResponseFileUploadMode))
@@ -971,6 +1107,16 @@ namespace HuggingFace
                     return new global::HuggingFace.JsonConverters.GetModelsTreeResponseItemSecurityFileStatusJFrogScanPickleImportSafetyNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusJFrogScanChatTemplateFindingLevel))
+                {
+                    return new global::HuggingFace.JsonConverters.GetModelsTreeResponseItemSecurityFileStatusJFrogScanChatTemplateFindingLevelJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusJFrogScanChatTemplateFindingLevel?))
+                {
+                    return new global::HuggingFace.JsonConverters.GetModelsTreeResponseItemSecurityFileStatusJFrogScanChatTemplateFindingLevelNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusProtectAiScanStatus))
                 {
                     return new global::HuggingFace.JsonConverters.GetModelsTreeResponseItemSecurityFileStatusProtectAiScanStatusJsonConverter();
@@ -989,6 +1135,16 @@ namespace HuggingFace
                 if (typeToConvert == typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusProtectAiScanPickleImportSafety?))
                 {
                     return new global::HuggingFace.JsonConverters.GetModelsTreeResponseItemSecurityFileStatusProtectAiScanPickleImportSafetyNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusProtectAiScanChatTemplateFindingLevel))
+                {
+                    return new global::HuggingFace.JsonConverters.GetModelsTreeResponseItemSecurityFileStatusProtectAiScanChatTemplateFindingLevelJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusProtectAiScanChatTemplateFindingLevel?))
+                {
+                    return new global::HuggingFace.JsonConverters.GetModelsTreeResponseItemSecurityFileStatusProtectAiScanChatTemplateFindingLevelNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusAvScanStatus))
@@ -1011,6 +1167,16 @@ namespace HuggingFace
                     return new global::HuggingFace.JsonConverters.GetModelsTreeResponseItemSecurityFileStatusAvScanPickleImportSafetyNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusAvScanChatTemplateFindingLevel))
+                {
+                    return new global::HuggingFace.JsonConverters.GetModelsTreeResponseItemSecurityFileStatusAvScanChatTemplateFindingLevelJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusAvScanChatTemplateFindingLevel?))
+                {
+                    return new global::HuggingFace.JsonConverters.GetModelsTreeResponseItemSecurityFileStatusAvScanChatTemplateFindingLevelNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusPickleImportScanStatus))
                 {
                     return new global::HuggingFace.JsonConverters.GetModelsTreeResponseItemSecurityFileStatusPickleImportScanStatusJsonConverter();
@@ -1031,6 +1197,16 @@ namespace HuggingFace
                     return new global::HuggingFace.JsonConverters.GetModelsTreeResponseItemSecurityFileStatusPickleImportScanPickleImportSafetyNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusPickleImportScanChatTemplateFindingLevel))
+                {
+                    return new global::HuggingFace.JsonConverters.GetModelsTreeResponseItemSecurityFileStatusPickleImportScanChatTemplateFindingLevelJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusPickleImportScanChatTemplateFindingLevel?))
+                {
+                    return new global::HuggingFace.JsonConverters.GetModelsTreeResponseItemSecurityFileStatusPickleImportScanChatTemplateFindingLevelNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusVirusTotalScanStatus))
                 {
                     return new global::HuggingFace.JsonConverters.GetModelsTreeResponseItemSecurityFileStatusVirusTotalScanStatusJsonConverter();
@@ -1049,6 +1225,16 @@ namespace HuggingFace
                 if (typeToConvert == typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusVirusTotalScanPickleImportSafety?))
                 {
                     return new global::HuggingFace.JsonConverters.GetModelsTreeResponseItemSecurityFileStatusVirusTotalScanPickleImportSafetyNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusVirusTotalScanChatTemplateFindingLevel))
+                {
+                    return new global::HuggingFace.JsonConverters.GetModelsTreeResponseItemSecurityFileStatusVirusTotalScanChatTemplateFindingLevelJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::HuggingFace.GetModelsTreeResponseItemSecurityFileStatusVirusTotalScanChatTemplateFindingLevel?))
+                {
+                    return new global::HuggingFace.JsonConverters.GetModelsTreeResponseItemSecurityFileStatusVirusTotalScanChatTemplateFindingLevelNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::HuggingFace.GetModelsScanResponseFilesWithIssueLevel))

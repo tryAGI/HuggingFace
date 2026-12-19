@@ -71,6 +71,12 @@ namespace HuggingFace
         public required bool IsPro { get; set; }
 
         /// <summary>
+        /// The agent the OAuth token acts as, on behalf of the user
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("agent")]
+        public global::HuggingFace.GetOauthUserinfoResponseAgent? Agent { get; set; }
+
+        /// <summary>
         /// Whether the user has access to billing. You should check `canPay` first.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("canPay")]
@@ -140,6 +146,9 @@ namespace HuggingFace
         /// <param name="hardwareItems">
         /// The user's hardware items, if the `profile` scope is granted and the user did not set them as private
         /// </param>
+        /// <param name="agent">
+        /// The agent the OAuth token acts as, on behalf of the user
+        /// </param>
         /// <param name="canPay">
         /// Whether the user has access to billing. You should check `canPay` first.
         /// </param>
@@ -162,6 +171,7 @@ namespace HuggingFace
             string? email,
             bool? emailVerified,
             global::System.Collections.Generic.IList<global::HuggingFace.GetOauthUserinfoResponseHardwareItem>? hardwareItems,
+            global::HuggingFace.GetOauthUserinfoResponseAgent? agent,
             bool? canPay,
             global::HuggingFace.GetOauthUserinfoResponseBillingMode? billingMode)
         {
@@ -175,6 +185,7 @@ namespace HuggingFace
             this.EmailVerified = emailVerified;
             this.HardwareItems = hardwareItems;
             this.IsPro = isPro;
+            this.Agent = agent;
             this.CanPay = canPay;
             this.BillingMode = billingMode;
             this.Groups = groups ?? throw new global::System.ArgumentNullException(nameof(groups));

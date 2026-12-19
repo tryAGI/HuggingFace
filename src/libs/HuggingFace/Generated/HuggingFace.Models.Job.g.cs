@@ -50,6 +50,12 @@ namespace HuggingFace
         /// <summary>
         ///
         /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("pendingTimeout")]
+        public double? PendingTimeout { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("environment")]
         [global::System.Text.Json.Serialization.JsonRequired]
         public required global::System.Collections.Generic.Dictionary<string, string> Environment { get; set; }
@@ -174,6 +180,7 @@ namespace HuggingFace
         /// <param name="spaceId"></param>
         /// <param name="dockerImage"></param>
         /// <param name="timeout"></param>
+        /// <param name="pendingTimeout"></param>
         /// <param name="secrets"></param>
         /// <param name="command"></param>
         /// <param name="arguments"></param>
@@ -205,6 +212,7 @@ namespace HuggingFace
             string? spaceId,
             string? dockerImage,
             double? timeout,
+            double? pendingTimeout,
             global::System.Collections.Generic.Dictionary<string, object?>? secrets,
             global::System.Collections.Generic.IList<string>? command,
             global::System.Collections.Generic.IList<string>? arguments,
@@ -225,6 +233,7 @@ namespace HuggingFace
             this.SpaceId = spaceId;
             this.DockerImage = dockerImage;
             this.Timeout = timeout;
+            this.PendingTimeout = pendingTimeout;
             this.Environment = environment ?? throw new global::System.ArgumentNullException(nameof(environment));
             this.Secrets = secrets;
             this.Command = command;
