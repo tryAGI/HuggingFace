@@ -61,7 +61,7 @@ namespace HuggingFace
         ///   "value": {<br/>
         ///     "summary": "string (REQUIRED)",<br/>
         ///     "description": "string (OPTIONAL - defaults to empty string)",<br/>
-        ///     "parentCommit": "string (OPTIONAL - 40-character hex SHA)"<br/>
+        ///     "parentCommit": "string (OPTIONAL - full commit SHA, 40 or 64 hex characters)"<br/>
         ///   }<br/>
         /// }<br/>
         /// {<br/>
@@ -95,7 +95,7 @@ namespace HuggingFace
         /// {<br/>
         ///   "summary": "string (REQUIRED)",<br/>
         ///   "description": "string (OPTIONAL - defaults to empty string)",<br/>
-        ///   "parentCommit": "string (OPTIONAL - 40-character hex SHA)"<br/>
+        ///   "parentCommit": "string (OPTIONAL - full commit SHA, 40 or 64 hex characters)"<br/>
         ///   "files": [<br/>
         ///     {<br/>
         ///       "path": "string (REQUIRED)",<br/>
@@ -170,7 +170,7 @@ namespace HuggingFace
         ///   "value": {<br/>
         ///     "summary": "string (REQUIRED)",<br/>
         ///     "description": "string (OPTIONAL - defaults to empty string)",<br/>
-        ///     "parentCommit": "string (OPTIONAL - 40-character hex SHA)"<br/>
+        ///     "parentCommit": "string (OPTIONAL - full commit SHA, 40 or 64 hex characters)"<br/>
         ///   }<br/>
         /// }<br/>
         /// {<br/>
@@ -204,7 +204,7 @@ namespace HuggingFace
         /// {<br/>
         ///   "summary": "string (REQUIRED)",<br/>
         ///   "description": "string (OPTIONAL - defaults to empty string)",<br/>
-        ///   "parentCommit": "string (OPTIONAL - 40-character hex SHA)"<br/>
+        ///   "parentCommit": "string (OPTIONAL - full commit SHA, 40 or 64 hex characters)"<br/>
         ///   "files": [<br/>
         ///     {<br/>
         ///       "path": "string (REQUIRED)",<br/>
@@ -561,7 +561,7 @@ namespace HuggingFace
                                 {
                                     throw global::HuggingFace.ApiException.Create(
                                         statusCode: __response.StatusCode,
-                                        message: __content ?? __response.ReasonPhrase ?? string.Empty,
+                                        message: __content is { Length: > 0 } ? __content : __response.ReasonPhrase ?? string.Empty,
                                         innerException: __ex,
                                         responseBody: __content,
                                         responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -606,7 +606,7 @@ namespace HuggingFace
 
                                     throw global::HuggingFace.ApiException.Create(
                                         statusCode: __response.StatusCode,
-                                        message: __content ?? __response.ReasonPhrase ?? string.Empty,
+                                        message: __content is { Length: > 0 } ? __content : __response.ReasonPhrase ?? string.Empty,
                                         innerException: __ex,
                                         responseBody: __content,
                                         responseHeaders: global::System.Linq.Enumerable.ToDictionary(

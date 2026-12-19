@@ -205,6 +205,11 @@ namespace HuggingFace
         public UsersClient Users { get; }
 
         /// <summary>
+        /// VPS. The following endpoints manage VPS: long-lived instances owned by a user or an organization.
+        /// </summary>
+        public VpsClient Vps { get; }
+
+        /// <summary>
         /// Webhooks. The following endpoints are for use with webhooks.
         /// </summary>
         public WebhooksClient Webhooks { get; }

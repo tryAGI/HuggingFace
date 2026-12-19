@@ -67,6 +67,12 @@ namespace HuggingFace
         public int? TimeoutSeconds { get; set; }
 
         /// <summary>
+        /// Seconds the job may wait for hardware to be scheduled before it fails. Defaults to 86400 (24 hours).
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("schedulingTimeoutSeconds")]
+        public int? SchedulingTimeoutSeconds { get; set; }
+
+        /// <summary>
         /// Max number of attempts to make. For example, if you set this to 3, the job will be retried up to 2 times if it fails.<br/>
         /// Default Value: 1
         /// </summary>
@@ -80,7 +86,7 @@ namespace HuggingFace
         public global::System.Collections.Generic.Dictionary<string, string>? Labels { get; set; }
 
         /// <summary>
-        /// HuggingFace Buckets or Repos to mount as volumes in the job container.
+        /// HuggingFace Buckets or Repos to mount in the job container. A `container-creds` volume mounts a docker `config.json` for one cr.hf.co container repo at `mountPath`, with push rights when `readOnly` is false.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("volumes")]
         public global::System.Collections.Generic.IList<global::HuggingFace.CreateSettingsWebhooksRequestJobVariant2Volume>? Volumes { get; set; }
@@ -131,6 +137,9 @@ namespace HuggingFace
         /// <param name="timeoutSeconds">
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </param>
+        /// <param name="schedulingTimeoutSeconds">
+        /// Seconds the job may wait for hardware to be scheduled before it fails. Defaults to 86400 (24 hours).
+        /// </param>
         /// <param name="attempts">
         /// Max number of attempts to make. For example, if you set this to 3, the job will be retried up to 2 times if it fails.<br/>
         /// Default Value: 1
@@ -139,7 +148,7 @@ namespace HuggingFace
         /// Labels for the job as key-value pairs. Both keys and values must be max 100 characters and contain only alphanumeric characters, dashes, and underscores.
         /// </param>
         /// <param name="volumes">
-        /// HuggingFace Buckets or Repos to mount as volumes in the job container.
+        /// HuggingFace Buckets or Repos to mount in the job container. A `container-creds` volume mounts a docker `config.json` for one cr.hf.co container repo at `mountPath`, with push rights when `readOnly` is false.
         /// </param>
         /// <param name="expose">
         /// Ports to expose publicly through the jobs proxy. Each port is reachable at `https://&lt;job_id&gt;--&lt;port&gt;.&lt;jobs-public-domain&gt;`. Access requires a HF token with read access to the job's namespace, except for ports also listed in `portsPublic`.
@@ -164,6 +173,7 @@ namespace HuggingFace
             global::System.Collections.Generic.Dictionary<string, string>? secrets,
             global::HuggingFace.CreateSettingsWebhooksRequestJobVariant2Arch? arch,
             int? timeoutSeconds,
+            int? schedulingTimeoutSeconds,
             int? attempts,
             global::System.Collections.Generic.Dictionary<string, string>? labels,
             global::System.Collections.Generic.IList<global::HuggingFace.CreateSettingsWebhooksRequestJobVariant2Volume>? volumes,
@@ -181,6 +191,7 @@ namespace HuggingFace
             this.Flavor = flavor;
             this.Arch = arch;
             this.TimeoutSeconds = timeoutSeconds;
+            this.SchedulingTimeoutSeconds = schedulingTimeoutSeconds;
             this.Attempts = attempts;
             this.Labels = labels;
             this.Volumes = volumes;

@@ -15,6 +15,10 @@ namespace HuggingFace
         /// <summary>
         ///
         /// </summary>
+        ContainerCreds,
+        /// <summary>
+        ///
+        /// </summary>
         Dataset,
         /// <summary>
         ///
@@ -39,6 +43,7 @@ namespace HuggingFace
             return value switch
             {
                 CreateScheduledJobsRequestJobSpecVariant1VolumeType.Bucket => "bucket",
+                CreateScheduledJobsRequestJobSpecVariant1VolumeType.ContainerCreds => "container-creds",
                 CreateScheduledJobsRequestJobSpecVariant1VolumeType.Dataset => "dataset",
                 CreateScheduledJobsRequestJobSpecVariant1VolumeType.Model => "model",
                 CreateScheduledJobsRequestJobSpecVariant1VolumeType.Space => "space",
@@ -53,6 +58,7 @@ namespace HuggingFace
             return value switch
             {
                 "bucket" => CreateScheduledJobsRequestJobSpecVariant1VolumeType.Bucket,
+                "container-creds" => CreateScheduledJobsRequestJobSpecVariant1VolumeType.ContainerCreds,
                 "dataset" => CreateScheduledJobsRequestJobSpecVariant1VolumeType.Dataset,
                 "model" => CreateScheduledJobsRequestJobSpecVariant1VolumeType.Model,
                 "space" => CreateScheduledJobsRequestJobSpecVariant1VolumeType.Space,
