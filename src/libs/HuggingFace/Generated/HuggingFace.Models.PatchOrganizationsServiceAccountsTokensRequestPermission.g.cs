@@ -68,6 +68,10 @@ namespace HuggingFace
         ///
         /// </summary>
         ResourceGroupWrite,
+        /// <summary>
+        ///
+        /// </summary>
+        VpsWrite,
     }
 
     /// <summary>
@@ -97,6 +101,7 @@ namespace HuggingFace
                 PatchOrganizationsServiceAccountsTokensRequestPermission.RepoContributeWrite => "repo.contribute.write",
                 PatchOrganizationsServiceAccountsTokensRequestPermission.RepoWrite => "repo.write",
                 PatchOrganizationsServiceAccountsTokensRequestPermission.ResourceGroupWrite => "resourceGroup.write",
+                PatchOrganizationsServiceAccountsTokensRequestPermission.VpsWrite => "vps.write",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -122,6 +127,7 @@ namespace HuggingFace
                 "repo.contribute.write" => PatchOrganizationsServiceAccountsTokensRequestPermission.RepoContributeWrite,
                 "repo.write" => PatchOrganizationsServiceAccountsTokensRequestPermission.RepoWrite,
                 "resourceGroup.write" => PatchOrganizationsServiceAccountsTokensRequestPermission.ResourceGroupWrite,
+                "vps.write" => PatchOrganizationsServiceAccountsTokensRequestPermission.VpsWrite,
                 _ => null,
             };
         }

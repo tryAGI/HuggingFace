@@ -28,6 +28,12 @@ namespace HuggingFace
         public string? GitIgnore { get; set; }
 
         /// <summary>
+        /// Set to true to receive `uploadMode: "xet"` for large files in Xet V2 repositories and commit them with `lfsFile` entries of `algo: "xet"`. Otherwise they get `uploadMode: "lfs"`, upload with Xet, and commit the sha256.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("supportsXetUploadMode")]
+        public bool? SupportsXetUploadMode { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -43,17 +49,22 @@ namespace HuggingFace
         /// <param name="gitIgnore">
         /// Content of the .gitignore file for the revision. Optional, otherwise takes the existing content of `.gitignore` for the revision.
         /// </param>
+        /// <param name="supportsXetUploadMode">
+        /// Set to true to receive `uploadMode: "xet"` for large files in Xet V2 repositories and commit them with `lfsFile` entries of `algo: "xet"`. Otherwise they get `uploadMode: "lfs"`, upload with Xet, and commit the sha256.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public CreateDatasetsPreuploadRequest(
             global::System.Collections.Generic.IList<global::HuggingFace.CreateDatasetsPreuploadRequestFile> files,
             string? gitAttributes,
-            string? gitIgnore)
+            string? gitIgnore,
+            bool? supportsXetUploadMode)
         {
             this.Files = files ?? throw new global::System.ArgumentNullException(nameof(files));
             this.GitAttributes = gitAttributes;
             this.GitIgnore = gitIgnore;
+            this.SupportsXetUploadMode = supportsXetUploadMode;
         }
 
         /// <summary>

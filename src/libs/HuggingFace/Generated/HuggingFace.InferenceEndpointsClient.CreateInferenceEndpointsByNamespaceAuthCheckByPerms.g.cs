@@ -34,6 +34,7 @@ namespace HuggingFace
             ref string? creatorId,
             ref string? incurCost,
             ref string? resourceGroupId,
+            ref string? billedResourceGroupId,
             ref string? repoId);
         partial void PrepareCreateInferenceEndpointsByNamespaceAuthCheckByPermsRequest(
             global::System.Net.Http.HttpClient httpClient,
@@ -45,6 +46,7 @@ namespace HuggingFace
             string? creatorId,
             string? incurCost,
             string? resourceGroupId,
+            string? billedResourceGroupId,
             string? repoId);
         partial void ProcessCreateInferenceEndpointsByNamespaceAuthCheckByPermsResponse(
             global::System.Net.Http.HttpClient httpClient,
@@ -66,6 +68,9 @@ namespace HuggingFace
         /// <param name="creatorId"></param>
         /// <param name="incurCost"></param>
         /// <param name="resourceGroupId"></param>
+        /// <param name="billedResourceGroupId">
+        /// Resource group the endpoint is billed to, checked against its spend limit when `incur_cost` is set. Unlike `resource_group_id`, it doesn't change the access check.
+        /// </param>
         /// <param name="repoId"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
@@ -78,6 +83,7 @@ namespace HuggingFace
             string? creatorId = default,
             string? incurCost = default,
             string? resourceGroupId = default,
+            string? billedResourceGroupId = default,
             string? repoId = default,
             global::HuggingFace.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
@@ -90,6 +96,7 @@ namespace HuggingFace
                 creatorId: creatorId,
                 incurCost: incurCost,
                 resourceGroupId: resourceGroupId,
+                billedResourceGroupId: billedResourceGroupId,
                 repoId: repoId,
                 requestOptions: requestOptions,
                 cancellationToken: cancellationToken
@@ -108,6 +115,9 @@ namespace HuggingFace
         /// <param name="creatorId"></param>
         /// <param name="incurCost"></param>
         /// <param name="resourceGroupId"></param>
+        /// <param name="billedResourceGroupId">
+        /// Resource group the endpoint is billed to, checked against its spend limit when `incur_cost` is set. Unlike `resource_group_id`, it doesn't change the access check.
+        /// </param>
         /// <param name="repoId"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
@@ -120,6 +130,7 @@ namespace HuggingFace
             string? creatorId = default,
             string? incurCost = default,
             string? resourceGroupId = default,
+            string? billedResourceGroupId = default,
             string? repoId = default,
             global::HuggingFace.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
@@ -135,6 +146,7 @@ namespace HuggingFace
                 creatorId: ref creatorId,
                 incurCost: ref incurCost,
                 resourceGroupId: ref resourceGroupId,
+                billedResourceGroupId: ref billedResourceGroupId,
                 repoId: ref repoId);
 
 
@@ -169,6 +181,7 @@ namespace HuggingFace
                                 .AddOptionalParameter("creator_id", creatorId)
                                 .AddOptionalParameter("incur_cost", incurCost)
                                 .AddOptionalParameter("resource_group_id", resourceGroupId)
+                                .AddOptionalParameter("billed_resource_group_id", billedResourceGroupId)
                                 .AddOptionalParameter("repo_id", repoId)
                                 ;
                             var __path = __pathBuilder.ToString();
@@ -218,6 +231,7 @@ namespace HuggingFace
                     creatorId: creatorId,
                     incurCost: incurCost,
                     resourceGroupId: resourceGroupId,
+                    billedResourceGroupId: billedResourceGroupId,
                     repoId: repoId);
 
                 return __httpRequest;
@@ -431,7 +445,7 @@ namespace HuggingFace
                                 {
                                     throw global::HuggingFace.ApiException.Create(
                                         statusCode: __response.StatusCode,
-                                        message: __content ?? __response.ReasonPhrase ?? string.Empty,
+                                        message: __content is { Length: > 0 } ? __content : __response.ReasonPhrase ?? string.Empty,
                                         innerException: __ex,
                                         responseBody: __content,
                                         responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -476,7 +490,7 @@ namespace HuggingFace
 
                                     throw global::HuggingFace.ApiException.Create(
                                         statusCode: __response.StatusCode,
-                                        message: __content ?? __response.ReasonPhrase ?? string.Empty,
+                                        message: __content is { Length: > 0 } ? __content : __response.ReasonPhrase ?? string.Empty,
                                         innerException: __ex,
                                         responseBody: __content,
                                         responseHeaders: global::System.Linq.Enumerable.ToDictionary(

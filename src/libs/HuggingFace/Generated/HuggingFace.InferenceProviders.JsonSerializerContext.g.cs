@@ -29,8 +29,6 @@ namespace HuggingFace
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreatePartnersModelsRequestVariant2Task), TypeInfoPropertyName = "CreatePartnersModelsRequestVariant2Task2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.PutPartnersModelsStatusRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.PutPartnersModelsStatusRequestStatus), TypeInfoPropertyName = "PutPartnersModelsStatusRequestStatus2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetPartnersModelsProvider), TypeInfoPropertyName = "GetPartnersModelsProvider2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetPartnersModelsStatus), TypeInfoPropertyName = "GetPartnersModelsStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreatePartnersModelsProvider), TypeInfoPropertyName = "CreatePartnersModelsProvider2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.PutPartnersModelsStatusProvider), TypeInfoPropertyName = "PutPartnersModelsStatusProvider2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, object?>), TypeInfoPropertyName = "DictionaryStringObject_System_Collections_Generic_Dictionary_string_object_3")]
@@ -41,8 +39,6 @@ namespace HuggingFace
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreatePartnersModelsRequestVariant2Status?), TypeInfoPropertyName = "NullableCreatePartnersModelsRequestVariant2Status2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreatePartnersModelsRequestVariant2Task?), TypeInfoPropertyName = "NullableCreatePartnersModelsRequestVariant2Task2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.PutPartnersModelsStatusRequestStatus?), TypeInfoPropertyName = "NullablePutPartnersModelsStatusRequestStatus2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetPartnersModelsProvider?), TypeInfoPropertyName = "NullableGetPartnersModelsProvider2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetPartnersModelsStatus?), TypeInfoPropertyName = "NullableGetPartnersModelsStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreatePartnersModelsProvider?), TypeInfoPropertyName = "NullableCreatePartnersModelsProvider2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.PutPartnersModelsStatusProvider?), TypeInfoPropertyName = "NullablePutPartnersModelsStatusProvider2")]
     internal sealed partial class InferenceProvidersSourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
@@ -139,14 +135,6 @@ namespace HuggingFace
 
                     || typeToConvert == typeof(global::HuggingFace.PutPartnersModelsStatusRequestStatus?)
 
-                    || typeToConvert == typeof(global::HuggingFace.GetPartnersModelsProvider)
-
-                    || typeToConvert == typeof(global::HuggingFace.GetPartnersModelsProvider?)
-
-                    || typeToConvert == typeof(global::HuggingFace.GetPartnersModelsStatus)
-
-                    || typeToConvert == typeof(global::HuggingFace.GetPartnersModelsStatus?)
-
                     || typeToConvert == typeof(global::HuggingFace.CreatePartnersModelsProvider)
 
                     || typeToConvert == typeof(global::HuggingFace.CreatePartnersModelsProvider?)
@@ -218,26 +206,6 @@ namespace HuggingFace
                 if (typeToConvert == typeof(global::HuggingFace.PutPartnersModelsStatusRequestStatus?))
                 {
                     return new global::HuggingFace.JsonConverters.PutPartnersModelsStatusRequestStatusNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::HuggingFace.GetPartnersModelsProvider))
-                {
-                    return new global::HuggingFace.JsonConverters.GetPartnersModelsProviderJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::HuggingFace.GetPartnersModelsProvider?))
-                {
-                    return new global::HuggingFace.JsonConverters.GetPartnersModelsProviderNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::HuggingFace.GetPartnersModelsStatus))
-                {
-                    return new global::HuggingFace.JsonConverters.GetPartnersModelsStatusJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::HuggingFace.GetPartnersModelsStatus?))
-                {
-                    return new global::HuggingFace.JsonConverters.GetPartnersModelsStatusNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::HuggingFace.CreatePartnersModelsProvider))

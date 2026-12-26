@@ -34,6 +34,12 @@ namespace HuggingFace
         public global::HuggingFace.GetWhoamiV2ResponseAuthResource? Resource { get; set; }
 
         /// <summary>
+        /// The agent the OAuth token acts as, on behalf of the user
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("agent")]
+        public global::HuggingFace.GetWhoamiV2ResponseAuthAgent? Agent { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -46,6 +52,9 @@ namespace HuggingFace
         /// <param name="accessToken"></param>
         /// <param name="expiresAt"></param>
         /// <param name="resource"></param>
+        /// <param name="agent">
+        /// The agent the OAuth token acts as, on behalf of the user
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -53,12 +62,14 @@ namespace HuggingFace
             string type,
             global::HuggingFace.GetWhoamiV2ResponseAuthAccessToken? accessToken,
             global::System.DateTime? expiresAt,
-            global::HuggingFace.GetWhoamiV2ResponseAuthResource? resource)
+            global::HuggingFace.GetWhoamiV2ResponseAuthResource? resource,
+            global::HuggingFace.GetWhoamiV2ResponseAuthAgent? agent)
         {
             this.Type = type ?? throw new global::System.ArgumentNullException(nameof(type));
             this.AccessToken = accessToken;
             this.ExpiresAt = expiresAt;
             this.Resource = resource;
+            this.Agent = agent;
         }
 
         /// <summary>

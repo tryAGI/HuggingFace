@@ -31,7 +31,19 @@ namespace HuggingFace
         /// <summary>
         ///
         /// </summary>
+        Akeratos,
+        /// <summary>
+        ///
+        /// </summary>
+        Alkove,
+        /// <summary>
+        ///
+        /// </summary>
         Allennlp,
+        /// <summary>
+        ///
+        /// </summary>
+        Amafloat,
         /// <summary>
         ///
         /// </summary>
@@ -40,6 +52,10 @@ namespace HuggingFace
         ///
         /// </summary>
         Anemoi,
+        /// <summary>
+        ///
+        /// </summary>
+        Antinet,
         /// <summary>
         ///
         /// </summary>
@@ -68,6 +84,14 @@ namespace HuggingFace
         ///
         /// </summary>
         BagelMot,
+        /// <summary>
+        ///
+        /// </summary>
+        Basalt,
+        /// <summary>
+        ///
+        /// </summary>
+        Basedecision,
         /// <summary>
         ///
         /// </summary>
@@ -143,11 +167,19 @@ namespace HuggingFace
         /// <summary>
         ///
         /// </summary>
+        Chessqueries,
+        /// <summary>
+        ///
+        /// </summary>
         Chexmix,
         /// <summary>
         ///
         /// </summary>
         ChronosForecasting,
+        /// <summary>
+        ///
+        /// </summary>
+        CircuitTracer,
         /// <summary>
         ///
         /// </summary>
@@ -176,6 +208,10 @@ namespace HuggingFace
         ///
         /// </summary>
         Comet,
+        /// <summary>
+        ///
+        /// </summary>
+        Cooperscene,
         /// <summary>
         ///
         /// </summary>
@@ -219,6 +255,14 @@ namespace HuggingFace
         /// <summary>
         ///
         /// </summary>
+        DesertAnt,
+        /// <summary>
+        ///
+        /// </summary>
+        Dewml,
+        /// <summary>
+        ///
+        /// </summary>
         DiaTts,
         /// <summary>
         ///
@@ -259,6 +303,18 @@ namespace HuggingFace
         /// <summary>
         ///
         /// </summary>
+        DudzKestrel,
+        /// <summary>
+        ///
+        /// </summary>
+        DuoWorldModel,
+        /// <summary>
+        ///
+        /// </summary>
+        Easydetect,
+        /// <summary>
+        ///
+        /// </summary>
         Edsnlp,
         /// <summary>
         ///
@@ -279,6 +335,14 @@ namespace HuggingFace
         /// <summary>
         ///
         /// </summary>
+        Epicl,
+        /// <summary>
+        ///
+        /// </summary>
+        Erallm,
+        /// <summary>
+        ///
+        /// </summary>
         Espnet,
         /// <summary>
         ///
@@ -287,7 +351,15 @@ namespace HuggingFace
         /// <summary>
         ///
         /// </summary>
+        F2edit,
+        /// <summary>
+        ///
+        /// </summary>
         F5Tts,
+        /// <summary>
+        ///
+        /// </summary>
+        FahrFace,
         /// <summary>
         ///
         /// </summary>
@@ -323,7 +395,19 @@ namespace HuggingFace
         /// <summary>
         ///
         /// </summary>
+        Flide,
+        /// <summary>
+        ///
+        /// </summary>
         Fme,
+        /// <summary>
+        ///
+        /// </summary>
+        Fse,
+        /// <summary>
+        ///
+        /// </summary>
+        Gapiring,
         /// <summary>
         ///
         /// </summary>
@@ -359,6 +443,10 @@ namespace HuggingFace
         /// <summary>
         ///
         /// </summary>
+        Glyd,
+        /// <summary>
+        ///
+        /// </summary>
         GlyphByt5,
         /// <summary>
         ///
@@ -387,7 +475,15 @@ namespace HuggingFace
         /// <summary>
         ///
         /// </summary>
+        Holobrain,
+        /// <summary>
+        ///
+        /// </summary>
         Holomotion,
+        /// <summary>
+        ///
+        /// </summary>
+        HrxLoom,
         /// <summary>
         ///
         /// </summary>
@@ -419,6 +515,10 @@ namespace HuggingFace
         /// <summary>
         ///
         /// </summary>
+        Imrnns,
+        /// <summary>
+        ///
+        /// </summary>
         Imstoucan,
         /// <summary>
         ///
@@ -436,6 +536,14 @@ namespace HuggingFace
         ///
         /// </summary>
         Intellifold,
+        /// <summary>
+        ///
+        /// </summary>
+        InworldSava,
+        /// <summary>
+        ///
+        /// </summary>
+        InworldVoiceIsolation,
         /// <summary>
         ///
         /// </summary>
@@ -471,6 +579,10 @@ namespace HuggingFace
         /// <summary>
         ///
         /// </summary>
+        Konfai,
+        /// <summary>
+        ///
+        /// </summary>
         Kronos,
         /// <summary>
         ///
@@ -487,11 +599,31 @@ namespace HuggingFace
         /// <summary>
         ///
         /// </summary>
+        Libreyolo,
+        /// <summary>
+        ///
+        /// </summary>
         Lightglue,
         /// <summary>
         ///
         /// </summary>
         LightningIr,
+        /// <summary>
+        ///
+        /// </summary>
+        LimxDynamics,
+        /// <summary>
+        ///
+        /// </summary>
+        LingbotMap,
+        /// <summary>
+        ///
+        /// </summary>
+        LinnetTts,
+        /// <summary>
+        ///
+        /// </summary>
+        Liteparse,
         /// <summary>
         ///
         /// </summary>
@@ -535,6 +667,10 @@ namespace HuggingFace
         /// <summary>
         ///
         /// </summary>
+        MagentaRealtime3,
+        /// <summary>
+        ///
+        /// </summary>
         Magi1,
         /// <summary>
         ///
@@ -547,6 +683,14 @@ namespace HuggingFace
         /// <summary>
         ///
         /// </summary>
+        Mantle,
+        /// <summary>
+        ///
+        /// </summary>
+        Marcos,
+        /// <summary>
+        ///
+        /// </summary>
         Mars5Tts,
         /// <summary>
         ///
@@ -556,6 +700,10 @@ namespace HuggingFace
         ///
         /// </summary>
         Mect,
+        /// <summary>
+        ///
+        /// </summary>
+        Mediapipe,
         /// <summary>
         ///
         /// </summary>
@@ -591,6 +739,10 @@ namespace HuggingFace
         /// <summary>
         ///
         /// </summary>
+        MinicpmOcr,
+        /// <summary>
+        ///
+        /// </summary>
         MinimaxH3,
         /// <summary>
         ///
@@ -599,7 +751,15 @@ namespace HuggingFace
         /// <summary>
         ///
         /// </summary>
+        Mjlab,
+        /// <summary>
+        ///
+        /// </summary>
         MlAgents,
+        /// <summary>
+        ///
+        /// </summary>
+        MlFlito,
         /// <summary>
         ///
         /// </summary>
@@ -608,6 +768,10 @@ namespace HuggingFace
         ///
         /// </summary>
         MlcLlm,
+        /// <summary>
+        ///
+        /// </summary>
+        Mlpf,
         /// <summary>
         ///
         /// </summary>
@@ -651,6 +815,14 @@ namespace HuggingFace
         /// <summary>
         ///
         /// </summary>
+        Neurobrix,
+        /// <summary>
+        ///
+        /// </summary>
+        Nexttransformer,
+        /// <summary>
+        ///
+        /// </summary>
         Ninfer,
         /// <summary>
         ///
@@ -660,6 +832,18 @@ namespace HuggingFace
         ///
         /// </summary>
         NvMedtech,
+        /// <summary>
+        ///
+        /// </summary>
+        NyraForcedAligner,
+        /// <summary>
+        ///
+        /// </summary>
+        OnnxAsr,
+        /// <summary>
+        ///
+        /// </summary>
+        OnnxruntimeGenai,
         /// <summary>
         ///
         /// </summary>
@@ -679,7 +863,15 @@ namespace HuggingFace
         /// <summary>
         ///
         /// </summary>
+        Opencomplex2,
+        /// <summary>
+        ///
+        /// </summary>
         Opendde,
+        /// <summary>
+        ///
+        /// </summary>
+        Opendecision,
         /// <summary>
         ///
         /// </summary>
@@ -707,11 +899,27 @@ namespace HuggingFace
         /// <summary>
         ///
         /// </summary>
+        PikaH3Flex,
+        /// <summary>
+        ///
+        /// </summary>
         Piper,
         /// <summary>
         ///
         /// </summary>
+        Pixeldense,
+        /// <summary>
+        ///
+        /// </summary>
         PocketTts,
+        /// <summary>
+        ///
+        /// </summary>
+        Pqgan,
+        /// <summary>
+        ///
+        /// </summary>
+        Protomotions,
         /// <summary>
         ///
         /// </summary>
@@ -727,11 +935,19 @@ namespace HuggingFace
         /// <summary>
         ///
         /// </summary>
+        Py123dGarage,
+        /// <summary>
+        ///
+        /// </summary>
         PyannoteAudio,
         /// <summary>
         ///
         /// </summary>
         Pythae,
+        /// <summary>
+        ///
+        /// </summary>
+        QuantumMorphLaboratory,
         /// <summary>
         ///
         /// </summary>
@@ -743,7 +959,15 @@ namespace HuggingFace
         /// <summary>
         ///
         /// </summary>
+        Radiance,
+        /// <summary>
+        ///
+        /// </summary>
         Recurrentgemma,
+        /// <summary>
+        ///
+        /// </summary>
+        Redefiner,
         /// <summary>
         ///
         /// </summary>
@@ -760,6 +984,10 @@ namespace HuggingFace
         ///
         /// </summary>
         Reverb,
+        /// <summary>
+        ///
+        /// </summary>
+        ReverbTts,
         /// <summary>
         ///
         /// </summary>
@@ -783,11 +1011,19 @@ namespace HuggingFace
         /// <summary>
         ///
         /// </summary>
+        S1s2,
+        /// <summary>
+        ///
+        /// </summary>
         Saelens,
         /// <summary>
         ///
         /// </summary>
         SageMusic,
+        /// <summary>
+        ///
+        /// </summary>
+        Salunblo,
         /// <summary>
         ///
         /// </summary>
@@ -815,6 +1051,10 @@ namespace HuggingFace
         /// <summary>
         ///
         /// </summary>
+        SapCase,
+        /// <summary>
+        ///
+        /// </summary>
         SapRpt1Oss,
         /// <summary>
         ///
@@ -839,6 +1079,10 @@ namespace HuggingFace
         /// <summary>
         ///
         /// </summary>
+        Segmento,
+        /// <summary>
+        ///
+        /// </summary>
         SelfForcing,
         /// <summary>
         ///
@@ -847,11 +1091,19 @@ namespace HuggingFace
         /// <summary>
         ///
         /// </summary>
+        SeqDrifting,
+        /// <summary>
+        ///
+        /// </summary>
         Setfit,
         /// <summary>
         ///
         /// </summary>
         Shadow,
+        /// <summary>
+        ///
+        /// </summary>
+        Simons,
         /// <summary>
         ///
         /// </summary>
@@ -879,6 +1131,10 @@ namespace HuggingFace
         /// <summary>
         ///
         /// </summary>
+        SparrowVision,
+        /// <summary>
+        ///
+        /// </summary>
         Speechbrain,
         /// <summary>
         ///
@@ -903,7 +1159,19 @@ namespace HuggingFace
         /// <summary>
         ///
         /// </summary>
+        StrandsDecider,
+        /// <summary>
+        ///
+        /// </summary>
+        Subcut,
+        /// <summary>
+        ///
+        /// </summary>
         Supertonic,
+        /// <summary>
+        ///
+        /// </summary>
+        Svdtrunc,
         /// <summary>
         ///
         /// </summary>
@@ -963,6 +1231,10 @@ namespace HuggingFace
         /// <summary>
         ///
         /// </summary>
+        TorchPointcloud,
+        /// <summary>
+        ///
+        /// </summary>
         Torchgeo,
         /// <summary>
         ///
@@ -995,11 +1267,23 @@ namespace HuggingFace
         /// <summary>
         ///
         /// </summary>
+        UnitreeRl,
+        /// <summary>
+        ///
+        /// </summary>
         UnitySentis,
         /// <summary>
         ///
         /// </summary>
         Univa,
+        /// <summary>
+        ///
+        /// </summary>
+        Versormt,
+        /// <summary>
+        ///
+        /// </summary>
+        VertoAsr,
         /// <summary>
         ///
         /// </summary>
@@ -1016,6 +1300,10 @@ namespace HuggingFace
         ///
         /// </summary>
         VideoxFun,
+        /// <summary>
+        ///
+        /// </summary>
+        ViduS3,
         /// <summary>
         ///
         /// </summary>
@@ -1043,11 +1331,23 @@ namespace HuggingFace
         /// <summary>
         ///
         /// </summary>
+        Wavegen,
+        /// <summary>
+        ///
+        /// </summary>
         Wham,
         /// <summary>
         ///
         /// </summary>
         Whisperkit,
+        /// <summary>
+        ///
+        /// </summary>
+        Wilddet3d,
+        /// <summary>
+        ///
+        /// </summary>
+        Yhatmodels,
         /// <summary>
         ///
         /// </summary>
@@ -1059,7 +1359,15 @@ namespace HuggingFace
         /// <summary>
         ///
         /// </summary>
+        ZaoLib,
+        /// <summary>
+        ///
+        /// </summary>
         Zeromodels,
+        /// <summary>
+        ///
+        /// </summary>
+        Zipsplat,
         /// <summary>
         ///
         /// </summary>
@@ -1083,9 +1391,13 @@ namespace HuggingFace
                 CreateQuicksearchRequestLibrary.AadyaNeural => "aadya-neural",
                 CreateQuicksearchRequestLibrary.Acestep => "acestep",
                 CreateQuicksearchRequestLibrary.AdapterTransformers => "adapter-transformers",
+                CreateQuicksearchRequestLibrary.Akeratos => "akeratos",
+                CreateQuicksearchRequestLibrary.Alkove => "alkove",
                 CreateQuicksearchRequestLibrary.Allennlp => "allennlp",
+                CreateQuicksearchRequestLibrary.Amafloat => "amafloat",
                 CreateQuicksearchRequestLibrary.Aneforge => "aneforge",
                 CreateQuicksearchRequestLibrary.Anemoi => "anemoi",
+                CreateQuicksearchRequestLibrary.Antinet => "antinet",
                 CreateQuicksearchRequestLibrary.Araclip => "araclip",
                 CreateQuicksearchRequestLibrary.Asimov => "asimov",
                 CreateQuicksearchRequestLibrary.Asteroid => "asteroid",
@@ -1093,6 +1405,8 @@ namespace HuggingFace
                 CreateQuicksearchRequestLibrary.Audioseal => "audioseal",
                 CreateQuicksearchRequestLibrary.AviationNer => "aviation-ner",
                 CreateQuicksearchRequestLibrary.BagelMot => "bagel-mot",
+                CreateQuicksearchRequestLibrary.Basalt => "basalt",
+                CreateQuicksearchRequestLibrary.Basedecision => "basedecision",
                 CreateQuicksearchRequestLibrary.Bboxmaskpose => "bboxmaskpose",
                 CreateQuicksearchRequestLibrary.Ben2 => "ben2",
                 CreateQuicksearchRequestLibrary.Bertopic => "bertopic",
@@ -1111,8 +1425,10 @@ namespace HuggingFace
                 CreateQuicksearchRequestLibrary.Chaossim => "chaossim",
                 CreateQuicksearchRequestLibrary.ChatTts => "chat_tts",
                 CreateQuicksearchRequestLibrary.Chatterbox => "chatterbox",
+                CreateQuicksearchRequestLibrary.Chessqueries => "chessqueries",
                 CreateQuicksearchRequestLibrary.Chexmix => "chexmix",
                 CreateQuicksearchRequestLibrary.ChronosForecasting => "chronos-forecasting",
+                CreateQuicksearchRequestLibrary.CircuitTracer => "circuit-tracer",
                 CreateQuicksearchRequestLibrary.Clara => "clara",
                 CreateQuicksearchRequestLibrary.Clipscope => "clipscope",
                 CreateQuicksearchRequestLibrary.CloudAgents => "cloud-agents",
@@ -1120,6 +1436,7 @@ namespace HuggingFace
                 CreateQuicksearchRequestLibrary.Collectorvision => "collectorvision",
                 CreateQuicksearchRequestLibrary.Colpali => "colpali",
                 CreateQuicksearchRequestLibrary.Comet => "comet",
+                CreateQuicksearchRequestLibrary.Cooperscene => "cooperscene",
                 CreateQuicksearchRequestLibrary.Cortiq => "cortiq",
                 CreateQuicksearchRequestLibrary.Cosmos => "cosmos",
                 CreateQuicksearchRequestLibrary.Cosyvoice => "cosyvoice",
@@ -1130,6 +1447,8 @@ namespace HuggingFace
                 CreateQuicksearchRequestLibrary.DepthPro => "depth-pro",
                 CreateQuicksearchRequestLibrary.DermFoundation => "derm-foundation",
                 CreateQuicksearchRequestLibrary.DescribeAnything => "describe-anything",
+                CreateQuicksearchRequestLibrary.DesertAnt => "desert-ant",
+                CreateQuicksearchRequestLibrary.Dewml => "dewml",
                 CreateQuicksearchRequestLibrary.DiaTts => "dia-tts",
                 CreateQuicksearchRequestLibrary.Dia2 => "dia2",
                 CreateQuicksearchRequestLibrary.DiffInterpretationTuning => "diff-interpretation-tuning",
@@ -1140,14 +1459,21 @@ namespace HuggingFace
                 CreateQuicksearchRequestLibrary.DockingAtHome => "docking-at-home",
                 CreateQuicksearchRequestLibrary.Doctr => "doctr",
                 CreateQuicksearchRequestLibrary.Drinkme => "drinkme",
+                CreateQuicksearchRequestLibrary.DudzKestrel => "dudz-kestrel",
+                CreateQuicksearchRequestLibrary.DuoWorldModel => "duo-world-model",
+                CreateQuicksearchRequestLibrary.Easydetect => "easydetect",
                 CreateQuicksearchRequestLibrary.Edsnlp => "edsnlp",
                 CreateQuicksearchRequestLibrary.Egohand => "egohand",
                 CreateQuicksearchRequestLibrary.Elm => "elm",
                 CreateQuicksearchRequestLibrary.Encoderfile => "encoderfile",
                 CreateQuicksearchRequestLibrary.Ensomi => "ensomi",
+                CreateQuicksearchRequestLibrary.Epicl => "epicl",
+                CreateQuicksearchRequestLibrary.Erallm => "erallm",
                 CreateQuicksearchRequestLibrary.Espnet => "espnet",
                 CreateQuicksearchRequestLibrary.Eupe => "eupe",
+                CreateQuicksearchRequestLibrary.F2edit => "f2edit",
                 CreateQuicksearchRequestLibrary.F5Tts => "f5-tts",
+                CreateQuicksearchRequestLibrary.FahrFace => "fahr-face",
                 CreateQuicksearchRequestLibrary.Fairseq => "fairseq",
                 CreateQuicksearchRequestLibrary.Fastai => "fastai",
                 CreateQuicksearchRequestLibrary.Fastprint => "fastprint",
@@ -1156,7 +1482,10 @@ namespace HuggingFace
                 CreateQuicksearchRequestLibrary.Flair => "flair",
                 CreateQuicksearchRequestLibrary.Flexray => "flexray",
                 CreateQuicksearchRequestLibrary.Flextab => "flextab",
+                CreateQuicksearchRequestLibrary.Flide => "flide",
                 CreateQuicksearchRequestLibrary.Fme => "fme",
+                CreateQuicksearchRequestLibrary.Fse => "fse",
+                CreateQuicksearchRequestLibrary.Gapiring => "gapiring",
                 CreateQuicksearchRequestLibrary.Gaussianformer => "gaussianformer",
                 CreateQuicksearchRequestLibrary.GemmaCpp => "gemma.cpp",
                 CreateQuicksearchRequestLibrary.Genmo => "genmo",
@@ -1165,6 +1494,7 @@ namespace HuggingFace
                 CreateQuicksearchRequestLibrary.Gliner => "gliner",
                 CreateQuicksearchRequestLibrary.Gliner2 => "gliner2",
                 CreateQuicksearchRequestLibrary.GlmTts => "glm-tts",
+                CreateQuicksearchRequestLibrary.Glyd => "glyd",
                 CreateQuicksearchRequestLibrary.GlyphByt5 => "glyph-byt5",
                 CreateQuicksearchRequestLibrary.GraniteLibrary => "granite-library",
                 CreateQuicksearchRequestLibrary.Grok => "grok",
@@ -1172,7 +1502,9 @@ namespace HuggingFace
                 CreateQuicksearchRequestLibrary.Hallo => "hallo",
                 CreateQuicksearchRequestLibrary.Hermes => "hermes",
                 CreateQuicksearchRequestLibrary.Hezar => "hezar",
+                CreateQuicksearchRequestLibrary.Holobrain => "holobrain",
                 CreateQuicksearchRequestLibrary.Holomotion => "holomotion",
+                CreateQuicksearchRequestLibrary.HrxLoom => "hrx-loom",
                 CreateQuicksearchRequestLibrary.Htrflow => "htrflow",
                 CreateQuicksearchRequestLibrary.HunyuanDit => "hunyuan-dit",
                 CreateQuicksearchRequestLibrary.Hunyuan3d2 => "hunyuan3d-2",
@@ -1180,11 +1512,14 @@ namespace HuggingFace
                 CreateQuicksearchRequestLibrary.HyWorld2 => "hy-world-2",
                 CreateQuicksearchRequestLibrary.HyWorldplay => "hy-worldplay",
                 CreateQuicksearchRequestLibrary.ImageMatchingModels => "image-matching-models",
+                CreateQuicksearchRequestLibrary.Imrnns => "imrnns",
                 CreateQuicksearchRequestLibrary.Imstoucan => "imstoucan",
                 CreateQuicksearchRequestLibrary.IndexTts => "index-tts",
                 CreateQuicksearchRequestLibrary.InfiniteYou => "infinite-you",
                 CreateQuicksearchRequestLibrary.Infinitetalk => "infinitetalk",
                 CreateQuicksearchRequestLibrary.Intellifold => "intellifold",
+                CreateQuicksearchRequestLibrary.InworldSava => "inworld-sava",
+                CreateQuicksearchRequestLibrary.InworldVoiceIsolation => "inworld-voice-isolation",
                 CreateQuicksearchRequestLibrary.IsingDecoding => "ising-decoding",
                 CreateQuicksearchRequestLibrary.JevStyle => "jev-style",
                 CreateQuicksearchRequestLibrary.K2 => "k2",
@@ -1193,12 +1528,18 @@ namespace HuggingFace
                 CreateQuicksearchRequestLibrary.Kernels => "kernels",
                 CreateQuicksearchRequestLibrary.KimiAudio => "kimi-audio",
                 CreateQuicksearchRequestLibrary.Kittentts => "kittentts",
+                CreateQuicksearchRequestLibrary.Konfai => "konfai",
                 CreateQuicksearchRequestLibrary.Kronos => "kronos",
                 CreateQuicksearchRequestLibrary.Lagernvs => "lagernvs",
                 CreateQuicksearchRequestLibrary.Laya => "laya",
                 CreateQuicksearchRequestLibrary.Lerobot => "lerobot",
+                CreateQuicksearchRequestLibrary.Libreyolo => "libreyolo",
                 CreateQuicksearchRequestLibrary.Lightglue => "lightglue",
                 CreateQuicksearchRequestLibrary.LightningIr => "lightning-ir",
+                CreateQuicksearchRequestLibrary.LimxDynamics => "limx-dynamics",
+                CreateQuicksearchRequestLibrary.LingbotMap => "lingbot-map",
+                CreateQuicksearchRequestLibrary.LinnetTts => "linnet-tts",
+                CreateQuicksearchRequestLibrary.Liteparse => "liteparse",
                 CreateQuicksearchRequestLibrary.Litert => "litert",
                 CreateQuicksearchRequestLibrary.LitertLm => "litert-lm",
                 CreateQuicksearchRequestLibrary.Liveportrait => "liveportrait",
@@ -1209,12 +1550,16 @@ namespace HuggingFace
                 CreateQuicksearchRequestLibrary.Lyra20 => "lyra-2.0",
                 CreateQuicksearchRequestLibrary.MagentaRealtime => "magenta-realtime",
                 CreateQuicksearchRequestLibrary.MagentaRealtime2 => "magenta-realtime-2",
+                CreateQuicksearchRequestLibrary.MagentaRealtime3 => "magenta-realtime-3",
                 CreateQuicksearchRequestLibrary.Magi1 => "magi-1",
                 CreateQuicksearchRequestLibrary.MambaSsm => "mamba-ssm",
                 CreateQuicksearchRequestLibrary.Manas1 => "manas-1",
+                CreateQuicksearchRequestLibrary.Mantle => "mantle",
+                CreateQuicksearchRequestLibrary.Marcos => "marcos",
                 CreateQuicksearchRequestLibrary.Mars5Tts => "mars5-tts",
                 CreateQuicksearchRequestLibrary.Matanyone => "matanyone",
                 CreateQuicksearchRequestLibrary.Mect => "mect",
+                CreateQuicksearchRequestLibrary.Mediapipe => "mediapipe",
                 CreateQuicksearchRequestLibrary.Medvae => "medvae",
                 CreateQuicksearchRequestLibrary.Memra => "memra",
                 CreateQuicksearchRequestLibrary.Merlin => "merlin",
@@ -1223,11 +1568,15 @@ namespace HuggingFace
                 CreateQuicksearchRequestLibrary.Microduck => "microduck",
                 CreateQuicksearchRequestLibrary.Mindspore => "mindspore",
                 CreateQuicksearchRequestLibrary.MiniOmni2 => "mini-omni2",
+                CreateQuicksearchRequestLibrary.MinicpmOcr => "minicpm-ocr",
                 CreateQuicksearchRequestLibrary.MinimaxH3 => "minimax-h3",
                 CreateQuicksearchRequestLibrary.Mitie => "mitie",
+                CreateQuicksearchRequestLibrary.Mjlab => "mjlab",
                 CreateQuicksearchRequestLibrary.MlAgents => "ml-agents",
+                CreateQuicksearchRequestLibrary.MlFlito => "ml-flito",
                 CreateQuicksearchRequestLibrary.MlSharp => "ml-sharp",
                 CreateQuicksearchRequestLibrary.MlcLlm => "mlc-llm",
+                CreateQuicksearchRequestLibrary.Mlpf => "mlpf",
                 CreateQuicksearchRequestLibrary.Mlx => "mlx",
                 CreateQuicksearchRequestLibrary.MlxImage => "mlx-image",
                 CreateQuicksearchRequestLibrary.Mobilint => "mobilint",
@@ -1238,70 +1587,96 @@ namespace HuggingFace
                 CreateQuicksearchRequestLibrary.Mtvcraft => "mtvcraft",
                 CreateQuicksearchRequestLibrary.Multimolecule => "multimolecule",
                 CreateQuicksearchRequestLibrary.Nemo => "nemo",
+                CreateQuicksearchRequestLibrary.Neurobrix => "neurobrix",
+                CreateQuicksearchRequestLibrary.Nexttransformer => "nexttransformer",
                 CreateQuicksearchRequestLibrary.Ninfer => "ninfer",
                 CreateQuicksearchRequestLibrary.Nobg => "nobg",
                 CreateQuicksearchRequestLibrary.NvMedtech => "nv-medtech",
+                CreateQuicksearchRequestLibrary.NyraForcedAligner => "nyra-forced-aligner",
+                CreateQuicksearchRequestLibrary.OnnxAsr => "onnx-asr",
+                CreateQuicksearchRequestLibrary.OnnxruntimeGenai => "onnxruntime-genai",
                 CreateQuicksearchRequestLibrary.OpenOasis => "open-oasis",
                 CreateQuicksearchRequestLibrary.OpenSora => "open-sora",
                 CreateQuicksearchRequestLibrary.OpenClip => "open_clip",
                 CreateQuicksearchRequestLibrary.Openasr => "openasr",
+                CreateQuicksearchRequestLibrary.Opencomplex2 => "opencomplex2",
                 CreateQuicksearchRequestLibrary.Opendde => "opendde",
+                CreateQuicksearchRequestLibrary.Opendecision => "opendecision",
                 CreateQuicksearchRequestLibrary.Openpeerllm => "openpeerllm",
                 CreateQuicksearchRequestLibrary.Outetts => "outetts",
                 CreateQuicksearchRequestLibrary.Paddlenlp => "paddlenlp",
                 CreateQuicksearchRequestLibrary.Peft => "peft",
                 CreateQuicksearchRequestLibrary.PerceptionEncoder => "perception-encoder",
                 CreateQuicksearchRequestLibrary.PhantomWan => "phantom-wan",
+                CreateQuicksearchRequestLibrary.PikaH3Flex => "pika-h3-flex",
                 CreateQuicksearchRequestLibrary.Piper => "piper",
+                CreateQuicksearchRequestLibrary.Pixeldense => "pixeldense",
                 CreateQuicksearchRequestLibrary.PocketTts => "pocket-tts",
+                CreateQuicksearchRequestLibrary.Pqgan => "pqgan",
+                CreateQuicksearchRequestLibrary.Protomotions => "protomotions",
                 CreateQuicksearchRequestLibrary.PrunaAi => "pruna-ai",
                 CreateQuicksearchRequestLibrary.Pxia => "pxia",
                 CreateQuicksearchRequestLibrary.PyFeat => "py-feat",
+                CreateQuicksearchRequestLibrary.Py123dGarage => "py123d_garage",
                 CreateQuicksearchRequestLibrary.PyannoteAudio => "pyannote-audio",
                 CreateQuicksearchRequestLibrary.Pythae => "pythae",
+                CreateQuicksearchRequestLibrary.QuantumMorphLaboratory => "quantum-morph-laboratory",
                 CreateQuicksearchRequestLibrary.Quantumpeer => "quantumpeer",
                 CreateQuicksearchRequestLibrary.Qwen3Tts => "qwen3_tts",
+                CreateQuicksearchRequestLibrary.Radiance => "radiance",
                 CreateQuicksearchRequestLibrary.Recurrentgemma => "recurrentgemma",
+                CreateQuicksearchRequestLibrary.Redefiner => "redefiner",
                 CreateQuicksearchRequestLibrary.Refiners => "refiners",
                 CreateQuicksearchRequestLibrary.Relik => "relik",
                 CreateQuicksearchRequestLibrary.Renderformer => "renderformer",
                 CreateQuicksearchRequestLibrary.Reverb => "reverb",
+                CreateQuicksearchRequestLibrary.ReverbTts => "reverb-tts",
                 CreateQuicksearchRequestLibrary.Rkllm => "rkllm",
                 CreateQuicksearchRequestLibrary.RoboOrchardLab => "robo-orchard-lab",
                 CreateQuicksearchRequestLibrary.RouteePowertrain => "routee-powertrain",
                 CreateQuicksearchRequestLibrary.RtDetrHandDetectorV1 => "rt-detr-hand-detector-v1",
                 CreateQuicksearchRequestLibrary.Rwkv => "rwkv",
+                CreateQuicksearchRequestLibrary.S1s2 => "s1s2",
                 CreateQuicksearchRequestLibrary.Saelens => "saelens",
                 CreateQuicksearchRequestLibrary.SageMusic => "sage-music",
+                CreateQuicksearchRequestLibrary.Salunblo => "salunblo",
                 CreateQuicksearchRequestLibrary.Sam3dBody => "sam-3d-body",
                 CreateQuicksearchRequestLibrary.Sam3dObjects => "sam-3d-objects",
                 CreateQuicksearchRequestLibrary.Sam2 => "sam2",
                 CreateQuicksearchRequestLibrary.Same => "same",
                 CreateQuicksearchRequestLibrary.SampleFactory => "sample-factory",
                 CreateQuicksearchRequestLibrary.Sana => "sana",
+                CreateQuicksearchRequestLibrary.SapCase => "sap-case",
                 CreateQuicksearchRequestLibrary.SapRpt1Oss => "sap-rpt-1-oss",
                 CreateQuicksearchRequestLibrary.Sapiens => "sapiens",
                 CreateQuicksearchRequestLibrary.Sapiens2 => "sapiens2",
                 CreateQuicksearchRequestLibrary.Scail2 => "scail-2",
                 CreateQuicksearchRequestLibrary.SeedStory => "seed-story",
                 CreateQuicksearchRequestLibrary.Seedvr => "seedvr",
+                CreateQuicksearchRequestLibrary.Segmento => "segmento",
                 CreateQuicksearchRequestLibrary.SelfForcing => "self-forcing",
                 CreateQuicksearchRequestLibrary.SentenceTransformers => "sentence-transformers",
+                CreateQuicksearchRequestLibrary.SeqDrifting => "seq-drifting",
                 CreateQuicksearchRequestLibrary.Setfit => "setfit",
                 CreateQuicksearchRequestLibrary.Shadow => "shadow",
+                CreateQuicksearchRequestLibrary.Simons => "simons",
                 CreateQuicksearchRequestLibrary.Skala => "skala",
                 CreateQuicksearchRequestLibrary.Sklearn => "sklearn",
                 CreateQuicksearchRequestLibrary.Soloaudio => "soloaudio",
                 CreateQuicksearchRequestLibrary.Songbloom => "songbloom",
                 CreateQuicksearchRequestLibrary.Spacy => "spacy",
                 CreateQuicksearchRequestLibrary.SpanMarker => "span-marker",
+                CreateQuicksearchRequestLibrary.SparrowVision => "sparrow-vision",
                 CreateQuicksearchRequestLibrary.Speechbrain => "speechbrain",
                 CreateQuicksearchRequestLibrary.SsrSpeech => "ssr-speech",
                 CreateQuicksearchRequestLibrary.StableAudio3 => "stable-audio-3",
                 CreateQuicksearchRequestLibrary.StableAudioTools => "stable-audio-tools",
                 CreateQuicksearchRequestLibrary.StableBaselines3 => "stable-baselines3",
                 CreateQuicksearchRequestLibrary.Stanza => "stanza",
+                CreateQuicksearchRequestLibrary.StrandsDecider => "strands-decider",
+                CreateQuicksearchRequestLibrary.Subcut => "subcut",
                 CreateQuicksearchRequestLibrary.Supertonic => "supertonic",
+                CreateQuicksearchRequestLibrary.Svdtrunc => "svdtrunc",
                 CreateQuicksearchRequestLibrary.Swarmformer => "swarmformer",
                 CreateQuicksearchRequestLibrary.SynthefyMigas => "synthefy-migas",
                 CreateQuicksearchRequestLibrary.Tabpfn => "tabpfn",
@@ -1316,6 +1691,7 @@ namespace HuggingFace
                 CreateQuicksearchRequestLibrary.Timm => "timm",
                 CreateQuicksearchRequestLibrary.Tirex => "tirex",
                 CreateQuicksearchRequestLibrary.Tirex2 => "tirex-2",
+                CreateQuicksearchRequestLibrary.TorchPointcloud => "torch-pointcloud",
                 CreateQuicksearchRequestLibrary.Torchgeo => "torchgeo",
                 CreateQuicksearchRequestLibrary.Transformers => "transformers",
                 CreateQuicksearchRequestLibrary.TransformersJs => "transformers.js",
@@ -1324,23 +1700,32 @@ namespace HuggingFace
                 CreateQuicksearchRequestLibrary.Tunejury => "tunejury",
                 CreateQuicksearchRequestLibrary.Ultralytics => "ultralytics",
                 CreateQuicksearchRequestLibrary.Uni3dar => "uni-3dar",
+                CreateQuicksearchRequestLibrary.UnitreeRl => "unitree-rl",
                 CreateQuicksearchRequestLibrary.UnitySentis => "unity-sentis",
                 CreateQuicksearchRequestLibrary.Univa => "univa",
+                CreateQuicksearchRequestLibrary.Versormt => "versormt",
+                CreateQuicksearchRequestLibrary.VertoAsr => "verto-asr",
                 CreateQuicksearchRequestLibrary.VfiMamba => "vfi-mamba",
                 CreateQuicksearchRequestLibrary.Vibevoice => "vibevoice",
                 CreateQuicksearchRequestLibrary.Videoprism => "videoprism",
                 CreateQuicksearchRequestLibrary.VideoxFun => "videox_fun",
+                CreateQuicksearchRequestLibrary.ViduS3 => "vidu-s3",
                 CreateQuicksearchRequestLibrary.Vismatch => "vismatch",
                 CreateQuicksearchRequestLibrary.Voicecraft => "voicecraft",
                 CreateQuicksearchRequestLibrary.Voxcpm => "voxcpm",
                 CreateQuicksearchRequestLibrary.Vqweb => "vqweb",
                 CreateQuicksearchRequestLibrary.Vui => "vui",
                 CreateQuicksearchRequestLibrary.Wan22 => "wan2.2",
+                CreateQuicksearchRequestLibrary.Wavegen => "wavegen",
                 CreateQuicksearchRequestLibrary.Wham => "wham",
                 CreateQuicksearchRequestLibrary.Whisperkit => "whisperkit",
+                CreateQuicksearchRequestLibrary.Wilddet3d => "wilddet3d",
+                CreateQuicksearchRequestLibrary.Yhatmodels => "yhatmodels",
                 CreateQuicksearchRequestLibrary.Yolov10 => "yolov10",
                 CreateQuicksearchRequestLibrary.Yolov26 => "yolov26",
+                CreateQuicksearchRequestLibrary.ZaoLib => "zao-lib",
                 CreateQuicksearchRequestLibrary.Zeromodels => "zeromodels",
+                CreateQuicksearchRequestLibrary.Zipsplat => "zipsplat",
                 CreateQuicksearchRequestLibrary.Zonos => "zonos",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
@@ -1357,9 +1742,13 @@ namespace HuggingFace
                 "aadya-neural" => CreateQuicksearchRequestLibrary.AadyaNeural,
                 "acestep" => CreateQuicksearchRequestLibrary.Acestep,
                 "adapter-transformers" => CreateQuicksearchRequestLibrary.AdapterTransformers,
+                "akeratos" => CreateQuicksearchRequestLibrary.Akeratos,
+                "alkove" => CreateQuicksearchRequestLibrary.Alkove,
                 "allennlp" => CreateQuicksearchRequestLibrary.Allennlp,
+                "amafloat" => CreateQuicksearchRequestLibrary.Amafloat,
                 "aneforge" => CreateQuicksearchRequestLibrary.Aneforge,
                 "anemoi" => CreateQuicksearchRequestLibrary.Anemoi,
+                "antinet" => CreateQuicksearchRequestLibrary.Antinet,
                 "araclip" => CreateQuicksearchRequestLibrary.Araclip,
                 "asimov" => CreateQuicksearchRequestLibrary.Asimov,
                 "asteroid" => CreateQuicksearchRequestLibrary.Asteroid,
@@ -1367,6 +1756,8 @@ namespace HuggingFace
                 "audioseal" => CreateQuicksearchRequestLibrary.Audioseal,
                 "aviation-ner" => CreateQuicksearchRequestLibrary.AviationNer,
                 "bagel-mot" => CreateQuicksearchRequestLibrary.BagelMot,
+                "basalt" => CreateQuicksearchRequestLibrary.Basalt,
+                "basedecision" => CreateQuicksearchRequestLibrary.Basedecision,
                 "bboxmaskpose" => CreateQuicksearchRequestLibrary.Bboxmaskpose,
                 "ben2" => CreateQuicksearchRequestLibrary.Ben2,
                 "bertopic" => CreateQuicksearchRequestLibrary.Bertopic,
@@ -1385,8 +1776,10 @@ namespace HuggingFace
                 "chaossim" => CreateQuicksearchRequestLibrary.Chaossim,
                 "chat_tts" => CreateQuicksearchRequestLibrary.ChatTts,
                 "chatterbox" => CreateQuicksearchRequestLibrary.Chatterbox,
+                "chessqueries" => CreateQuicksearchRequestLibrary.Chessqueries,
                 "chexmix" => CreateQuicksearchRequestLibrary.Chexmix,
                 "chronos-forecasting" => CreateQuicksearchRequestLibrary.ChronosForecasting,
+                "circuit-tracer" => CreateQuicksearchRequestLibrary.CircuitTracer,
                 "clara" => CreateQuicksearchRequestLibrary.Clara,
                 "clipscope" => CreateQuicksearchRequestLibrary.Clipscope,
                 "cloud-agents" => CreateQuicksearchRequestLibrary.CloudAgents,
@@ -1394,6 +1787,7 @@ namespace HuggingFace
                 "collectorvision" => CreateQuicksearchRequestLibrary.Collectorvision,
                 "colpali" => CreateQuicksearchRequestLibrary.Colpali,
                 "comet" => CreateQuicksearchRequestLibrary.Comet,
+                "cooperscene" => CreateQuicksearchRequestLibrary.Cooperscene,
                 "cortiq" => CreateQuicksearchRequestLibrary.Cortiq,
                 "cosmos" => CreateQuicksearchRequestLibrary.Cosmos,
                 "cosyvoice" => CreateQuicksearchRequestLibrary.Cosyvoice,
@@ -1404,6 +1798,8 @@ namespace HuggingFace
                 "depth-pro" => CreateQuicksearchRequestLibrary.DepthPro,
                 "derm-foundation" => CreateQuicksearchRequestLibrary.DermFoundation,
                 "describe-anything" => CreateQuicksearchRequestLibrary.DescribeAnything,
+                "desert-ant" => CreateQuicksearchRequestLibrary.DesertAnt,
+                "dewml" => CreateQuicksearchRequestLibrary.Dewml,
                 "dia-tts" => CreateQuicksearchRequestLibrary.DiaTts,
                 "dia2" => CreateQuicksearchRequestLibrary.Dia2,
                 "diff-interpretation-tuning" => CreateQuicksearchRequestLibrary.DiffInterpretationTuning,
@@ -1414,14 +1810,21 @@ namespace HuggingFace
                 "docking-at-home" => CreateQuicksearchRequestLibrary.DockingAtHome,
                 "doctr" => CreateQuicksearchRequestLibrary.Doctr,
                 "drinkme" => CreateQuicksearchRequestLibrary.Drinkme,
+                "dudz-kestrel" => CreateQuicksearchRequestLibrary.DudzKestrel,
+                "duo-world-model" => CreateQuicksearchRequestLibrary.DuoWorldModel,
+                "easydetect" => CreateQuicksearchRequestLibrary.Easydetect,
                 "edsnlp" => CreateQuicksearchRequestLibrary.Edsnlp,
                 "egohand" => CreateQuicksearchRequestLibrary.Egohand,
                 "elm" => CreateQuicksearchRequestLibrary.Elm,
                 "encoderfile" => CreateQuicksearchRequestLibrary.Encoderfile,
                 "ensomi" => CreateQuicksearchRequestLibrary.Ensomi,
+                "epicl" => CreateQuicksearchRequestLibrary.Epicl,
+                "erallm" => CreateQuicksearchRequestLibrary.Erallm,
                 "espnet" => CreateQuicksearchRequestLibrary.Espnet,
                 "eupe" => CreateQuicksearchRequestLibrary.Eupe,
+                "f2edit" => CreateQuicksearchRequestLibrary.F2edit,
                 "f5-tts" => CreateQuicksearchRequestLibrary.F5Tts,
+                "fahr-face" => CreateQuicksearchRequestLibrary.FahrFace,
                 "fairseq" => CreateQuicksearchRequestLibrary.Fairseq,
                 "fastai" => CreateQuicksearchRequestLibrary.Fastai,
                 "fastprint" => CreateQuicksearchRequestLibrary.Fastprint,
@@ -1430,7 +1833,10 @@ namespace HuggingFace
                 "flair" => CreateQuicksearchRequestLibrary.Flair,
                 "flexray" => CreateQuicksearchRequestLibrary.Flexray,
                 "flextab" => CreateQuicksearchRequestLibrary.Flextab,
+                "flide" => CreateQuicksearchRequestLibrary.Flide,
                 "fme" => CreateQuicksearchRequestLibrary.Fme,
+                "fse" => CreateQuicksearchRequestLibrary.Fse,
+                "gapiring" => CreateQuicksearchRequestLibrary.Gapiring,
                 "gaussianformer" => CreateQuicksearchRequestLibrary.Gaussianformer,
                 "gemma.cpp" => CreateQuicksearchRequestLibrary.GemmaCpp,
                 "genmo" => CreateQuicksearchRequestLibrary.Genmo,
@@ -1439,6 +1845,7 @@ namespace HuggingFace
                 "gliner" => CreateQuicksearchRequestLibrary.Gliner,
                 "gliner2" => CreateQuicksearchRequestLibrary.Gliner2,
                 "glm-tts" => CreateQuicksearchRequestLibrary.GlmTts,
+                "glyd" => CreateQuicksearchRequestLibrary.Glyd,
                 "glyph-byt5" => CreateQuicksearchRequestLibrary.GlyphByt5,
                 "granite-library" => CreateQuicksearchRequestLibrary.GraniteLibrary,
                 "grok" => CreateQuicksearchRequestLibrary.Grok,
@@ -1446,7 +1853,9 @@ namespace HuggingFace
                 "hallo" => CreateQuicksearchRequestLibrary.Hallo,
                 "hermes" => CreateQuicksearchRequestLibrary.Hermes,
                 "hezar" => CreateQuicksearchRequestLibrary.Hezar,
+                "holobrain" => CreateQuicksearchRequestLibrary.Holobrain,
                 "holomotion" => CreateQuicksearchRequestLibrary.Holomotion,
+                "hrx-loom" => CreateQuicksearchRequestLibrary.HrxLoom,
                 "htrflow" => CreateQuicksearchRequestLibrary.Htrflow,
                 "hunyuan-dit" => CreateQuicksearchRequestLibrary.HunyuanDit,
                 "hunyuan3d-2" => CreateQuicksearchRequestLibrary.Hunyuan3d2,
@@ -1454,11 +1863,14 @@ namespace HuggingFace
                 "hy-world-2" => CreateQuicksearchRequestLibrary.HyWorld2,
                 "hy-worldplay" => CreateQuicksearchRequestLibrary.HyWorldplay,
                 "image-matching-models" => CreateQuicksearchRequestLibrary.ImageMatchingModels,
+                "imrnns" => CreateQuicksearchRequestLibrary.Imrnns,
                 "imstoucan" => CreateQuicksearchRequestLibrary.Imstoucan,
                 "index-tts" => CreateQuicksearchRequestLibrary.IndexTts,
                 "infinite-you" => CreateQuicksearchRequestLibrary.InfiniteYou,
                 "infinitetalk" => CreateQuicksearchRequestLibrary.Infinitetalk,
                 "intellifold" => CreateQuicksearchRequestLibrary.Intellifold,
+                "inworld-sava" => CreateQuicksearchRequestLibrary.InworldSava,
+                "inworld-voice-isolation" => CreateQuicksearchRequestLibrary.InworldVoiceIsolation,
                 "ising-decoding" => CreateQuicksearchRequestLibrary.IsingDecoding,
                 "jev-style" => CreateQuicksearchRequestLibrary.JevStyle,
                 "k2" => CreateQuicksearchRequestLibrary.K2,
@@ -1467,12 +1879,18 @@ namespace HuggingFace
                 "kernels" => CreateQuicksearchRequestLibrary.Kernels,
                 "kimi-audio" => CreateQuicksearchRequestLibrary.KimiAudio,
                 "kittentts" => CreateQuicksearchRequestLibrary.Kittentts,
+                "konfai" => CreateQuicksearchRequestLibrary.Konfai,
                 "kronos" => CreateQuicksearchRequestLibrary.Kronos,
                 "lagernvs" => CreateQuicksearchRequestLibrary.Lagernvs,
                 "laya" => CreateQuicksearchRequestLibrary.Laya,
                 "lerobot" => CreateQuicksearchRequestLibrary.Lerobot,
+                "libreyolo" => CreateQuicksearchRequestLibrary.Libreyolo,
                 "lightglue" => CreateQuicksearchRequestLibrary.Lightglue,
                 "lightning-ir" => CreateQuicksearchRequestLibrary.LightningIr,
+                "limx-dynamics" => CreateQuicksearchRequestLibrary.LimxDynamics,
+                "lingbot-map" => CreateQuicksearchRequestLibrary.LingbotMap,
+                "linnet-tts" => CreateQuicksearchRequestLibrary.LinnetTts,
+                "liteparse" => CreateQuicksearchRequestLibrary.Liteparse,
                 "litert" => CreateQuicksearchRequestLibrary.Litert,
                 "litert-lm" => CreateQuicksearchRequestLibrary.LitertLm,
                 "liveportrait" => CreateQuicksearchRequestLibrary.Liveportrait,
@@ -1483,12 +1901,16 @@ namespace HuggingFace
                 "lyra-2.0" => CreateQuicksearchRequestLibrary.Lyra20,
                 "magenta-realtime" => CreateQuicksearchRequestLibrary.MagentaRealtime,
                 "magenta-realtime-2" => CreateQuicksearchRequestLibrary.MagentaRealtime2,
+                "magenta-realtime-3" => CreateQuicksearchRequestLibrary.MagentaRealtime3,
                 "magi-1" => CreateQuicksearchRequestLibrary.Magi1,
                 "mamba-ssm" => CreateQuicksearchRequestLibrary.MambaSsm,
                 "manas-1" => CreateQuicksearchRequestLibrary.Manas1,
+                "mantle" => CreateQuicksearchRequestLibrary.Mantle,
+                "marcos" => CreateQuicksearchRequestLibrary.Marcos,
                 "mars5-tts" => CreateQuicksearchRequestLibrary.Mars5Tts,
                 "matanyone" => CreateQuicksearchRequestLibrary.Matanyone,
                 "mect" => CreateQuicksearchRequestLibrary.Mect,
+                "mediapipe" => CreateQuicksearchRequestLibrary.Mediapipe,
                 "medvae" => CreateQuicksearchRequestLibrary.Medvae,
                 "memra" => CreateQuicksearchRequestLibrary.Memra,
                 "merlin" => CreateQuicksearchRequestLibrary.Merlin,
@@ -1497,11 +1919,15 @@ namespace HuggingFace
                 "microduck" => CreateQuicksearchRequestLibrary.Microduck,
                 "mindspore" => CreateQuicksearchRequestLibrary.Mindspore,
                 "mini-omni2" => CreateQuicksearchRequestLibrary.MiniOmni2,
+                "minicpm-ocr" => CreateQuicksearchRequestLibrary.MinicpmOcr,
                 "minimax-h3" => CreateQuicksearchRequestLibrary.MinimaxH3,
                 "mitie" => CreateQuicksearchRequestLibrary.Mitie,
+                "mjlab" => CreateQuicksearchRequestLibrary.Mjlab,
                 "ml-agents" => CreateQuicksearchRequestLibrary.MlAgents,
+                "ml-flito" => CreateQuicksearchRequestLibrary.MlFlito,
                 "ml-sharp" => CreateQuicksearchRequestLibrary.MlSharp,
                 "mlc-llm" => CreateQuicksearchRequestLibrary.MlcLlm,
+                "mlpf" => CreateQuicksearchRequestLibrary.Mlpf,
                 "mlx" => CreateQuicksearchRequestLibrary.Mlx,
                 "mlx-image" => CreateQuicksearchRequestLibrary.MlxImage,
                 "mobilint" => CreateQuicksearchRequestLibrary.Mobilint,
@@ -1512,70 +1938,96 @@ namespace HuggingFace
                 "mtvcraft" => CreateQuicksearchRequestLibrary.Mtvcraft,
                 "multimolecule" => CreateQuicksearchRequestLibrary.Multimolecule,
                 "nemo" => CreateQuicksearchRequestLibrary.Nemo,
+                "neurobrix" => CreateQuicksearchRequestLibrary.Neurobrix,
+                "nexttransformer" => CreateQuicksearchRequestLibrary.Nexttransformer,
                 "ninfer" => CreateQuicksearchRequestLibrary.Ninfer,
                 "nobg" => CreateQuicksearchRequestLibrary.Nobg,
                 "nv-medtech" => CreateQuicksearchRequestLibrary.NvMedtech,
+                "nyra-forced-aligner" => CreateQuicksearchRequestLibrary.NyraForcedAligner,
+                "onnx-asr" => CreateQuicksearchRequestLibrary.OnnxAsr,
+                "onnxruntime-genai" => CreateQuicksearchRequestLibrary.OnnxruntimeGenai,
                 "open-oasis" => CreateQuicksearchRequestLibrary.OpenOasis,
                 "open-sora" => CreateQuicksearchRequestLibrary.OpenSora,
                 "open_clip" => CreateQuicksearchRequestLibrary.OpenClip,
                 "openasr" => CreateQuicksearchRequestLibrary.Openasr,
+                "opencomplex2" => CreateQuicksearchRequestLibrary.Opencomplex2,
                 "opendde" => CreateQuicksearchRequestLibrary.Opendde,
+                "opendecision" => CreateQuicksearchRequestLibrary.Opendecision,
                 "openpeerllm" => CreateQuicksearchRequestLibrary.Openpeerllm,
                 "outetts" => CreateQuicksearchRequestLibrary.Outetts,
                 "paddlenlp" => CreateQuicksearchRequestLibrary.Paddlenlp,
                 "peft" => CreateQuicksearchRequestLibrary.Peft,
                 "perception-encoder" => CreateQuicksearchRequestLibrary.PerceptionEncoder,
                 "phantom-wan" => CreateQuicksearchRequestLibrary.PhantomWan,
+                "pika-h3-flex" => CreateQuicksearchRequestLibrary.PikaH3Flex,
                 "piper" => CreateQuicksearchRequestLibrary.Piper,
+                "pixeldense" => CreateQuicksearchRequestLibrary.Pixeldense,
                 "pocket-tts" => CreateQuicksearchRequestLibrary.PocketTts,
+                "pqgan" => CreateQuicksearchRequestLibrary.Pqgan,
+                "protomotions" => CreateQuicksearchRequestLibrary.Protomotions,
                 "pruna-ai" => CreateQuicksearchRequestLibrary.PrunaAi,
                 "pxia" => CreateQuicksearchRequestLibrary.Pxia,
                 "py-feat" => CreateQuicksearchRequestLibrary.PyFeat,
+                "py123d_garage" => CreateQuicksearchRequestLibrary.Py123dGarage,
                 "pyannote-audio" => CreateQuicksearchRequestLibrary.PyannoteAudio,
                 "pythae" => CreateQuicksearchRequestLibrary.Pythae,
+                "quantum-morph-laboratory" => CreateQuicksearchRequestLibrary.QuantumMorphLaboratory,
                 "quantumpeer" => CreateQuicksearchRequestLibrary.Quantumpeer,
                 "qwen3_tts" => CreateQuicksearchRequestLibrary.Qwen3Tts,
+                "radiance" => CreateQuicksearchRequestLibrary.Radiance,
                 "recurrentgemma" => CreateQuicksearchRequestLibrary.Recurrentgemma,
+                "redefiner" => CreateQuicksearchRequestLibrary.Redefiner,
                 "refiners" => CreateQuicksearchRequestLibrary.Refiners,
                 "relik" => CreateQuicksearchRequestLibrary.Relik,
                 "renderformer" => CreateQuicksearchRequestLibrary.Renderformer,
                 "reverb" => CreateQuicksearchRequestLibrary.Reverb,
+                "reverb-tts" => CreateQuicksearchRequestLibrary.ReverbTts,
                 "rkllm" => CreateQuicksearchRequestLibrary.Rkllm,
                 "robo-orchard-lab" => CreateQuicksearchRequestLibrary.RoboOrchardLab,
                 "routee-powertrain" => CreateQuicksearchRequestLibrary.RouteePowertrain,
                 "rt-detr-hand-detector-v1" => CreateQuicksearchRequestLibrary.RtDetrHandDetectorV1,
                 "rwkv" => CreateQuicksearchRequestLibrary.Rwkv,
+                "s1s2" => CreateQuicksearchRequestLibrary.S1s2,
                 "saelens" => CreateQuicksearchRequestLibrary.Saelens,
                 "sage-music" => CreateQuicksearchRequestLibrary.SageMusic,
+                "salunblo" => CreateQuicksearchRequestLibrary.Salunblo,
                 "sam-3d-body" => CreateQuicksearchRequestLibrary.Sam3dBody,
                 "sam-3d-objects" => CreateQuicksearchRequestLibrary.Sam3dObjects,
                 "sam2" => CreateQuicksearchRequestLibrary.Sam2,
                 "same" => CreateQuicksearchRequestLibrary.Same,
                 "sample-factory" => CreateQuicksearchRequestLibrary.SampleFactory,
                 "sana" => CreateQuicksearchRequestLibrary.Sana,
+                "sap-case" => CreateQuicksearchRequestLibrary.SapCase,
                 "sap-rpt-1-oss" => CreateQuicksearchRequestLibrary.SapRpt1Oss,
                 "sapiens" => CreateQuicksearchRequestLibrary.Sapiens,
                 "sapiens2" => CreateQuicksearchRequestLibrary.Sapiens2,
                 "scail-2" => CreateQuicksearchRequestLibrary.Scail2,
                 "seed-story" => CreateQuicksearchRequestLibrary.SeedStory,
                 "seedvr" => CreateQuicksearchRequestLibrary.Seedvr,
+                "segmento" => CreateQuicksearchRequestLibrary.Segmento,
                 "self-forcing" => CreateQuicksearchRequestLibrary.SelfForcing,
                 "sentence-transformers" => CreateQuicksearchRequestLibrary.SentenceTransformers,
+                "seq-drifting" => CreateQuicksearchRequestLibrary.SeqDrifting,
                 "setfit" => CreateQuicksearchRequestLibrary.Setfit,
                 "shadow" => CreateQuicksearchRequestLibrary.Shadow,
+                "simons" => CreateQuicksearchRequestLibrary.Simons,
                 "skala" => CreateQuicksearchRequestLibrary.Skala,
                 "sklearn" => CreateQuicksearchRequestLibrary.Sklearn,
                 "soloaudio" => CreateQuicksearchRequestLibrary.Soloaudio,
                 "songbloom" => CreateQuicksearchRequestLibrary.Songbloom,
                 "spacy" => CreateQuicksearchRequestLibrary.Spacy,
                 "span-marker" => CreateQuicksearchRequestLibrary.SpanMarker,
+                "sparrow-vision" => CreateQuicksearchRequestLibrary.SparrowVision,
                 "speechbrain" => CreateQuicksearchRequestLibrary.Speechbrain,
                 "ssr-speech" => CreateQuicksearchRequestLibrary.SsrSpeech,
                 "stable-audio-3" => CreateQuicksearchRequestLibrary.StableAudio3,
                 "stable-audio-tools" => CreateQuicksearchRequestLibrary.StableAudioTools,
                 "stable-baselines3" => CreateQuicksearchRequestLibrary.StableBaselines3,
                 "stanza" => CreateQuicksearchRequestLibrary.Stanza,
+                "strands-decider" => CreateQuicksearchRequestLibrary.StrandsDecider,
+                "subcut" => CreateQuicksearchRequestLibrary.Subcut,
                 "supertonic" => CreateQuicksearchRequestLibrary.Supertonic,
+                "svdtrunc" => CreateQuicksearchRequestLibrary.Svdtrunc,
                 "swarmformer" => CreateQuicksearchRequestLibrary.Swarmformer,
                 "synthefy-migas" => CreateQuicksearchRequestLibrary.SynthefyMigas,
                 "tabpfn" => CreateQuicksearchRequestLibrary.Tabpfn,
@@ -1590,6 +2042,7 @@ namespace HuggingFace
                 "timm" => CreateQuicksearchRequestLibrary.Timm,
                 "tirex" => CreateQuicksearchRequestLibrary.Tirex,
                 "tirex-2" => CreateQuicksearchRequestLibrary.Tirex2,
+                "torch-pointcloud" => CreateQuicksearchRequestLibrary.TorchPointcloud,
                 "torchgeo" => CreateQuicksearchRequestLibrary.Torchgeo,
                 "transformers" => CreateQuicksearchRequestLibrary.Transformers,
                 "transformers.js" => CreateQuicksearchRequestLibrary.TransformersJs,
@@ -1598,23 +2051,32 @@ namespace HuggingFace
                 "tunejury" => CreateQuicksearchRequestLibrary.Tunejury,
                 "ultralytics" => CreateQuicksearchRequestLibrary.Ultralytics,
                 "uni-3dar" => CreateQuicksearchRequestLibrary.Uni3dar,
+                "unitree-rl" => CreateQuicksearchRequestLibrary.UnitreeRl,
                 "unity-sentis" => CreateQuicksearchRequestLibrary.UnitySentis,
                 "univa" => CreateQuicksearchRequestLibrary.Univa,
+                "versormt" => CreateQuicksearchRequestLibrary.Versormt,
+                "verto-asr" => CreateQuicksearchRequestLibrary.VertoAsr,
                 "vfi-mamba" => CreateQuicksearchRequestLibrary.VfiMamba,
                 "vibevoice" => CreateQuicksearchRequestLibrary.Vibevoice,
                 "videoprism" => CreateQuicksearchRequestLibrary.Videoprism,
                 "videox_fun" => CreateQuicksearchRequestLibrary.VideoxFun,
+                "vidu-s3" => CreateQuicksearchRequestLibrary.ViduS3,
                 "vismatch" => CreateQuicksearchRequestLibrary.Vismatch,
                 "voicecraft" => CreateQuicksearchRequestLibrary.Voicecraft,
                 "voxcpm" => CreateQuicksearchRequestLibrary.Voxcpm,
                 "vqweb" => CreateQuicksearchRequestLibrary.Vqweb,
                 "vui" => CreateQuicksearchRequestLibrary.Vui,
                 "wan2.2" => CreateQuicksearchRequestLibrary.Wan22,
+                "wavegen" => CreateQuicksearchRequestLibrary.Wavegen,
                 "wham" => CreateQuicksearchRequestLibrary.Wham,
                 "whisperkit" => CreateQuicksearchRequestLibrary.Whisperkit,
+                "wilddet3d" => CreateQuicksearchRequestLibrary.Wilddet3d,
+                "yhatmodels" => CreateQuicksearchRequestLibrary.Yhatmodels,
                 "yolov10" => CreateQuicksearchRequestLibrary.Yolov10,
                 "yolov26" => CreateQuicksearchRequestLibrary.Yolov26,
+                "zao-lib" => CreateQuicksearchRequestLibrary.ZaoLib,
                 "zeromodels" => CreateQuicksearchRequestLibrary.Zeromodels,
+                "zipsplat" => CreateQuicksearchRequestLibrary.Zipsplat,
                 "zonos" => CreateQuicksearchRequestLibrary.Zonos,
                 _ => null,
             };

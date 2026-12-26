@@ -104,6 +104,12 @@ namespace HuggingFace
         public global::HuggingFace.CreateCollectionsItemsResponseItemVariant1ResourceGroup? ResourceGroup { get; set; }
 
         /// <summary>
+        /// The agent that created the repository, while the repository remains under the agent's owner
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("agent")]
+        public global::HuggingFace.CreateCollectionsItemsResponseItemVariant1Agent? Agent { get; set; }
+
+        /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("isBenchmark")]
@@ -150,6 +156,9 @@ namespace HuggingFace
         /// <param name="gallery"></param>
         /// <param name="datasetsServerInfo"></param>
         /// <param name="resourceGroup"></param>
+        /// <param name="agent">
+        /// The agent that created the repository, while the repository remains under the agent's owner
+        /// </param>
         /// <param name="isBenchmark"></param>
         /// <param name="isTraces"></param>
         /// <param name="isEnvironment"></param>
@@ -172,6 +181,7 @@ namespace HuggingFace
             global::System.Collections.Generic.IList<string>? gallery,
             global::HuggingFace.CreateCollectionsItemsResponseItemVariant1DatasetsServerInfo? datasetsServerInfo,
             global::HuggingFace.CreateCollectionsItemsResponseItemVariant1ResourceGroup? resourceGroup,
+            global::HuggingFace.CreateCollectionsItemsResponseItemVariant1Agent? agent,
             bool? isBenchmark,
             bool? isTraces,
             bool? isEnvironment,
@@ -192,6 +202,7 @@ namespace HuggingFace
             this.Gated = gated;
             this.LastModified = lastModified;
             this.ResourceGroup = resourceGroup;
+            this.Agent = agent;
             this.IsBenchmark = isBenchmark;
             this.IsTraces = isTraces;
             this.IsEnvironment = isEnvironment;

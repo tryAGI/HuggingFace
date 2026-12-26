@@ -33,6 +33,12 @@ namespace HuggingFace
         public global::HuggingFace.GetDiscussionsResponseVariant1EventVariant1AuthorVariant1OauthApp? OauthApp { get; set; }
 
         /// <summary>
+        /// The agent of the author that wrote the event, shown as "&lt;agent&gt;, agent of &lt;author&gt;"
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("agent")]
+        public global::HuggingFace.GetDiscussionsResponseVariant1EventVariant1AuthorVariant1Agent? Agent { get; set; }
+
+        /// <summary>
         /// A hex string of 24 characters representing an ObjectId.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("_id")]
@@ -129,6 +135,9 @@ namespace HuggingFace
         /// <param name="isOrgMember"></param>
         /// <param name="isBlockedByMe"></param>
         /// <param name="oauthApp"></param>
+        /// <param name="agent">
+        /// The agent of the author that wrote the event, shown as "&lt;agent&gt;, agent of &lt;author&gt;"
+        /// </param>
         /// <param name="followerCount"></param>
         /// <param name="plan"></param>
         /// <param name="isUserFollowing"></param>
@@ -148,6 +157,7 @@ namespace HuggingFace
             bool? isOrgMember,
             bool? isBlockedByMe,
             global::HuggingFace.GetDiscussionsResponseVariant1EventVariant1AuthorVariant1OauthApp? oauthApp,
+            global::HuggingFace.GetDiscussionsResponseVariant1EventVariant1AuthorVariant1Agent? agent,
             double? followerCount,
             global::HuggingFace.GetDiscussionsResponseVariant1EventVariant1AuthorVariant1Plan? plan,
             bool? isUserFollowing,
@@ -157,6 +167,7 @@ namespace HuggingFace
             this.IsOrgMember = isOrgMember;
             this.IsBlockedByMe = isBlockedByMe;
             this.OauthApp = oauthApp;
+            this.Agent = agent;
             this.Id = id ?? throw new global::System.ArgumentNullException(nameof(id));
             this.AvatarUrl = avatarUrl ?? throw new global::System.ArgumentNullException(nameof(avatarUrl));
             this.Fullname = fullname ?? throw new global::System.ArgumentNullException(nameof(fullname));

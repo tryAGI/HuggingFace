@@ -29,12 +29,16 @@ namespace HuggingFace
             global::System.Net.Http.HttpClient httpClient,
             ref string @namespace,
             ref string repo,
+            ref int? limit,
+            ref string? cursor,
             global::System.Collections.Generic.IList<global::HuggingFace.GetDatasetsLikersExpandItem>? expand);
         partial void PrepareGetDatasetsByNamespaceByRepoLikersRequest(
             global::System.Net.Http.HttpClient httpClient,
             global::System.Net.Http.HttpRequestMessage httpRequestMessage,
             string @namespace,
             string repo,
+            int? limit,
+            string? cursor,
             global::System.Collections.Generic.IList<global::HuggingFace.GetDatasetsLikersExpandItem>? expand);
         partial void ProcessGetDatasetsByNamespaceByRepoLikersResponse(
             global::System.Net.Http.HttpClient httpClient,
@@ -45,6 +49,12 @@ namespace HuggingFace
         /// </summary>
         /// <param name="namespace"></param>
         /// <param name="repo"></param>
+        /// <param name="limit">
+        /// Page size. Omit to return all likes.
+        /// </param>
+        /// <param name="cursor">
+        /// Cursor for pagination
+        /// </param>
         /// <param name="expand"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
@@ -52,6 +62,8 @@ namespace HuggingFace
         public async global::System.Threading.Tasks.Task GetDatasetsByNamespaceByRepoLikersAsync(
             string @namespace,
             string repo,
+            int? limit = default,
+            string? cursor = default,
             global::System.Collections.Generic.IList<global::HuggingFace.GetDatasetsLikersExpandItem>? expand = default,
             global::HuggingFace.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
@@ -59,6 +71,8 @@ namespace HuggingFace
             await GetDatasetsByNamespaceByRepoLikersAsResponseAsync(
                 @namespace: @namespace,
                 repo: repo,
+                limit: limit,
+                cursor: cursor,
                 expand: expand,
                 requestOptions: requestOptions,
                 cancellationToken: cancellationToken
@@ -69,6 +83,12 @@ namespace HuggingFace
         /// </summary>
         /// <param name="namespace"></param>
         /// <param name="repo"></param>
+        /// <param name="limit">
+        /// Page size. Omit to return all likes.
+        /// </param>
+        /// <param name="cursor">
+        /// Cursor for pagination
+        /// </param>
         /// <param name="expand"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
@@ -76,6 +96,8 @@ namespace HuggingFace
         public async global::System.Threading.Tasks.Task<global::HuggingFace.AutoSDKHttpResponse> GetDatasetsByNamespaceByRepoLikersAsResponseAsync(
             string @namespace,
             string repo,
+            int? limit = default,
+            string? cursor = default,
             global::System.Collections.Generic.IList<global::HuggingFace.GetDatasetsLikersExpandItem>? expand = default,
             global::HuggingFace.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
@@ -86,6 +108,8 @@ namespace HuggingFace
                 httpClient: HttpClient,
                 @namespace: ref @namespace,
                 repo: ref repo,
+                limit: ref limit,
+                cursor: ref cursor,
                 expand: expand);
 
 
@@ -115,6 +139,8 @@ namespace HuggingFace
                                 path: $"/api/datasets/{@namespace}/{repo}/likers",
                                 baseUri: HttpClient.BaseAddress);
                             __pathBuilder
+                                .AddOptionalParameter("limit", limit?.ToString())
+                                .AddOptionalParameter("cursor", cursor)
                                 .AddOptionalParameter("expand", expand, selector: static x => x.ToValueString(), delimiter: ",", explode: true)
                                 ;
                             var __path = __pathBuilder.ToString();
@@ -159,6 +185,8 @@ namespace HuggingFace
                     httpRequestMessage: __httpRequest,
                     @namespace: @namespace,
                     repo: repo,
+                    limit: limit,
+                    cursor: cursor,
                     expand: expand);
 
                 return __httpRequest;
@@ -365,7 +393,7 @@ namespace HuggingFace
                                 {
                                     throw global::HuggingFace.ApiException.Create(
                                         statusCode: __response.StatusCode,
-                                        message: __content ?? __response.ReasonPhrase ?? string.Empty,
+                                        message: __content is { Length: > 0 } ? __content : __response.ReasonPhrase ?? string.Empty,
                                         innerException: __ex,
                                         responseBody: __content,
                                         responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -401,7 +429,7 @@ namespace HuggingFace
 
                                     throw global::HuggingFace.ApiException.Create(
                                         statusCode: __response.StatusCode,
-                                        message: __content ?? __response.ReasonPhrase ?? string.Empty,
+                                        message: __content is { Length: > 0 } ? __content : __response.ReasonPhrase ?? string.Empty,
                                         innerException: __ex,
                                         responseBody: __content,
                                         responseHeaders: global::System.Linq.Enumerable.ToDictionary(
