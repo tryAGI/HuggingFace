@@ -16,11 +16,10 @@ namespace HuggingFace
         public required string XetHash { get; set; }
 
         /// <summary>
-        /// sha256 of the file that failed
+        /// sha256 of the file that failed, if given
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("sha256")]
-        [global::System.Text.Json.Serialization.JsonRequired]
-        public required string Sha256 { get; set; }
+        public string? Sha256 { get; set; }
 
         /// <summary>
         /// Error message
@@ -41,22 +40,22 @@ namespace HuggingFace
         /// <param name="xetHash">
         /// Xet content hash of the file that failed
         /// </param>
-        /// <param name="sha256">
-        /// sha256 of the file that failed
-        /// </param>
         /// <param name="error">
         /// Error message
+        /// </param>
+        /// <param name="sha256">
+        /// sha256 of the file that failed, if given
         /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public CreateDatasetsLfsFilesDuplicateResponseFailedItem(
             string xetHash,
-            string sha256,
-            string error)
+            string error,
+            string? sha256)
         {
             this.XetHash = xetHash ?? throw new global::System.ArgumentNullException(nameof(xetHash));
-            this.Sha256 = sha256 ?? throw new global::System.ArgumentNullException(nameof(sha256));
+            this.Sha256 = sha256;
             this.Error = error ?? throw new global::System.ArgumentNullException(nameof(error));
         }
 

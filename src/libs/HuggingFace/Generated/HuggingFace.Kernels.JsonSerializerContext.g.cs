@@ -31,9 +31,6 @@ namespace HuggingFace
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateKernelsLfsFilesDuplicateResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.CreateKernelsLfsFilesDuplicateResponseFailedItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateKernelsLfsFilesDuplicateResponseFailedItem))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateKernelsLfsFilesDuplicateResponse2))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.CreateKernelsLfsFilesDuplicateResponseFailedItem2>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateKernelsLfsFilesDuplicateResponseFailedItem2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetKernelsScanResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.GetKernelsScanResponseFilesWithIssue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetKernelsScanResponseFilesWithIssue))]
@@ -53,6 +50,7 @@ namespace HuggingFace
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetKernelsResponseAuthorDataVariant2PrimaryOrgUserRole), TypeInfoPropertyName = "GetKernelsResponseAuthorDataVariant2PrimaryOrgUserRole2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.GetKernelsResponseSupportedDriverFamilie>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetKernelsResponseSupportedDriverFamilie), TypeInfoPropertyName = "GetKernelsResponseSupportedDriverFamilie2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetKernelsResponseHashAlgorithm), TypeInfoPropertyName = "GetKernelsResponseHashAlgorithm2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetKernelsRevisionResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.AnyOf<bool?, global::HuggingFace.GetKernelsRevisionResponseGated?>), TypeInfoPropertyName = "AnyOfBooleanGetKernelsRevisionResponseGated2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetKernelsRevisionResponseGated), TypeInfoPropertyName = "GetKernelsRevisionResponseGated2")]
@@ -66,6 +64,7 @@ namespace HuggingFace
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetKernelsRevisionResponseAuthorDataVariant2PrimaryOrgUserRole), TypeInfoPropertyName = "GetKernelsRevisionResponseAuthorDataVariant2PrimaryOrgUserRole2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.GetKernelsRevisionResponseSupportedDriverFamilie>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetKernelsRevisionResponseSupportedDriverFamilie), TypeInfoPropertyName = "GetKernelsRevisionResponseSupportedDriverFamilie2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetKernelsRevisionResponseHashAlgorithm), TypeInfoPropertyName = "GetKernelsRevisionResponseHashAlgorithm2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, object?>), TypeInfoPropertyName = "DictionaryStringObject_System_Collections_Generic_Dictionary_string_object_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateKernelsLfsFilesDuplicateRequestTargetType?), TypeInfoPropertyName = "NullableCreateKernelsLfsFilesDuplicateRequestTargetType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetKernelsLikersExpandItem?), TypeInfoPropertyName = "NullableGetKernelsLikersExpandItem2")]
@@ -82,6 +81,7 @@ namespace HuggingFace
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetKernelsResponseAuthorDataVariant2PrimaryOrgPlan?), TypeInfoPropertyName = "NullableGetKernelsResponseAuthorDataVariant2PrimaryOrgPlan2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetKernelsResponseAuthorDataVariant2PrimaryOrgUserRole?), TypeInfoPropertyName = "NullableGetKernelsResponseAuthorDataVariant2PrimaryOrgUserRole2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetKernelsResponseSupportedDriverFamilie?), TypeInfoPropertyName = "NullableGetKernelsResponseSupportedDriverFamilie2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetKernelsResponseHashAlgorithm?), TypeInfoPropertyName = "NullableGetKernelsResponseHashAlgorithm2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.AnyOf<bool?, global::HuggingFace.GetKernelsRevisionResponseGated?>?), TypeInfoPropertyName = "NullableAnyOfBooleanGetKernelsRevisionResponseGated2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetKernelsRevisionResponseGated?), TypeInfoPropertyName = "NullableGetKernelsRevisionResponseGated2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.OneOf<global::HuggingFace.GetKernelsRevisionResponseAuthorDataVariant1, global::HuggingFace.GetKernelsRevisionResponseAuthorDataVariant2>?), TypeInfoPropertyName = "NullableOneOfGetKernelsRevisionResponseAuthorDataVariant1GetKernelsRevisionResponseAuthorDataVariant22")]
@@ -89,12 +89,12 @@ namespace HuggingFace
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetKernelsRevisionResponseAuthorDataVariant2PrimaryOrgPlan?), TypeInfoPropertyName = "NullableGetKernelsRevisionResponseAuthorDataVariant2PrimaryOrgPlan2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetKernelsRevisionResponseAuthorDataVariant2PrimaryOrgUserRole?), TypeInfoPropertyName = "NullableGetKernelsRevisionResponseAuthorDataVariant2PrimaryOrgUserRole2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetKernelsRevisionResponseSupportedDriverFamilie?), TypeInfoPropertyName = "NullableGetKernelsRevisionResponseSupportedDriverFamilie2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetKernelsRevisionResponseHashAlgorithm?), TypeInfoPropertyName = "NullableGetKernelsRevisionResponseHashAlgorithm2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.CreateKernelsLfsFilesDuplicateRequestFile>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.GetKernelsLikersExpandItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.AnyOf<global::HuggingFace.GetKernelsExpand2?, global::System.Collections.Generic.List<global::HuggingFace.GetKernelsExpandItem>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.GetKernelsExpandItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.CreateKernelsLfsFilesDuplicateResponseFailedItem>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.CreateKernelsLfsFilesDuplicateResponseFailedItem2>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.GetKernelsScanResponseFilesWithIssue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.GetKernelsResponseItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.GetKernelsResponseSupportedDriverFamilie>))]
@@ -221,6 +221,10 @@ namespace HuggingFace
 
                     || typeToConvert == typeof(global::HuggingFace.GetKernelsResponseSupportedDriverFamilie?)
 
+                    || typeToConvert == typeof(global::HuggingFace.GetKernelsResponseHashAlgorithm)
+
+                    || typeToConvert == typeof(global::HuggingFace.GetKernelsResponseHashAlgorithm?)
+
                     || typeToConvert == typeof(global::HuggingFace.GetKernelsRevisionResponseGated)
 
                     || typeToConvert == typeof(global::HuggingFace.GetKernelsRevisionResponseGated?)
@@ -239,7 +243,11 @@ namespace HuggingFace
 
                     || typeToConvert == typeof(global::HuggingFace.GetKernelsRevisionResponseSupportedDriverFamilie)
 
-                    || typeToConvert == typeof(global::HuggingFace.GetKernelsRevisionResponseSupportedDriverFamilie?);
+                    || typeToConvert == typeof(global::HuggingFace.GetKernelsRevisionResponseSupportedDriverFamilie?)
+
+                    || typeToConvert == typeof(global::HuggingFace.GetKernelsRevisionResponseHashAlgorithm)
+
+                    || typeToConvert == typeof(global::HuggingFace.GetKernelsRevisionResponseHashAlgorithm?);
             }
 
             public override global::System.Text.Json.Serialization.JsonConverter CreateConverter(
@@ -366,6 +374,16 @@ namespace HuggingFace
                     return new global::HuggingFace.JsonConverters.GetKernelsResponseSupportedDriverFamilieNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::HuggingFace.GetKernelsResponseHashAlgorithm))
+                {
+                    return new global::HuggingFace.JsonConverters.GetKernelsResponseHashAlgorithmJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::HuggingFace.GetKernelsResponseHashAlgorithm?))
+                {
+                    return new global::HuggingFace.JsonConverters.GetKernelsResponseHashAlgorithmNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::HuggingFace.GetKernelsRevisionResponseGated))
                 {
                     return new global::HuggingFace.JsonConverters.GetKernelsRevisionResponseGatedJsonConverter();
@@ -414,6 +432,16 @@ namespace HuggingFace
                 if (typeToConvert == typeof(global::HuggingFace.GetKernelsRevisionResponseSupportedDriverFamilie?))
                 {
                     return new global::HuggingFace.JsonConverters.GetKernelsRevisionResponseSupportedDriverFamilieNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::HuggingFace.GetKernelsRevisionResponseHashAlgorithm))
+                {
+                    return new global::HuggingFace.JsonConverters.GetKernelsRevisionResponseHashAlgorithmJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::HuggingFace.GetKernelsRevisionResponseHashAlgorithm?))
+                {
+                    return new global::HuggingFace.JsonConverters.GetKernelsRevisionResponseHashAlgorithmNullableJsonConverter();
                 }
                 throw new global::System.NotSupportedException($"No generated enum converter is registered for '{typeToConvert}'.");
             }

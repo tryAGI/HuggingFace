@@ -65,9 +65,11 @@ namespace HuggingFace
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<object>), TypeInfoPropertyName = "SystemCollectionsGeneric_ObjectList")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(string[]))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Text.Json.JsonElement?))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.PutOrganizationsScimGroupsResourceGroupsRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.PutOrganizationsScimGroupsResourceGroupsRequestRole), TypeInfoPropertyName = "PutOrganizationsScimGroupsResourceGroupsRequestRole2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.PatchOrganizationsResourceGroupsRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.PatchOrganizationsResourceGroupsRequestSpendLimits))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateOrganizationsResourceGroupsSettingsRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateOrganizationsResourceGroupsSettingsRequest2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateOrganizationsResourceGroupsSettingsRequestAutoJoinVariant1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateOrganizationsResourceGroupsSettingsRequestAutoJoinVariant1Role), TypeInfoPropertyName = "CreateOrganizationsResourceGroupsSettingsRequestAutoJoinVariant1Role2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateOrganizationsResourceGroupsSettingsRequestAutoJoinVariant1Scope), TypeInfoPropertyName = "CreateOrganizationsResourceGroupsSettingsRequestAutoJoinVariant1Scope2")]
@@ -93,8 +95,14 @@ namespace HuggingFace
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateOrganizationsResourceGroupsRequestAutoJoinVariant1Role), TypeInfoPropertyName = "CreateOrganizationsResourceGroupsRequestAutoJoinVariant1Role2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateOrganizationsResourceGroupsRequestAutoJoinVariant1Scope), TypeInfoPropertyName = "CreateOrganizationsResourceGroupsRequestAutoJoinVariant1Scope2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateOrganizationsResourceGroupsRequestAutoJoinVariant2))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateOrganizationsResourceGroupsSettingsRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateOrganizationsResourceGroupsSettingsRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateOrganizationsResourceGroupsSettingsRequestMinRoleToCreate), TypeInfoPropertyName = "CreateOrganizationsResourceGroupsSettingsRequestMinRoleToCreate2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.PutOrganizationsScimGroupsResourceGroupsResponseItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.PutOrganizationsScimGroupsResourceGroupsResponseItem))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.PutOrganizationsScimGroupsResourceGroupsResponseItemRole), TypeInfoPropertyName = "PutOrganizationsScimGroupsResourceGroupsResponseItemRole2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.DeleteOrganizationsScimGroupsResourceGroupsResponseItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.DeleteOrganizationsScimGroupsResourceGroupsResponseItem))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.DeleteOrganizationsScimGroupsResourceGroupsResponseItemRole), TypeInfoPropertyName = "DeleteOrganizationsScimGroupsResourceGroupsResponseItemRole2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.PatchOrganizationsResourceGroupsResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.AnyOf<global::HuggingFace.PatchOrganizationsResourceGroupsResponseAutoJoinVariant1, global::HuggingFace.PatchOrganizationsResourceGroupsResponseAutoJoinVariant2>), TypeInfoPropertyName = "AnyOfPatchOrganizationsResourceGroupsResponseAutoJoinVariant1PatchOrganizationsResourceGroupsResponseAutoJoinVariant22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.PatchOrganizationsResourceGroupsResponseAutoJoinVariant1))]
@@ -132,7 +140,7 @@ namespace HuggingFace
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetOrganizationsResourceGroupsResponseResourceVariant3))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetOrganizationsResourceGroupsResponseResourceVariant4))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetOrganizationsResourceGroupsResponseResourceVariant5))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateOrganizationsResourceGroupsSettingsResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateOrganizationsResourceGroupsSettingsResponse2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateOrganizationsResourceGroupsSettingsResponseAutoJoinVariant1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateOrganizationsResourceGroupsSettingsResponseAutoJoinVariant1Role), TypeInfoPropertyName = "CreateOrganizationsResourceGroupsSettingsResponseAutoJoinVariant1Role2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateOrganizationsResourceGroupsSettingsResponseAutoJoinVariant1Scope), TypeInfoPropertyName = "CreateOrganizationsResourceGroupsSettingsResponseAutoJoinVariant1Scope2")]
@@ -275,9 +283,10 @@ namespace HuggingFace
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateOrganizationsResourceGroupsResponseResourceVariant5))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetOrganizationsResourceGroupsSettingsResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetOrganizationsResourceGroupsSettingsResponseMinRoleToCreate), TypeInfoPropertyName = "GetOrganizationsResourceGroupsSettingsResponseMinRoleToCreate2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateOrganizationsResourceGroupsSettingsResponse2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateOrganizationsResourceGroupsSettingsResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateOrganizationsResourceGroupsSettingsResponseMinRoleToCreate), TypeInfoPropertyName = "CreateOrganizationsResourceGroupsSettingsResponseMinRoleToCreate2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, object?>), TypeInfoPropertyName = "DictionaryStringObject_System_Collections_Generic_Dictionary_string_object_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.PutOrganizationsScimGroupsResourceGroupsRequestRole?), TypeInfoPropertyName = "NullablePutOrganizationsScimGroupsResourceGroupsRequestRole2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateOrganizationsResourceGroupsSettingsRequestAutoJoinVariant1Role?), TypeInfoPropertyName = "NullableCreateOrganizationsResourceGroupsSettingsRequestAutoJoinVariant1Role2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateOrganizationsResourceGroupsSettingsRequestAutoJoinVariant1Scope?), TypeInfoPropertyName = "NullableCreateOrganizationsResourceGroupsSettingsRequestAutoJoinVariant1Scope2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateOrganizationsResourceGroupsUsersRequestUserVariant1Role?), TypeInfoPropertyName = "NullableCreateOrganizationsResourceGroupsUsersRequestUserVariant1Role2")]
@@ -289,6 +298,8 @@ namespace HuggingFace
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateOrganizationsResourceGroupsRequestAutoJoinVariant1Role?), TypeInfoPropertyName = "NullableCreateOrganizationsResourceGroupsRequestAutoJoinVariant1Role2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateOrganizationsResourceGroupsRequestAutoJoinVariant1Scope?), TypeInfoPropertyName = "NullableCreateOrganizationsResourceGroupsRequestAutoJoinVariant1Scope2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateOrganizationsResourceGroupsSettingsRequestMinRoleToCreate?), TypeInfoPropertyName = "NullableCreateOrganizationsResourceGroupsSettingsRequestMinRoleToCreate2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.PutOrganizationsScimGroupsResourceGroupsResponseItemRole?), TypeInfoPropertyName = "NullablePutOrganizationsScimGroupsResourceGroupsResponseItemRole2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.DeleteOrganizationsScimGroupsResourceGroupsResponseItemRole?), TypeInfoPropertyName = "NullableDeleteOrganizationsScimGroupsResourceGroupsResponseItemRole2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.PatchOrganizationsResourceGroupsResponseAutoJoinVariant1Role?), TypeInfoPropertyName = "NullablePatchOrganizationsResourceGroupsResponseAutoJoinVariant1Role2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.PatchOrganizationsResourceGroupsResponseAutoJoinVariant1Scope?), TypeInfoPropertyName = "NullablePatchOrganizationsResourceGroupsResponseAutoJoinVariant1Scope2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.PatchOrganizationsResourceGroupsResponseUserRole?), TypeInfoPropertyName = "NullablePatchOrganizationsResourceGroupsResponseUserRole2")]
@@ -346,6 +357,8 @@ namespace HuggingFace
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetOrganizationsResourceGroupsSettingsResponseMinRoleToCreate?), TypeInfoPropertyName = "NullableGetOrganizationsResourceGroupsSettingsResponseMinRoleToCreate2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.CreateOrganizationsResourceGroupsSettingsResponseMinRoleToCreate?), TypeInfoPropertyName = "NullableCreateOrganizationsResourceGroupsSettingsResponseMinRoleToCreate2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.CreateOrganizationsResourceGroupsRequestUser>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.PutOrganizationsScimGroupsResourceGroupsResponseItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.DeleteOrganizationsScimGroupsResourceGroupsResponseItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.PatchOrganizationsResourceGroupsResponseUser>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.GetOrganizationsResourceGroupsResponseUser>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::HuggingFace.CreateOrganizationsResourceGroupsSettingsResponseUser>))]
@@ -451,7 +464,11 @@ namespace HuggingFace
             public override bool CanConvert(global::System.Type typeToConvert)
             {
                 return
-                    typeToConvert == typeof(global::HuggingFace.CreateOrganizationsResourceGroupsSettingsRequestAutoJoinVariant1Role)
+                    typeToConvert == typeof(global::HuggingFace.PutOrganizationsScimGroupsResourceGroupsRequestRole)
+
+                    || typeToConvert == typeof(global::HuggingFace.PutOrganizationsScimGroupsResourceGroupsRequestRole?)
+
+                    || typeToConvert == typeof(global::HuggingFace.CreateOrganizationsResourceGroupsSettingsRequestAutoJoinVariant1Role)
 
                     || typeToConvert == typeof(global::HuggingFace.CreateOrganizationsResourceGroupsSettingsRequestAutoJoinVariant1Role?)
 
@@ -490,6 +507,14 @@ namespace HuggingFace
                     || typeToConvert == typeof(global::HuggingFace.CreateOrganizationsResourceGroupsSettingsRequestMinRoleToCreate)
 
                     || typeToConvert == typeof(global::HuggingFace.CreateOrganizationsResourceGroupsSettingsRequestMinRoleToCreate?)
+
+                    || typeToConvert == typeof(global::HuggingFace.PutOrganizationsScimGroupsResourceGroupsResponseItemRole)
+
+                    || typeToConvert == typeof(global::HuggingFace.PutOrganizationsScimGroupsResourceGroupsResponseItemRole?)
+
+                    || typeToConvert == typeof(global::HuggingFace.DeleteOrganizationsScimGroupsResourceGroupsResponseItemRole)
+
+                    || typeToConvert == typeof(global::HuggingFace.DeleteOrganizationsScimGroupsResourceGroupsResponseItemRole?)
 
                     || typeToConvert == typeof(global::HuggingFace.PatchOrganizationsResourceGroupsResponseAutoJoinVariant1Role)
 
@@ -720,6 +745,16 @@ namespace HuggingFace
                 global::System.Type typeToConvert,
                 global::System.Text.Json.JsonSerializerOptions options)
             {
+                if (typeToConvert == typeof(global::HuggingFace.PutOrganizationsScimGroupsResourceGroupsRequestRole))
+                {
+                    return new global::HuggingFace.JsonConverters.PutOrganizationsScimGroupsResourceGroupsRequestRoleJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::HuggingFace.PutOrganizationsScimGroupsResourceGroupsRequestRole?))
+                {
+                    return new global::HuggingFace.JsonConverters.PutOrganizationsScimGroupsResourceGroupsRequestRoleNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::HuggingFace.CreateOrganizationsResourceGroupsSettingsRequestAutoJoinVariant1Role))
                 {
                     return new global::HuggingFace.JsonConverters.CreateOrganizationsResourceGroupsSettingsRequestAutoJoinVariant1RoleJsonConverter();
@@ -818,6 +853,26 @@ namespace HuggingFace
                 if (typeToConvert == typeof(global::HuggingFace.CreateOrganizationsResourceGroupsSettingsRequestMinRoleToCreate?))
                 {
                     return new global::HuggingFace.JsonConverters.CreateOrganizationsResourceGroupsSettingsRequestMinRoleToCreateNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::HuggingFace.PutOrganizationsScimGroupsResourceGroupsResponseItemRole))
+                {
+                    return new global::HuggingFace.JsonConverters.PutOrganizationsScimGroupsResourceGroupsResponseItemRoleJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::HuggingFace.PutOrganizationsScimGroupsResourceGroupsResponseItemRole?))
+                {
+                    return new global::HuggingFace.JsonConverters.PutOrganizationsScimGroupsResourceGroupsResponseItemRoleNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::HuggingFace.DeleteOrganizationsScimGroupsResourceGroupsResponseItemRole))
+                {
+                    return new global::HuggingFace.JsonConverters.DeleteOrganizationsScimGroupsResourceGroupsResponseItemRoleJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::HuggingFace.DeleteOrganizationsScimGroupsResourceGroupsResponseItemRole?))
+                {
+                    return new global::HuggingFace.JsonConverters.DeleteOrganizationsScimGroupsResourceGroupsResponseItemRoleNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::HuggingFace.PatchOrganizationsResourceGroupsResponseAutoJoinVariant1Role))

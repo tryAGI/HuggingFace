@@ -19,8 +19,7 @@ namespace HuggingFace
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("sha256")]
-        [global::System.Text.Json.Serialization.JsonRequired]
-        public required string Sha256 { get; set; }
+        public string? Sha256 { get; set; }
 
         /// <summary>
         ///
@@ -45,11 +44,11 @@ namespace HuggingFace
 #endif
         public CreateDatasetsLfsFilesDuplicateRequestFile(
             string xetHash,
-            string sha256,
+            string? sha256,
             string? filename)
         {
             this.XetHash = xetHash ?? throw new global::System.ArgumentNullException(nameof(xetHash));
-            this.Sha256 = sha256 ?? throw new global::System.ArgumentNullException(nameof(sha256));
+            this.Sha256 = sha256;
             this.Filename = filename;
         }
 

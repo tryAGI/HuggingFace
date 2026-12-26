@@ -56,6 +56,9 @@ namespace HuggingFace
         /// <param name="gitIgnore">
         /// Content of the .gitignore file for the revision. Optional, otherwise takes the existing content of `.gitignore` for the revision.
         /// </param>
+        /// <param name="supportsXetUploadMode">
+        /// Set to true to receive `uploadMode: "xet"` for large files in Xet V2 repositories and commit them with `lfsFile` entries of `algo: "xet"`. Otherwise they get `uploadMode: "lfs"`, upload with Xet, and commit the sha256.
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::System.InvalidOperationException"></exception>
@@ -66,6 +69,7 @@ namespace HuggingFace
             global::System.Collections.Generic.IList<global::HuggingFace.CreateModelsPreuploadRequestFile> files,
             string? gitAttributes = default,
             string? gitIgnore = default,
+            bool? supportsXetUploadMode = default,
             global::HuggingFace.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
     }

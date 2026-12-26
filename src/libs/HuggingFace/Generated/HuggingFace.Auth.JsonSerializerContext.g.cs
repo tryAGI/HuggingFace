@@ -26,6 +26,7 @@ namespace HuggingFace
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.GetWhoamiV2ResponseAuthAccessTokenFineGrainedGlobalItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetWhoamiV2ResponseAuthAccessTokenFineGrainedGlobalItem), TypeInfoPropertyName = "GetWhoamiV2ResponseAuthAccessTokenFineGrainedGlobalItem2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetWhoamiV2ResponseAuthResource))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetWhoamiV2ResponseAuthAgent))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetWhoamiV2ResponseBillingMode), TypeInfoPropertyName = "GetWhoamiV2ResponseBillingMode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::HuggingFace.GetWhoamiV2ResponseOrg>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::HuggingFace.GetWhoamiV2ResponseOrg))]

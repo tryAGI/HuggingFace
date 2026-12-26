@@ -4,12 +4,12 @@
 namespace HuggingFace
 {
     /// <summary>
-    /// Where the token stands in the organization's approval flow. Reported by organizations that require administrator approval of member tokens, and on any token whose access has been revoked
+    /// Where the token stands in the organization's approval flow. Reported by organizations that require administrator approval of member tokens, on any token whose access has been revoked, and on `exempt` tokens
     /// </summary>
     public sealed partial class GetOrganizationsSettingsTokensResponseItemAuthorization
     {
         /// <summary>
-        /// `pending` while the token awaits an administrator's decision, `approved` once it may act on the organization, `denied` if an administrator refused it, and `revoked` if an administrator withdrew access it had already been granted
+        /// `pending` while the token awaits an administrator's decision, `approved` once it may act on the organization, `denied` if an administrator refused it, `revoked` if an administrator withdrew access it had already been granted, and `exempt` for `read` and `write` tokens created before the organization exempted existing tokens from its token policy: they work without being fine-grained or approved, and an administrator can still revoke them
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("status")]
         [global::System.Text.Json.Serialization.JsonConverter(typeof(global::HuggingFace.JsonConverters.GetOrganizationsSettingsTokensResponseItemAuthorizationStatusJsonConverter))]
@@ -17,11 +17,10 @@ namespace HuggingFace
         public required global::HuggingFace.GetOrganizationsSettingsTokensResponseItemAuthorizationStatus Status { get; set; }
 
         /// <summary>
-        /// Date the token first requested access to the organization
+        /// Date the token first requested access to the organization. Absent on `exempt` tokens
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("requestedAt")]
-        [global::System.Text.Json.Serialization.JsonRequired]
-        public required global::System.DateTime RequestedAt { get; set; }
+        public global::System.DateTime? RequestedAt { get; set; }
 
         /// <summary>
         /// Date the token was granted access, recorded when the organization grants it automatically because the owner already holds write access
@@ -45,10 +44,10 @@ namespace HuggingFace
         /// Initializes a new instance of the <see cref="GetOrganizationsSettingsTokensResponseItemAuthorization" /> class.
         /// </summary>
         /// <param name="status">
-        /// `pending` while the token awaits an administrator's decision, `approved` once it may act on the organization, `denied` if an administrator refused it, and `revoked` if an administrator withdrew access it had already been granted
+        /// `pending` while the token awaits an administrator's decision, `approved` once it may act on the organization, `denied` if an administrator refused it, `revoked` if an administrator withdrew access it had already been granted, and `exempt` for `read` and `write` tokens created before the organization exempted existing tokens from its token policy: they work without being fine-grained or approved, and an administrator can still revoke them
         /// </param>
         /// <param name="requestedAt">
-        /// Date the token first requested access to the organization
+        /// Date the token first requested access to the organization. Absent on `exempt` tokens
         /// </param>
         /// <param name="authorizedAt">
         /// Date the token was granted access, recorded when the organization grants it automatically because the owner already holds write access
@@ -61,7 +60,7 @@ namespace HuggingFace
 #endif
         public GetOrganizationsSettingsTokensResponseItemAuthorization(
             global::HuggingFace.GetOrganizationsSettingsTokensResponseItemAuthorizationStatus status,
-            global::System.DateTime requestedAt,
+            global::System.DateTime? requestedAt,
             global::System.DateTime? authorizedAt,
             global::HuggingFace.GetOrganizationsSettingsTokensResponseItemAuthorizationAuthorizer? authorizer)
         {

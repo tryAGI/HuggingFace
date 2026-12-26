@@ -15,6 +15,12 @@ namespace HuggingFace
         public bool? Private { get; set; }
 
         /// <summary>
+        /// Free-text description. An empty string removes it.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("description")]
+        public string? Description { get; set; }
+
+        /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("cdnRegions")]
@@ -30,15 +36,20 @@ namespace HuggingFace
         /// Initializes a new instance of the <see cref="PutBucketsSettingsResponse" /> class.
         /// </summary>
         /// <param name="private"></param>
+        /// <param name="description">
+        /// Free-text description. An empty string removes it.
+        /// </param>
         /// <param name="cdnRegions"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public PutBucketsSettingsResponse(
             bool? @private,
+            string? description,
             global::System.Collections.Generic.IList<global::HuggingFace.PutBucketsSettingsResponseCdnRegion>? cdnRegions)
         {
             this.Private = @private;
+            this.Description = description;
             this.CdnRegions = cdnRegions;
         }
 
