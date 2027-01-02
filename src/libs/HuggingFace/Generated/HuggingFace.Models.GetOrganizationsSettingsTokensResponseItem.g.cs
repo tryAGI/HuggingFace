@@ -57,7 +57,7 @@ namespace HuggingFace
         public required global::HuggingFace.GetOrganizationsSettingsTokensResponseItemOwner Owner { get; set; }
 
         /// <summary>
-        /// Where the token stands in the organization's approval flow. Reported by organizations that require administrator approval of member tokens, and on any token whose access has been revoked
+        /// Where the token stands in the organization's approval flow. Reported by organizations that require administrator approval of member tokens, on any token whose access has been revoked, and on `exempt` tokens
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("authorization")]
         public global::HuggingFace.GetOrganizationsSettingsTokensResponseItemAuthorization? Authorization { get; set; }
@@ -99,7 +99,7 @@ namespace HuggingFace
         /// Date the token last authenticated a request. Absent on tokens that have never been used
         /// </param>
         /// <param name="authorization">
-        /// Where the token stands in the organization's approval flow. Reported by organizations that require administrator approval of member tokens, and on any token whose access has been revoked
+        /// Where the token stands in the organization's approval flow. Reported by organizations that require administrator approval of member tokens, on any token whose access has been revoked, and on `exempt` tokens
         /// </param>
         /// <param name="fineGrained">
         /// Permissions carried by a `fineGrained` token, narrowed to those that bear on the organization. Absent on `read` and `write` tokens, whose access is not expressed as a permission list, and never covering the account-wide permissions the token may hold elsewhere

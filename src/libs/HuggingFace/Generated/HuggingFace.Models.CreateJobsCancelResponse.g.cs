@@ -139,6 +139,12 @@ namespace HuggingFace
         /// <summary>
         ///
         /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("schedulingTimeoutSeconds")]
+        public double? SchedulingTimeoutSeconds { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("owner")]
         [global::System.Text.Json.Serialization.JsonRequired]
         public required global::HuggingFace.CreateJobsCancelResponseOwner Owner { get; set; }
@@ -215,6 +221,7 @@ namespace HuggingFace
         /// <param name="network">
         /// Network group the job belongs to.
         /// </param>
+        /// <param name="schedulingTimeoutSeconds"></param>
         /// <param name="resourceGroup"></param>
         /// <param name="initiator"></param>
         /// <param name="secrets"></param>
@@ -246,6 +253,7 @@ namespace HuggingFace
             global::System.Collections.Generic.IList<global::HuggingFace.CreateJobsCancelResponseVolume>? volumes,
             global::HuggingFace.CreateJobsCancelResponseExpose? expose,
             global::HuggingFace.CreateJobsCancelResponseNetwork? network,
+            double? schedulingTimeoutSeconds,
             global::HuggingFace.CreateJobsCancelResponseResourceGroup? resourceGroup,
             global::HuggingFace.OneOf<global::HuggingFace.CreateJobsCancelResponseInitiatorVariant1, global::HuggingFace.CreateJobsCancelResponseInitiatorVariant2, global::HuggingFace.CreateJobsCancelResponseInitiatorVariant3, global::HuggingFace.CreateJobsCancelResponseInitiatorVariant4>? initiator,
             global::System.Collections.Generic.IList<string>? secrets,
@@ -273,6 +281,7 @@ namespace HuggingFace
             this.Expose = expose;
             this.Network = network;
             this.Type = type;
+            this.SchedulingTimeoutSeconds = schedulingTimeoutSeconds;
             this.Owner = owner ?? throw new global::System.ArgumentNullException(nameof(owner));
             this.ResourceGroup = resourceGroup;
             this.Initiator = initiator;

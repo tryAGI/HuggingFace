@@ -6,7 +6,7 @@ namespace HuggingFace
     {
         /// <summary>
         /// Revoke member token<br/>
-        /// An org admin can revoke a token's access to the org. The token itself isn't deleted, it still works outside the org. The token id is the one displayed in the org token settings page or through the tokens listing API endpoint. Enterprise only.
+        /// An org admin can revoke a token's access to the org. The token itself isn't deleted, it still works outside the org. The token id is the one displayed in the org token settings page or through the tokens listing API endpoint.
         /// </summary>
         /// <param name="name"></param>
         /// <param name="tokenId"></param>
@@ -20,7 +20,7 @@ namespace HuggingFace
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// Revoke member token<br/>
-        /// An org admin can revoke a token's access to the org. The token itself isn't deleted, it still works outside the org. The token id is the one displayed in the org token settings page or through the tokens listing API endpoint. Enterprise only.
+        /// An org admin can revoke a token's access to the org. The token itself isn't deleted, it still works outside the org. The token id is the one displayed in the org token settings page or through the tokens listing API endpoint.
         /// </summary>
         /// <param name="name"></param>
         /// <param name="tokenId"></param>

@@ -9,6 +9,12 @@ namespace HuggingFace
         /// </summary>
         /// <param name="namespace"></param>
         /// <param name="repo"></param>
+        /// <param name="limit">
+        /// Page size. Omit to return all likes.
+        /// </param>
+        /// <param name="cursor">
+        /// Cursor for pagination
+        /// </param>
         /// <param name="expand"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
@@ -16,6 +22,8 @@ namespace HuggingFace
         global::System.Threading.Tasks.Task GetSpacesByNamespaceByRepoLikersAsync(
             string @namespace,
             string repo,
+            int? limit = default,
+            string? cursor = default,
             global::System.Collections.Generic.IList<global::HuggingFace.GetSpacesLikersExpandItem>? expand = default,
             global::HuggingFace.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
@@ -24,6 +32,12 @@ namespace HuggingFace
         /// </summary>
         /// <param name="namespace"></param>
         /// <param name="repo"></param>
+        /// <param name="limit">
+        /// Page size. Omit to return all likes.
+        /// </param>
+        /// <param name="cursor">
+        /// Cursor for pagination
+        /// </param>
         /// <param name="expand"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
@@ -31,6 +45,8 @@ namespace HuggingFace
         global::System.Threading.Tasks.Task<global::HuggingFace.AutoSDKHttpResponse> GetSpacesByNamespaceByRepoLikersAsResponseAsync(
             string @namespace,
             string repo,
+            int? limit = default,
+            string? cursor = default,
             global::System.Collections.Generic.IList<global::HuggingFace.GetSpacesLikersExpandItem>? expand = default,
             global::HuggingFace.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);

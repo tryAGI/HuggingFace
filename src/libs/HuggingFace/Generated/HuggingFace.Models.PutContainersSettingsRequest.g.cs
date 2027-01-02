@@ -15,6 +15,12 @@ namespace HuggingFace
         public string? Private { get; set; }
 
         /// <summary>
+        /// Free-text description. An empty string removes it.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("description")]
+        public string? Description { get; set; }
+
+        /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("cdnRegions")]
@@ -30,15 +36,20 @@ namespace HuggingFace
         /// Initializes a new instance of the <see cref="PutContainersSettingsRequest" /> class.
         /// </summary>
         /// <param name="private"></param>
+        /// <param name="description">
+        /// Free-text description. An empty string removes it.
+        /// </param>
         /// <param name="cdnRegions"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public PutContainersSettingsRequest(
             string? @private,
+            string? description,
             global::System.Collections.Generic.IList<global::HuggingFace.PutContainersSettingsRequestCdnRegion>? cdnRegions)
         {
             this.Private = @private;
+            this.Description = description;
             this.CdnRegions = cdnRegions;
         }
 

@@ -111,6 +111,12 @@ namespace HuggingFace
         public global::HuggingFace.PatchCollectionsResponseDataItemVariant2ResourceGroup? ResourceGroup { get; set; }
 
         /// <summary>
+        /// The agent that created the repository, while the repository remains under the agent's owner
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("agent")]
+        public global::HuggingFace.PatchCollectionsResponseDataItemVariant2Agent? Agent { get; set; }
+
+        /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("numParameters")]
@@ -165,6 +171,9 @@ namespace HuggingFace
         /// <param name="gallery"></param>
         /// <param name="pipelineTag"></param>
         /// <param name="resourceGroup"></param>
+        /// <param name="agent">
+        /// The agent that created the repository, while the repository remains under the agent's owner
+        /// </param>
         /// <param name="numParameters"></param>
         /// <param name="authorData"></param>
         /// <param name="widgetOutputUrls"></param>
@@ -189,6 +198,7 @@ namespace HuggingFace
             global::System.Collections.Generic.IList<string>? gallery,
             string? pipelineTag,
             global::HuggingFace.PatchCollectionsResponseDataItemVariant2ResourceGroup? resourceGroup,
+            global::HuggingFace.PatchCollectionsResponseDataItemVariant2Agent? agent,
             double? numParameters,
             global::HuggingFace.OneOf<global::HuggingFace.PatchCollectionsResponseDataItemVariant2AuthorDataVariant1, global::HuggingFace.PatchCollectionsResponseDataItemVariant2AuthorDataVariant2>? authorData,
             global::System.Collections.Generic.IList<string>? widgetOutputUrls,
@@ -211,6 +221,7 @@ namespace HuggingFace
             this.RepoType = repoType;
             this.Gated = gated;
             this.ResourceGroup = resourceGroup;
+            this.Agent = agent;
             this.NumParameters = numParameters;
             this.AuthorData = authorData;
             this.WidgetOutputUrls = widgetOutputUrls;
