@@ -139,6 +139,12 @@ namespace HuggingFace
         /// <summary>
         ///
         /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("schedulingTimeoutSeconds")]
+        public double? SchedulingTimeoutSeconds { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("owner")]
         [global::System.Text.Json.Serialization.JsonRequired]
         public required global::HuggingFace.GetJobsResponseItemOwner Owner { get; set; }
@@ -215,6 +221,7 @@ namespace HuggingFace
         /// <param name="network">
         /// Network group the job belongs to.
         /// </param>
+        /// <param name="schedulingTimeoutSeconds"></param>
         /// <param name="resourceGroup"></param>
         /// <param name="initiator"></param>
         /// <param name="secrets"></param>
@@ -246,6 +253,7 @@ namespace HuggingFace
             global::System.Collections.Generic.IList<global::HuggingFace.GetJobsResponseItemVolume>? volumes,
             global::HuggingFace.GetJobsResponseItemExpose? expose,
             global::HuggingFace.GetJobsResponseItemNetwork? network,
+            double? schedulingTimeoutSeconds,
             global::HuggingFace.GetJobsResponseItemResourceGroup? resourceGroup,
             global::HuggingFace.OneOf<global::HuggingFace.GetJobsResponseItemInitiatorVariant1, global::HuggingFace.GetJobsResponseItemInitiatorVariant2, global::HuggingFace.GetJobsResponseItemInitiatorVariant3, global::HuggingFace.GetJobsResponseItemInitiatorVariant4>? initiator,
             global::System.Collections.Generic.IList<string>? secrets,
@@ -273,6 +281,7 @@ namespace HuggingFace
             this.Expose = expose;
             this.Network = network;
             this.Type = type;
+            this.SchedulingTimeoutSeconds = schedulingTimeoutSeconds;
             this.Owner = owner ?? throw new global::System.ArgumentNullException(nameof(owner));
             this.ResourceGroup = resourceGroup;
             this.Initiator = initiator;

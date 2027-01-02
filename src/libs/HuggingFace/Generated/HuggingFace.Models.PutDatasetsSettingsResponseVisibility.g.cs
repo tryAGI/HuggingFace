@@ -4,7 +4,7 @@
 namespace HuggingFace
 {
     /// <summary>
-    /// Repository visibility. `protected` is only supported for Spaces.
+    /// Repository visibility. `protected` (unlisted) and `protected-listed` (listed like public) are only supported for Spaces.
     /// </summary>
     public enum PutDatasetsSettingsResponseVisibility
     {
@@ -16,6 +16,10 @@ namespace HuggingFace
         ///
         /// </summary>
         Protected,
+        /// <summary>
+        ///
+        /// </summary>
+        ProtectedListed,
         /// <summary>
         ///
         /// </summary>
@@ -36,6 +40,7 @@ namespace HuggingFace
             {
                 PutDatasetsSettingsResponseVisibility.Private => "private",
                 PutDatasetsSettingsResponseVisibility.Protected => "protected",
+                PutDatasetsSettingsResponseVisibility.ProtectedListed => "protected-listed",
                 PutDatasetsSettingsResponseVisibility.Public => "public",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
@@ -49,6 +54,7 @@ namespace HuggingFace
             {
                 "private" => PutDatasetsSettingsResponseVisibility.Private,
                 "protected" => PutDatasetsSettingsResponseVisibility.Protected,
+                "protected-listed" => PutDatasetsSettingsResponseVisibility.ProtectedListed,
                 "public" => PutDatasetsSettingsResponseVisibility.Public,
                 _ => null,
             };

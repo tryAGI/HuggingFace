@@ -95,6 +95,10 @@ namespace HuggingFace
         /// <summary>
         ///
         /// </summary>
+        OrgOauthAppsWrite,
+        /// <summary>
+        ///
+        /// </summary>
         OrgProviderMappingsWrite,
         /// <summary>
         ///
@@ -340,6 +344,18 @@ namespace HuggingFace
         ///
         /// </summary>
         UserWrite,
+        /// <summary>
+        ///
+        /// </summary>
+        VpsRead,
+        /// <summary>
+        ///
+        /// </summary>
+        VpsWrite,
+        /// <summary>
+        ///
+        /// </summary>
+        ZeroGpuWrite,
     }
 
     /// <summary>
@@ -375,6 +391,7 @@ namespace HuggingFace
                 GetOrganizationsSettingsTokensResponseItemFineGrainedScopedItemPermission.OrgMembersWrite => "org.members.write",
                 GetOrganizationsSettingsTokensResponseItemFineGrainedScopedItemPermission.OrgNetworkSecurityRead => "org.networkSecurity.read",
                 GetOrganizationsSettingsTokensResponseItemFineGrainedScopedItemPermission.OrgNetworkSecurityWrite => "org.networkSecurity.write",
+                GetOrganizationsSettingsTokensResponseItemFineGrainedScopedItemPermission.OrgOauthAppsWrite => "org.oauthApps.write",
                 GetOrganizationsSettingsTokensResponseItemFineGrainedScopedItemPermission.OrgProviderMappingsWrite => "org.providerMappings.write",
                 GetOrganizationsSettingsTokensResponseItemFineGrainedScopedItemPermission.OrgRead => "org.read",
                 GetOrganizationsSettingsTokensResponseItemFineGrainedScopedItemPermission.OrgRepoSettingsWrite => "org.repoSettings.write",
@@ -437,6 +454,9 @@ namespace HuggingFace
                 GetOrganizationsSettingsTokensResponseItemFineGrainedScopedItemPermission.UserWebhooksRead => "user.webhooks.read",
                 GetOrganizationsSettingsTokensResponseItemFineGrainedScopedItemPermission.UserWebhooksWrite => "user.webhooks.write",
                 GetOrganizationsSettingsTokensResponseItemFineGrainedScopedItemPermission.UserWrite => "user.write",
+                GetOrganizationsSettingsTokensResponseItemFineGrainedScopedItemPermission.VpsRead => "vps.read",
+                GetOrganizationsSettingsTokensResponseItemFineGrainedScopedItemPermission.VpsWrite => "vps.write",
+                GetOrganizationsSettingsTokensResponseItemFineGrainedScopedItemPermission.ZeroGpuWrite => "zero-gpu.write",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -468,6 +488,7 @@ namespace HuggingFace
                 "org.members.write" => GetOrganizationsSettingsTokensResponseItemFineGrainedScopedItemPermission.OrgMembersWrite,
                 "org.networkSecurity.read" => GetOrganizationsSettingsTokensResponseItemFineGrainedScopedItemPermission.OrgNetworkSecurityRead,
                 "org.networkSecurity.write" => GetOrganizationsSettingsTokensResponseItemFineGrainedScopedItemPermission.OrgNetworkSecurityWrite,
+                "org.oauthApps.write" => GetOrganizationsSettingsTokensResponseItemFineGrainedScopedItemPermission.OrgOauthAppsWrite,
                 "org.providerMappings.write" => GetOrganizationsSettingsTokensResponseItemFineGrainedScopedItemPermission.OrgProviderMappingsWrite,
                 "org.read" => GetOrganizationsSettingsTokensResponseItemFineGrainedScopedItemPermission.OrgRead,
                 "org.repoSettings.write" => GetOrganizationsSettingsTokensResponseItemFineGrainedScopedItemPermission.OrgRepoSettingsWrite,
@@ -530,6 +551,9 @@ namespace HuggingFace
                 "user.webhooks.read" => GetOrganizationsSettingsTokensResponseItemFineGrainedScopedItemPermission.UserWebhooksRead,
                 "user.webhooks.write" => GetOrganizationsSettingsTokensResponseItemFineGrainedScopedItemPermission.UserWebhooksWrite,
                 "user.write" => GetOrganizationsSettingsTokensResponseItemFineGrainedScopedItemPermission.UserWrite,
+                "vps.read" => GetOrganizationsSettingsTokensResponseItemFineGrainedScopedItemPermission.VpsRead,
+                "vps.write" => GetOrganizationsSettingsTokensResponseItemFineGrainedScopedItemPermission.VpsWrite,
+                "zero-gpu.write" => GetOrganizationsSettingsTokensResponseItemFineGrainedScopedItemPermission.ZeroGpuWrite,
                 _ => null,
             };
         }

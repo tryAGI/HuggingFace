@@ -146,7 +146,7 @@ namespace HuggingFace
         public string? PrimaryOrgAvatarUrl { get; set; }
 
         /// <summary>
-        /// Set when the user is a service account
+        /// Present when the requester is a service account acting for an organization
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("serviceAccount")]
         public global::HuggingFace.GetModelsUserAccessRequestResponseItemUserServiceAccount? ServiceAccount { get; set; }
@@ -206,7 +206,7 @@ namespace HuggingFace
         /// <param name="reasonToFollow"></param>
         /// <param name="primaryOrgAvatarUrl"></param>
         /// <param name="serviceAccount">
-        /// Set when the user is a service account
+        /// Present when the requester is a service account acting for an organization
         /// </param>
         /// <param name="email"></param>
         /// <param name="type"></param>

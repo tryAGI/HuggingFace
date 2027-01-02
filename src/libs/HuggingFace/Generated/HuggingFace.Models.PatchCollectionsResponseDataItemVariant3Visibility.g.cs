@@ -19,6 +19,10 @@ namespace HuggingFace
         /// <summary>
         ///
         /// </summary>
+        ProtectedListed,
+        /// <summary>
+        ///
+        /// </summary>
         Public,
     }
 
@@ -36,6 +40,7 @@ namespace HuggingFace
             {
                 PatchCollectionsResponseDataItemVariant3Visibility.Private => "private",
                 PatchCollectionsResponseDataItemVariant3Visibility.Protected => "protected",
+                PatchCollectionsResponseDataItemVariant3Visibility.ProtectedListed => "protected-listed",
                 PatchCollectionsResponseDataItemVariant3Visibility.Public => "public",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
@@ -49,6 +54,7 @@ namespace HuggingFace
             {
                 "private" => PatchCollectionsResponseDataItemVariant3Visibility.Private,
                 "protected" => PatchCollectionsResponseDataItemVariant3Visibility.Protected,
+                "protected-listed" => PatchCollectionsResponseDataItemVariant3Visibility.ProtectedListed,
                 "public" => PatchCollectionsResponseDataItemVariant3Visibility.Public,
                 _ => null,
             };

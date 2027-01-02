@@ -4,24 +4,28 @@
 namespace HuggingFace
 {
     /// <summary>
-    /// `pending` while the token awaits an administrator's decision, `approved` once it may act on the organization, `denied` if an administrator refused it, and `revoked` if an administrator withdrew access it had already been granted
+    /// `pending` while the token awaits an administrator's decision, `approved` once it may act on the organization, `denied` if an administrator refused it, `revoked` if an administrator withdrew access it had already been granted, and `exempt` for `read` and `write` tokens created before the organization exempted existing tokens from its token policy: they work without being fine-grained or approved, and an administrator can still revoke them
     /// </summary>
     public enum GetOrganizationsSettingsTokensResponseItemAuthorizationStatus
     {
         /// <summary>
-        ///
+        /// they work without being fine-grained or approved, and an administrator can still revoke them
         /// </summary>
         Approved,
         /// <summary>
-        ///
+        /// they work without being fine-grained or approved, and an administrator can still revoke them
         /// </summary>
         Denied,
         /// <summary>
-        ///
+        /// they work without being fine-grained or approved, and an administrator can still revoke them
+        /// </summary>
+        Exempt,
+        /// <summary>
+        /// they work without being fine-grained or approved, and an administrator can still revoke them
         /// </summary>
         Pending,
         /// <summary>
-        ///
+        /// they work without being fine-grained or approved, and an administrator can still revoke them
         /// </summary>
         Revoked,
     }
@@ -40,6 +44,7 @@ namespace HuggingFace
             {
                 GetOrganizationsSettingsTokensResponseItemAuthorizationStatus.Approved => "approved",
                 GetOrganizationsSettingsTokensResponseItemAuthorizationStatus.Denied => "denied",
+                GetOrganizationsSettingsTokensResponseItemAuthorizationStatus.Exempt => "exempt",
                 GetOrganizationsSettingsTokensResponseItemAuthorizationStatus.Pending => "pending",
                 GetOrganizationsSettingsTokensResponseItemAuthorizationStatus.Revoked => "revoked",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
@@ -54,6 +59,7 @@ namespace HuggingFace
             {
                 "approved" => GetOrganizationsSettingsTokensResponseItemAuthorizationStatus.Approved,
                 "denied" => GetOrganizationsSettingsTokensResponseItemAuthorizationStatus.Denied,
+                "exempt" => GetOrganizationsSettingsTokensResponseItemAuthorizationStatus.Exempt,
                 "pending" => GetOrganizationsSettingsTokensResponseItemAuthorizationStatus.Pending,
                 "revoked" => GetOrganizationsSettingsTokensResponseItemAuthorizationStatus.Revoked,
                 _ => null,

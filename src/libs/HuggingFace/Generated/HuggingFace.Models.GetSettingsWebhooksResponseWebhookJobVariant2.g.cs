@@ -16,12 +16,6 @@ namespace HuggingFace
         public required string DockerImage { get; set; }
 
         /// <summary>
-        ///
-        /// </summary>
-        [global::System.Text.Json.Serialization.JsonPropertyName("spaceId")]
-        public string? SpaceId { get; set; }
-
-        /// <summary>
         /// Default Value: {}
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("environment")]
@@ -55,10 +49,22 @@ namespace HuggingFace
         public int? TimeoutSeconds { get; set; }
 
         /// <summary>
+        /// Seconds the job may wait for hardware to be scheduled before it fails. Defaults to 86400 (24 hours).
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("schedulingTimeoutSeconds")]
+        public int? SchedulingTimeoutSeconds { get; set; }
+
+        /// <summary>
         /// Labels for the job as key-value pairs. Both keys and values must be max 100 characters and contain only alphanumeric characters, dashes, and underscores.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("labels")]
         public global::System.Collections.Generic.Dictionary<string, string>? Labels { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("spaceId")]
+        public string? SpaceId { get; set; }
 
         /// <summary>
         ///
@@ -80,15 +86,18 @@ namespace HuggingFace
         /// Default Value: {}
         /// </param>
         /// <param name="flavor"></param>
-        /// <param name="spaceId"></param>
         /// <param name="arguments"></param>
         /// <param name="command"></param>
         /// <param name="timeoutSeconds">
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </param>
+        /// <param name="schedulingTimeoutSeconds">
+        /// Seconds the job may wait for hardware to be scheduled before it fails. Defaults to 86400 (24 hours).
+        /// </param>
         /// <param name="labels">
         /// Labels for the job as key-value pairs. Both keys and values must be max 100 characters and contain only alphanumeric characters, dashes, and underscores.
         /// </param>
+        /// <param name="spaceId"></param>
         /// <param name="secrets"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
@@ -97,21 +106,23 @@ namespace HuggingFace
             string dockerImage,
             global::System.Collections.Generic.Dictionary<string, string> environment,
             global::HuggingFace.GetSettingsWebhooksResponseWebhookJobVariant2Flavor flavor,
-            string? spaceId,
             global::System.Collections.Generic.IList<string>? arguments,
             global::System.Collections.Generic.IList<string>? command,
             int? timeoutSeconds,
+            int? schedulingTimeoutSeconds,
             global::System.Collections.Generic.Dictionary<string, string>? labels,
+            string? spaceId,
             global::System.Collections.Generic.IList<string>? secrets)
         {
             this.DockerImage = dockerImage;
-            this.SpaceId = spaceId;
             this.Environment = environment ?? throw new global::System.ArgumentNullException(nameof(environment));
             this.Arguments = arguments;
             this.Command = command;
             this.Flavor = flavor;
             this.TimeoutSeconds = timeoutSeconds;
+            this.SchedulingTimeoutSeconds = schedulingTimeoutSeconds;
             this.Labels = labels;
+            this.SpaceId = spaceId;
             this.Secrets = secrets;
         }
 

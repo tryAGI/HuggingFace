@@ -151,6 +151,12 @@ namespace HuggingFace
         public global::HuggingFace.GetTrendingResponseRecentlyTrendingItemVariant3RepoDataResourceGroup? ResourceGroup { get; set; }
 
         /// <summary>
+        /// The agent that created the repository, while the repository remains under the agent's owner
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("agent")]
+        public global::HuggingFace.GetTrendingResponseRecentlyTrendingItemVariant3RepoDataAgent? Agent { get; set; }
+
+        /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("tags")]
@@ -223,6 +229,9 @@ namespace HuggingFace
         /// <param name="aiCategory"></param>
         /// <param name="trendingScore"></param>
         /// <param name="resourceGroup"></param>
+        /// <param name="agent">
+        /// The agent that created the repository, while the repository remains under the agent's owner
+        /// </param>
         /// <param name="authorData"></param>
         /// <param name="shortDescription"></param>
         /// <param name="semanticRelevancyScore"></param>
@@ -254,6 +263,7 @@ namespace HuggingFace
             string? aiCategory,
             double? trendingScore,
             global::HuggingFace.GetTrendingResponseRecentlyTrendingItemVariant3RepoDataResourceGroup? resourceGroup,
+            global::HuggingFace.GetTrendingResponseRecentlyTrendingItemVariant3RepoDataAgent? agent,
             global::HuggingFace.OneOf<global::HuggingFace.GetTrendingResponseRecentlyTrendingItemVariant3RepoDataAuthorDataVariant1, global::HuggingFace.GetTrendingResponseRecentlyTrendingItemVariant3RepoDataAuthorDataVariant2>? authorData,
             string? shortDescription,
             double? semanticRelevancyScore,
@@ -280,6 +290,7 @@ namespace HuggingFace
             this.AiCategory = aiCategory;
             this.TrendingScore = trendingScore;
             this.ResourceGroup = resourceGroup;
+            this.Agent = agent;
             this.Tags = tags ?? throw new global::System.ArgumentNullException(nameof(tags));
             this.AuthorData = authorData;
             this.ShortDescription = shortDescription;

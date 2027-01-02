@@ -16,6 +16,10 @@ namespace HuggingFace
         ///
         /// </summary>
         Regular,
+        /// <summary>
+        ///
+        /// </summary>
+        Xet,
     }
 
     /// <summary>
@@ -32,6 +36,7 @@ namespace HuggingFace
             {
                 CreateSpacesPreuploadResponseFileUploadMode.Lfs => "lfs",
                 CreateSpacesPreuploadResponseFileUploadMode.Regular => "regular",
+                CreateSpacesPreuploadResponseFileUploadMode.Xet => "xet",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -44,6 +49,7 @@ namespace HuggingFace
             {
                 "lfs" => CreateSpacesPreuploadResponseFileUploadMode.Lfs,
                 "regular" => CreateSpacesPreuploadResponseFileUploadMode.Regular,
+                "xet" => CreateSpacesPreuploadResponseFileUploadMode.Xet,
                 _ => null,
             };
         }

@@ -43,6 +43,12 @@ namespace HuggingFace
         /// <summary>
         ///
         /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("chatTemplateFindings")]
+        public global::System.Collections.Generic.IList<global::HuggingFace.CreateDatasetsPathsInfoResponseItemSecurityFileStatusPickleImportScanChatTemplateFinding>? ChatTemplateFindings { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("version")]
         public string? Version { get; set; }
 
@@ -60,6 +66,7 @@ namespace HuggingFace
         /// <param name="reportLink"></param>
         /// <param name="reportLabel"></param>
         /// <param name="pickleImports"></param>
+        /// <param name="chatTemplateFindings"></param>
         /// <param name="version"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
@@ -70,6 +77,7 @@ namespace HuggingFace
             string? reportLink,
             string? reportLabel,
             global::System.Collections.Generic.IList<global::HuggingFace.CreateDatasetsPathsInfoResponseItemSecurityFileStatusPickleImportScanPickleImport>? pickleImports,
+            global::System.Collections.Generic.IList<global::HuggingFace.CreateDatasetsPathsInfoResponseItemSecurityFileStatusPickleImportScanChatTemplateFinding>? chatTemplateFindings,
             string? version)
         {
             this.Status = status;
@@ -77,6 +85,7 @@ namespace HuggingFace
             this.ReportLink = reportLink;
             this.ReportLabel = reportLabel;
             this.PickleImports = pickleImports;
+            this.ChatTemplateFindings = chatTemplateFindings;
             this.Version = version;
         }
 

@@ -35,6 +35,12 @@ namespace HuggingFace
         public global::HuggingFace.OneOf<global::HuggingFace.GetDiscussionsResponseVariant2AuthorVariant1, global::HuggingFace.GetDiscussionsResponseVariant2AuthorVariant2>? Author { get; set; }
 
         /// <summary>
+        /// The agent of the author that opened the discussion
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("agent")]
+        public global::HuggingFace.GetDiscussionsResponseVariant2Agent? Agent { get; set; }
+
+        /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("org")]
@@ -141,6 +147,9 @@ namespace HuggingFace
         /// <param name="diffUrl"></param>
         /// <param name="num"></param>
         /// <param name="author"></param>
+        /// <param name="agent">
+        /// The agent of the author that opened the discussion
+        /// </param>
         /// <param name="org"></param>
         /// <param name="repo"></param>
         /// <param name="createdAt"></param>
@@ -161,6 +170,7 @@ namespace HuggingFace
             string? diffUrl,
             double? num,
             global::HuggingFace.OneOf<global::HuggingFace.GetDiscussionsResponseVariant2AuthorVariant1, global::HuggingFace.GetDiscussionsResponseVariant2AuthorVariant2>? author,
+            global::HuggingFace.GetDiscussionsResponseVariant2Agent? agent,
             global::HuggingFace.GetDiscussionsResponseVariant2Org? org,
             global::HuggingFace.RepoId? repo,
             global::System.DateTime? createdAt,
@@ -171,6 +181,7 @@ namespace HuggingFace
             this.Id = id ?? throw new global::System.ArgumentNullException(nameof(id));
             this.Num = num;
             this.Author = author;
+            this.Agent = agent;
             this.Org = org;
             this.Repo = repo;
             this.Title = title ?? throw new global::System.ArgumentNullException(nameof(title));

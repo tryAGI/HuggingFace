@@ -23,6 +23,12 @@ namespace HuggingFace
         public global::HuggingFace.OneOf<global::HuggingFace.GetDiscussionsResponseDiscussionAuthorVariant1, global::HuggingFace.GetDiscussionsResponseDiscussionAuthorVariant2>? Author { get; set; }
 
         /// <summary>
+        /// The agent of the author that opened the discussion
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("agent")]
+        public global::HuggingFace.GetDiscussionsResponseDiscussionAgent? Agent { get; set; }
+
+        /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("repo")]
@@ -112,6 +118,9 @@ namespace HuggingFace
         /// <param name="numReactionUsers"></param>
         /// <param name="pinned"></param>
         /// <param name="author"></param>
+        /// <param name="agent">
+        /// The agent of the author that opened the discussion
+        /// </param>
         /// <param name="repoOwner"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
@@ -128,10 +137,12 @@ namespace HuggingFace
             double numReactionUsers,
             bool pinned,
             global::HuggingFace.OneOf<global::HuggingFace.GetDiscussionsResponseDiscussionAuthorVariant1, global::HuggingFace.GetDiscussionsResponseDiscussionAuthorVariant2>? author,
+            global::HuggingFace.GetDiscussionsResponseDiscussionAgent? agent,
             global::HuggingFace.GetDiscussionsResponseDiscussionRepoOwner? repoOwner)
         {
             this.Num = num;
             this.Author = author;
+            this.Agent = agent;
             this.Repo = repo ?? throw new global::System.ArgumentNullException(nameof(repo));
             this.Title = title ?? throw new global::System.ArgumentNullException(nameof(title));
             this.CreatedAt = createdAt;

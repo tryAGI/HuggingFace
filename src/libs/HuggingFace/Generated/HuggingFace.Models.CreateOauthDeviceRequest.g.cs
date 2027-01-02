@@ -22,6 +22,12 @@ namespace HuggingFace
         public string? Scope { get; set; }
 
         /// <summary>
+        /// Handle of one of the user's agents to preselect on the authorization page
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("login_hint")]
+        public string? LoginHint { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -32,15 +38,20 @@ namespace HuggingFace
         /// </summary>
         /// <param name="clientId"></param>
         /// <param name="scope"></param>
+        /// <param name="loginHint">
+        /// Handle of one of the user's agents to preselect on the authorization page
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public CreateOauthDeviceRequest(
             string clientId,
-            string? scope)
+            string? scope,
+            string? loginHint)
         {
             this.ClientId = clientId ?? throw new global::System.ArgumentNullException(nameof(clientId));
             this.Scope = scope;
+            this.LoginHint = loginHint;
         }
 
         /// <summary>

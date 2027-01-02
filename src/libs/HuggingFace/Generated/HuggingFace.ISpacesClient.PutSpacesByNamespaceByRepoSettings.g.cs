@@ -46,7 +46,7 @@ namespace HuggingFace
         /// <param name="repo"></param>
         /// <param name="private"></param>
         /// <param name="visibility">
-        /// Repository visibility. `protected` is only supported for Spaces.
+        /// Repository visibility. `protected` (unlisted) and `protected-listed` (listed like public) are only supported for Spaces.
         /// </param>
         /// <param name="discussionsDisabled"></param>
         /// <param name="discussionsSorting"></param>

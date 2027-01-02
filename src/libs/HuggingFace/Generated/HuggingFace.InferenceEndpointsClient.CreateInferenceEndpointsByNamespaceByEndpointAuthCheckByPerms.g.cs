@@ -29,24 +29,26 @@ namespace HuggingFace
             global::System.Net.Http.HttpClient httpClient,
             ref string @namespace,
             ref string endpoint,
-            ref global::HuggingFace.CreateInferenceEndpointsAuthCheckPerms2 perms,
+            ref global::HuggingFace.CreateInferenceEndpointsAuthCheckPerms perms,
             ref string? own,
             ref string? isCreator,
             ref string? creatorId,
             ref string? incurCost,
             ref string? resourceGroupId,
+            ref string? billedResourceGroupId,
             ref string? repoId);
         partial void PrepareCreateInferenceEndpointsByNamespaceByEndpointAuthCheckByPermsRequest(
             global::System.Net.Http.HttpClient httpClient,
             global::System.Net.Http.HttpRequestMessage httpRequestMessage,
             string @namespace,
             string endpoint,
-            global::HuggingFace.CreateInferenceEndpointsAuthCheckPerms2 perms,
+            global::HuggingFace.CreateInferenceEndpointsAuthCheckPerms perms,
             string? own,
             string? isCreator,
             string? creatorId,
             string? incurCost,
             string? resourceGroupId,
+            string? billedResourceGroupId,
             string? repoId);
         partial void ProcessCreateInferenceEndpointsByNamespaceByEndpointAuthCheckByPermsResponse(
             global::System.Net.Http.HttpClient httpClient,
@@ -69,19 +71,23 @@ namespace HuggingFace
         /// <param name="creatorId"></param>
         /// <param name="incurCost"></param>
         /// <param name="resourceGroupId"></param>
+        /// <param name="billedResourceGroupId">
+        /// Resource group the endpoint is billed to, checked against its spend limit when `incur_cost` is set. Unlike `resource_group_id`, it doesn't change the access check.
+        /// </param>
         /// <param name="repoId"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::HuggingFace.ApiException"></exception>
-        public async global::System.Threading.Tasks.Task<global::HuggingFace.CreateInferenceEndpointsAuthCheckResponse3> CreateInferenceEndpointsByNamespaceByEndpointAuthCheckByPermsAsync(
+        public async global::System.Threading.Tasks.Task<global::HuggingFace.CreateInferenceEndpointsAuthCheckResponse> CreateInferenceEndpointsByNamespaceByEndpointAuthCheckByPermsAsync(
             string @namespace,
             string endpoint,
-            global::HuggingFace.CreateInferenceEndpointsAuthCheckPerms2 perms,
+            global::HuggingFace.CreateInferenceEndpointsAuthCheckPerms perms,
             string? own = default,
             string? isCreator = default,
             string? creatorId = default,
             string? incurCost = default,
             string? resourceGroupId = default,
+            string? billedResourceGroupId = default,
             string? repoId = default,
             global::HuggingFace.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
@@ -95,6 +101,7 @@ namespace HuggingFace
                 creatorId: creatorId,
                 incurCost: incurCost,
                 resourceGroupId: resourceGroupId,
+                billedResourceGroupId: billedResourceGroupId,
                 repoId: repoId,
                 requestOptions: requestOptions,
                 cancellationToken: cancellationToken
@@ -114,19 +121,23 @@ namespace HuggingFace
         /// <param name="creatorId"></param>
         /// <param name="incurCost"></param>
         /// <param name="resourceGroupId"></param>
+        /// <param name="billedResourceGroupId">
+        /// Resource group the endpoint is billed to, checked against its spend limit when `incur_cost` is set. Unlike `resource_group_id`, it doesn't change the access check.
+        /// </param>
         /// <param name="repoId"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::HuggingFace.ApiException"></exception>
-        public async global::System.Threading.Tasks.Task<global::HuggingFace.AutoSDKHttpResponse<global::HuggingFace.CreateInferenceEndpointsAuthCheckResponse3>> CreateInferenceEndpointsByNamespaceByEndpointAuthCheckByPermsAsResponseAsync(
+        public async global::System.Threading.Tasks.Task<global::HuggingFace.AutoSDKHttpResponse<global::HuggingFace.CreateInferenceEndpointsAuthCheckResponse>> CreateInferenceEndpointsByNamespaceByEndpointAuthCheckByPermsAsResponseAsync(
             string @namespace,
             string endpoint,
-            global::HuggingFace.CreateInferenceEndpointsAuthCheckPerms2 perms,
+            global::HuggingFace.CreateInferenceEndpointsAuthCheckPerms perms,
             string? own = default,
             string? isCreator = default,
             string? creatorId = default,
             string? incurCost = default,
             string? resourceGroupId = default,
+            string? billedResourceGroupId = default,
             string? repoId = default,
             global::HuggingFace.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
@@ -143,6 +154,7 @@ namespace HuggingFace
                 creatorId: ref creatorId,
                 incurCost: ref incurCost,
                 resourceGroupId: ref resourceGroupId,
+                billedResourceGroupId: ref billedResourceGroupId,
                 repoId: ref repoId);
 
 
@@ -177,6 +189,7 @@ namespace HuggingFace
                                 .AddOptionalParameter("creator_id", creatorId)
                                 .AddOptionalParameter("incur_cost", incurCost)
                                 .AddOptionalParameter("resource_group_id", resourceGroupId)
+                                .AddOptionalParameter("billed_resource_group_id", billedResourceGroupId)
                                 .AddOptionalParameter("repo_id", repoId)
                                 ;
                             var __path = __pathBuilder.ToString();
@@ -227,6 +240,7 @@ namespace HuggingFace
                     creatorId: creatorId,
                     incurCost: incurCost,
                     resourceGroupId: resourceGroupId,
+                    billedResourceGroupId: billedResourceGroupId,
                     repoId: repoId);
 
                 return __httpRequest;
@@ -264,7 +278,7 @@ namespace HuggingFace
                     {
                         __response = await HttpClient.SendAsync(
                 request: __httpRequest,
-                completionOption: global::System.Net.Http.HttpCompletionOption.ResponseContentRead,
+                completionOption: global::HuggingFace.AutoSDKRequestOptionsSupport.GetCompletionOption(clientOptions: Options, requestOptions: requestOptions, fallbackValue: global::System.Net.Http.HttpCompletionOption.ResponseContentRead),
                 cancellationToken: __effectiveCancellationToken).ConfigureAwait(false);
                     }
                     catch (global::System.Net.Http.HttpRequestException __exception)
@@ -305,6 +319,26 @@ namespace HuggingFace
                             retryDelay: __retryDelay,
                             cancellationToken: __effectiveCancellationToken).ConfigureAwait(false);
                         continue;
+                    }
+
+                    if (__response != null &&
+                        (requestOptions?.OnResponseHeadersAsync is not null ||
+                         Options.OnResponseHeadersAsync is not null))
+                    {
+                        try
+                        {
+                            await global::HuggingFace.AutoSDKRequestOptionsSupport.OnResponseHeadersAsync(
+                                clientOptions: Options,
+                                requestOptions: requestOptions,
+                                response: __response,
+                                cancellationToken: __effectiveCancellationToken).ConfigureAwait(false);
+                        }
+                        catch
+                        {
+                            __response.Dispose();
+                            __response = null;
+                            throw;
+                        }
                     }
 
                     if (__response != null &&
@@ -428,9 +462,9 @@ namespace HuggingFace
                                 {
                                     __response.EnsureSuccessStatusCode();
 
-                                    var __value = global::HuggingFace.CreateInferenceEndpointsAuthCheckResponse3.FromJson(__content, JsonSerializerContext) ??
+                                    var __value = global::HuggingFace.CreateInferenceEndpointsAuthCheckResponse.FromJson(__content, JsonSerializerContext) ??
                                         throw new global::System.InvalidOperationException($"Response deserialization failed for \"{__content}\" ");
-                                    return new global::HuggingFace.AutoSDKHttpResponse<global::HuggingFace.CreateInferenceEndpointsAuthCheckResponse3>(
+                                    return new global::HuggingFace.AutoSDKHttpResponse<global::HuggingFace.CreateInferenceEndpointsAuthCheckResponse>(
                                         statusCode: __response.StatusCode,
                                         headers: global::HuggingFace.AutoSDKHttpResponse.CreateHeaders(__response),
                                         requestUri: __response.RequestMessage?.RequestUri,
@@ -440,7 +474,7 @@ namespace HuggingFace
                                 {
                                     throw global::HuggingFace.ApiException.Create(
                                         statusCode: __response.StatusCode,
-                                        message: __content ?? __response.ReasonPhrase ?? string.Empty,
+                                        message: __content is { Length: > 0 } ? __content : __response.ReasonPhrase ?? string.Empty,
                                         innerException: __ex,
                                         responseBody: __content,
                                         responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -460,9 +494,9 @@ namespace HuggingFace
                 #endif
                                     ).ConfigureAwait(false);
 
-                                    var __value = await global::HuggingFace.CreateInferenceEndpointsAuthCheckResponse3.FromJsonStreamAsync(__content, JsonSerializerContext).ConfigureAwait(false) ??
+                                    var __value = await global::HuggingFace.CreateInferenceEndpointsAuthCheckResponse.FromJsonStreamAsync(__content, JsonSerializerContext).ConfigureAwait(false) ??
                                         throw new global::System.InvalidOperationException("Response deserialization failed.");
-                                    return new global::HuggingFace.AutoSDKHttpResponse<global::HuggingFace.CreateInferenceEndpointsAuthCheckResponse3>(
+                                    return new global::HuggingFace.AutoSDKHttpResponse<global::HuggingFace.CreateInferenceEndpointsAuthCheckResponse>(
                                         statusCode: __response.StatusCode,
                                         headers: global::HuggingFace.AutoSDKHttpResponse.CreateHeaders(__response),
                                         requestUri: __response.RequestMessage?.RequestUri,
@@ -485,7 +519,7 @@ namespace HuggingFace
 
                                     throw global::HuggingFace.ApiException.Create(
                                         statusCode: __response.StatusCode,
-                                        message: __content ?? __response.ReasonPhrase ?? string.Empty,
+                                        message: __content is { Length: > 0 } ? __content : __response.ReasonPhrase ?? string.Empty,
                                         innerException: __ex,
                                         responseBody: __content,
                                         responseHeaders: global::System.Linq.Enumerable.ToDictionary(

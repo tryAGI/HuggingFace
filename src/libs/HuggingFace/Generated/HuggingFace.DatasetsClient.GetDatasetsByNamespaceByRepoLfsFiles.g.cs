@@ -29,7 +29,7 @@ namespace HuggingFace
             global::System.Net.Http.HttpClient httpClient,
             ref string @namespace,
             ref string repo,
-            byte[]? cursor,
+            ref global::HuggingFace.AnyOf<byte[], string>? cursor,
             ref global::HuggingFace.GetDatasetsLfsFilesDirection? direction,
             ref int? limit,
             ref global::HuggingFace.GetDatasetsLfsFilesSort? sort,
@@ -39,7 +39,7 @@ namespace HuggingFace
             global::System.Net.Http.HttpRequestMessage httpRequestMessage,
             string @namespace,
             string repo,
-            byte[]? cursor,
+            global::HuggingFace.AnyOf<byte[], string>? cursor,
             global::HuggingFace.GetDatasetsLfsFilesDirection? direction,
             int? limit,
             global::HuggingFace.GetDatasetsLfsFilesSort? sort,
@@ -76,7 +76,7 @@ namespace HuggingFace
         public async global::System.Threading.Tasks.Task<global::System.Collections.Generic.IList<global::HuggingFace.GetDatasetsLfsFilesResponseItem>> GetDatasetsByNamespaceByRepoLfsFilesAsync(
             string @namespace,
             string repo,
-            byte[]? cursor = default,
+            global::HuggingFace.AnyOf<byte[], string>? cursor = default,
             global::HuggingFace.GetDatasetsLfsFilesDirection? direction = default,
             int? limit = default,
             global::HuggingFace.GetDatasetsLfsFilesSort? sort = default,
@@ -121,7 +121,7 @@ namespace HuggingFace
         public async global::System.Threading.Tasks.Task<global::HuggingFace.AutoSDKHttpResponse<global::System.Collections.Generic.IList<global::HuggingFace.GetDatasetsLfsFilesResponseItem>>> GetDatasetsByNamespaceByRepoLfsFilesAsResponseAsync(
             string @namespace,
             string repo,
-            byte[]? cursor = default,
+            global::HuggingFace.AnyOf<byte[], string>? cursor = default,
             global::HuggingFace.GetDatasetsLfsFilesDirection? direction = default,
             int? limit = default,
             global::HuggingFace.GetDatasetsLfsFilesSort? sort = default,
@@ -135,7 +135,7 @@ namespace HuggingFace
                 httpClient: HttpClient,
                 @namespace: ref @namespace,
                 repo: ref repo,
-                cursor: cursor,
+                cursor: ref cursor,
                 direction: ref direction,
                 limit: ref limit,
                 sort: ref sort,
@@ -257,7 +257,7 @@ namespace HuggingFace
                     {
                         __response = await HttpClient.SendAsync(
                 request: __httpRequest,
-                completionOption: global::System.Net.Http.HttpCompletionOption.ResponseContentRead,
+                completionOption: global::HuggingFace.AutoSDKRequestOptionsSupport.GetCompletionOption(clientOptions: Options, requestOptions: requestOptions, fallbackValue: global::System.Net.Http.HttpCompletionOption.ResponseContentRead),
                 cancellationToken: __effectiveCancellationToken).ConfigureAwait(false);
                     }
                     catch (global::System.Net.Http.HttpRequestException __exception)
@@ -298,6 +298,26 @@ namespace HuggingFace
                             retryDelay: __retryDelay,
                             cancellationToken: __effectiveCancellationToken).ConfigureAwait(false);
                         continue;
+                    }
+
+                    if (__response != null &&
+                        (requestOptions?.OnResponseHeadersAsync is not null ||
+                         Options.OnResponseHeadersAsync is not null))
+                    {
+                        try
+                        {
+                            await global::HuggingFace.AutoSDKRequestOptionsSupport.OnResponseHeadersAsync(
+                                clientOptions: Options,
+                                requestOptions: requestOptions,
+                                response: __response,
+                                cancellationToken: __effectiveCancellationToken).ConfigureAwait(false);
+                        }
+                        catch
+                        {
+                            __response.Dispose();
+                            __response = null;
+                            throw;
+                        }
                     }
 
                     if (__response != null &&
@@ -433,7 +453,7 @@ namespace HuggingFace
                                 {
                                     throw global::HuggingFace.ApiException.Create(
                                         statusCode: __response.StatusCode,
-                                        message: __content ?? __response.ReasonPhrase ?? string.Empty,
+                                        message: __content is { Length: > 0 } ? __content : __response.ReasonPhrase ?? string.Empty,
                                         innerException: __ex,
                                         responseBody: __content,
                                         responseHeaders: global::System.Linq.Enumerable.ToDictionary(
@@ -478,7 +498,7 @@ namespace HuggingFace
 
                                     throw global::HuggingFace.ApiException.Create(
                                         statusCode: __response.StatusCode,
-                                        message: __content ?? __response.ReasonPhrase ?? string.Empty,
+                                        message: __content is { Length: > 0 } ? __content : __response.ReasonPhrase ?? string.Empty,
                                         innerException: __ex,
                                         responseBody: __content,
                                         responseHeaders: global::System.Linq.Enumerable.ToDictionary(

@@ -54,7 +54,7 @@ namespace HuggingFace
         public bool? Private { get; set; }
 
         /// <summary>
-        /// Repository visibility. `protected` is only supported for Spaces. Cannot be specified along with private.
+        /// Repository visibility. `protected` (unlisted) and `protected-listed` (listed like public) are only supported for Spaces. Cannot be specified along with private.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("visibility")]
         [global::System.Text.Json.Serialization.JsonConverter(typeof(global::HuggingFace.JsonConverters.CreateReposCreateRequestVariant1VisibilityJsonConverter))]
@@ -102,7 +102,7 @@ namespace HuggingFace
         /// Repository visibility. Defaults to public. Cannot be specified along with visibility.
         /// </param>
         /// <param name="visibility">
-        /// Repository visibility. `protected` is only supported for Spaces. Cannot be specified along with private.
+        /// Repository visibility. `protected` (unlisted) and `protected-listed` (listed like public) are only supported for Spaces. Cannot be specified along with private.
         /// </param>
         /// <param name="resourceGroupId"></param>
         /// <param name="files"></param>

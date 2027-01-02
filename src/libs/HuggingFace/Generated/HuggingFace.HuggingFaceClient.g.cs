@@ -315,6 +315,15 @@ namespace HuggingFace
         };
 
         /// <summary>
+        /// VPS. The following endpoints manage VPS: long-lived instances owned by a user or an organization.
+        /// </summary>
+        public VpsClient Vps => new VpsClient(HttpClient, baseUri: null, authorizations: Authorizations, options: Options)
+        {
+            ReadResponseAsString = ReadResponseAsString,
+            JsonSerializerContextProvider = JsonSerializerContextProvider,
+        };
+
+        /// <summary>
         /// Webhooks. The following endpoints are for use with webhooks.
         /// </summary>
         public WebhooksClient Webhooks => new WebhooksClient(HttpClient, baseUri: null, authorizations: Authorizations, options: Options)

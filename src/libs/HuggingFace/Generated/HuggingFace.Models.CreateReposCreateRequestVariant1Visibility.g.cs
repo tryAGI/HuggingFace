@@ -4,7 +4,7 @@
 namespace HuggingFace
 {
     /// <summary>
-    /// Repository visibility. `protected` is only supported for Spaces. Cannot be specified along with private.
+    /// Repository visibility. `protected` (unlisted) and `protected-listed` (listed like public) are only supported for Spaces. Cannot be specified along with private.
     /// </summary>
     public enum CreateReposCreateRequestVariant1Visibility
     {
@@ -16,6 +16,10 @@ namespace HuggingFace
         ///
         /// </summary>
         Protected,
+        /// <summary>
+        ///
+        /// </summary>
+        ProtectedListed,
         /// <summary>
         ///
         /// </summary>
@@ -36,6 +40,7 @@ namespace HuggingFace
             {
                 CreateReposCreateRequestVariant1Visibility.Private => "private",
                 CreateReposCreateRequestVariant1Visibility.Protected => "protected",
+                CreateReposCreateRequestVariant1Visibility.ProtectedListed => "protected-listed",
                 CreateReposCreateRequestVariant1Visibility.Public => "public",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
@@ -49,6 +54,7 @@ namespace HuggingFace
             {
                 "private" => CreateReposCreateRequestVariant1Visibility.Private,
                 "protected" => CreateReposCreateRequestVariant1Visibility.Protected,
+                "protected-listed" => CreateReposCreateRequestVariant1Visibility.ProtectedListed,
                 "public" => CreateReposCreateRequestVariant1Visibility.Public,
                 _ => null,
             };

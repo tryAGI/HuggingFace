@@ -37,6 +37,12 @@ namespace HuggingFace
         public string? Oid { get; set; }
 
         /// <summary>
+        /// Xet hash of the large file already at this path, Xet V2 repositories only.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("xetHash")]
+        public string? XetHash { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -51,6 +57,9 @@ namespace HuggingFace
         /// <param name="oid">
         /// The oid of the blob if it already exists in the repository. If the blob is a LFS file, it'll be the lfs oid.
         /// </param>
+        /// <param name="xetHash">
+        /// Xet hash of the large file already at this path, Xet V2 repositories only.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -58,12 +67,14 @@ namespace HuggingFace
             string path,
             global::HuggingFace.CreateDatasetsPreuploadResponseFileUploadMode uploadMode,
             bool shouldIgnore,
-            string? oid)
+            string? oid,
+            string? xetHash)
         {
             this.Path = path ?? throw new global::System.ArgumentNullException(nameof(path));
             this.UploadMode = uploadMode;
             this.ShouldIgnore = shouldIgnore;
             this.Oid = oid;
+            this.XetHash = xetHash;
         }
 
         /// <summary>

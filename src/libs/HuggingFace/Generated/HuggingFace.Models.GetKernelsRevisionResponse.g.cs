@@ -111,6 +111,19 @@ namespace HuggingFace
         public bool? TrustedPublisher { get; set; }
 
         /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("hashAlgorithm")]
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::HuggingFace.JsonConverters.GetKernelsRevisionResponseHashAlgorithmJsonConverter))]
+        public global::HuggingFace.GetKernelsRevisionResponseHashAlgorithm? HashAlgorithm { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("storageVersion")]
+        public double? StorageVersion { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -133,6 +146,8 @@ namespace HuggingFace
         /// <param name="files"></param>
         /// <param name="supportedDriverFamilies"></param>
         /// <param name="trustedPublisher"></param>
+        /// <param name="hashAlgorithm"></param>
+        /// <param name="storageVersion"></param>
         /// <param name="repoType"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
@@ -152,6 +167,8 @@ namespace HuggingFace
             global::System.Collections.Generic.IList<string>? files,
             global::System.Collections.Generic.IList<global::HuggingFace.GetKernelsRevisionResponseSupportedDriverFamilie>? supportedDriverFamilies,
             bool? trustedPublisher,
+            global::HuggingFace.GetKernelsRevisionResponseHashAlgorithm? hashAlgorithm,
+            double? storageVersion,
             string repoType = "kernel")
         {
             this.Author = author ?? throw new global::System.ArgumentNullException(nameof(author));
@@ -169,6 +186,8 @@ namespace HuggingFace
             this.Files = files;
             this.SupportedDriverFamilies = supportedDriverFamilies;
             this.TrustedPublisher = trustedPublisher;
+            this.HashAlgorithm = hashAlgorithm;
+            this.StorageVersion = storageVersion;
         }
 
         /// <summary>
